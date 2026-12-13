@@ -1,9 +1,9 @@
 {
   "appVersion": 3,
   "journalMode": "expert-nba",
-  "bankrollStart": null,
+  "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-13T13:33:58+00:00",
+  "publicUpdatedAt": "2026-12-13T18:30:32+00:00",
   "bets": [
     {
       "player": "Anthony Black",
