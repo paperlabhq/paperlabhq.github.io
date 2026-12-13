@@ -475,7 +475,7 @@
       "operator": "Over",
       "line": 18.5,
       "actual": null,
-      "status": "pending",
+      "status": "open",
       "id": 8,
       "date": "2026-12-13",
       "book": "Betsider",
@@ -489,7 +489,7 @@
           "Sportsbet"
         ],
         "postedTipoff": "21:10",
-        "status": "pending",
+        "status": "open",
         "legs": [
           {
             "player": "Trey Murphy III",
@@ -500,7 +500,7 @@
             "operator": "Over",
             "line": 17.5,
             "actual": null,
-            "status": "pending",
+            "status": "open",
             "tipoffCET": "2026-12-13T21:10",
             "preview": "With Porter Jr gone there are no other high usg players in this Brooklyn team expect Randle so that means that Murphy is going to have big usg at the start in his first game playing tonight. He is over on 83 out of 89 games with USG bigger than 20% in the last three season averaging 27 PA in those games. Good luck!"
           }
