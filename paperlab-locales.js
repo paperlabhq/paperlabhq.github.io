@@ -2,6 +2,9 @@
 // Key analysis translations by source text so edited entries never show a stale translation.
 const paperLabLocales = {
   ui: {
+    "Boxscore": ["Box score","Протокол","Estadísticas"],
+    "{0} richtig": ["{0} legs hit","{0} исходов угадано","{0} aciertos"],
+
     "{0} gewertete Tipps an einem Spieltag · Die Werte zeigen den bisherigen Verlauf.": ["{0} decided picks on one game day · Figures reflect results to date.", "{0} ставок с исходом за один игровой день · Показаны результаты на текущую дату.", "{0} apuestas decididas en una jornada · Las cifras reflejan los resultados hasta hoy."],
     "Expert NBA · Wettjournal": ["Expert NBA · Betting journal", "Expert NBA · Журнал ставок", "Expert NBA · Diario de apuestas"],
     "Persönliches Journal": ["Personal journal", "Личный журнал", "Diario personal"],

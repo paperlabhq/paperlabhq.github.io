@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": null,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-13T13:23:44+00:00",
+  "publicUpdatedAt": "2026-12-13T13:33:58+00:00",
   "bets": [
     {
       "player": "Anthony Black",
@@ -57,7 +57,12 @@
           }
         ]
       },
-      "note": "Black kam in 29:41 Minuten auf acht Rebounds und sechs Assists. Seine Einsatzzeit lag über den 23 Minuten aus dem Preview. Die 14 R+A reichten für beide Linien."
+      "note": "Ein perfekter Read! Blacks acht Rebounds hätten schon für beide Linien gereicht. Mit sechs Assists dazu stand er nach 29:41 Minuten bei 14. Selbst bei unserer höheren Linie von 7,5 war noch reichlich Luft.",
+      "noteTranslations": {
+        "en": "What a read! Black’s eight rebounds alone cleared both lines. Six assists took him to 14 in 29:41, well past even our higher line of 7.5.",
+        "ru": "Идеальное попадание! Восемь подборов Блэка уже перекрыли обе линии. За 29:41 он добавил шесть передач и довёл сумму до 14. Даже наша повышенная линия 7,5 осталась далеко позади.",
+        "es": "¡Lectura perfecta! Los ocho rebotes de Black ya bastaban para superar ambas líneas. Con seis asistencias más llegó a 14 en 29:41, muy por encima incluso de nuestra línea de 7,5."
+      }
     },
     {
       "player": "Jamal Murray",
@@ -109,7 +114,12 @@
           }
         ]
       },
-      "note": "Murray erzielte 31 Punkte in 32:17 Minuten. Er traf elf seiner 18 Feldwürfe, darunter fünf Dreier. Bereits nach drei Vierteln hatte er 31 Punkte."
+      "note": "Fünf Dreier gegen Utah! Murray traf fünf seiner acht Würfe von draußen und insgesamt elf von 18 aus dem Feld. Seine 31 Punkte hatte er schon nach drei Vierteln zusammen. Das letzte Viertel konnten wir bei dieser Wette entspannt schauen.",
+      "noteTranslations": {
+        "en": "Five threes against Utah! Murray hit five of eight from deep and went 11 for 18 overall. He had all 31 points by the end of the third. We could sit back and enjoy the fourth with the over already in.",
+        "ru": "Пять трёхочковых против «Юты»! Мюррей попал пять раз из восьми из-за дуги и реализовал 11 из 18 бросков с игры. Все 31 очко он набрал за три четверти. Четвёртую можно было смотреть спокойно.",
+        "es": "¡Cinco triples ante Utah! Murray acertó cinco de ocho desde el perímetro y 11 de 18 en tiros de campo. Ya tenía sus 31 puntos al final del tercer cuarto. Con el acierto asegurado, pudimos disfrutar del último cuarto con tranquilidad."
+      }
     },
     {
       "player": "Cam Spencer + Wendell Carter Jr.",
@@ -215,7 +225,12 @@
           }
         ]
       },
-      "note": "Spencer kam bei inaktivem Ty Jerome auf acht Assists in 29:23 Minuten. Carter holte zehn Rebounds in 31:08 Minuten. Bitadze startete ebenfalls und holte elf Rebounds. Die Boxscore-Daten zeigen beide Treffer, geben aber keinen Aufschluss über die direkte Zuordnung zu Embiid."
+      "note": "Zwei Häkchen für die Kombi! Ohne Ty Jerome verteilte Spencer in 29:23 Minuten acht Assists. Carter schnappte sich in 31:08 Minuten zehn Rebounds, obwohl Bitadze selbst elf holte. Für beide brauchten wir jeweils sieben.",
+      "noteTranslations": {
+        "en": "Both legs hit! With Ty Jerome out, Spencer handed out eight assists in 29:23. Carter grabbed ten rebounds in 31:08 even with Bitadze pulling down eleven of his own. We needed seven from each.",
+        "ru": "Обе части экспресса зашли! Без Тай Джерома Спенсер отдал восемь передач за 29:23. Картер собрал десять подборов за 31:08, хотя Битадзе и сам сделал одиннадцать. От каждого нам хватало семи.",
+        "es": "¡Acertamos las dos! Sin Ty Jerome, Spencer repartió ocho asistencias en 29:23. Carter capturó diez rebotes en 31:08, incluso con los once de Bitadze. Nos bastaban siete de cada uno."
+      }
     },
     {
       "player": "Kris Murray",
@@ -267,7 +282,12 @@
           }
         ]
       },
-      "note": "Kris Murray spielte 28:13 Minuten und kam auf acht Punkte und neun Rebounds. Die 17 P+R lagen über beiden Linien. Mehr als die Hälfte seiner P+R stammte von den Rebounds."
+      "note": "Drei Würfe, drei Treffer! Murray brauchte für seine acht Punkte nur drei Würfe aus dem Feld und einen Freiwurftreffer. Dazu kamen neun Rebounds, vier davon offensiv. Mit 28:13 Minuten lag Expert NBA auch bei der erwarteten Spielzeit von mindestens 22 Minuten richtig.",
+      "noteTranslations": {
+        "en": "Three shots, three makes! Murray scored eight points on just three field goal attempts and a made free throw. He added nine rebounds, four on the offensive glass. At 28:13, he comfortably got the 22-plus minutes Expert NBA expected.",
+        "ru": "Три броска с игры, три попадания! Ещё один точный штрафной довёл счёт Мюррея до восьми очков. Он добавил девять подборов, четыре из них в нападении. И с игровым временем Expert NBA угадал — 28:13 при прогнозе от 22 минут.",
+        "es": "¡Tres tiros de campo, tres aciertos! Con un tiro libre más, Murray sumó ocho puntos. También capturó nueve rebotes, cuatro en ataque. Expert NBA acertó con el tiempo en pista. Esperaba al menos 22 minutos y Murray jugó 28:13."
+      }
     },
     {
       "player": "Dominick Barlow",
@@ -322,7 +342,12 @@
           }
         ]
       },
-      "note": "Barlow erzielte in 13:33 Minuten sechs Punkte. Er nahm nur sechs Würfe aus dem Feld. Seine kurze Spielzeit trug dazu bei, dass er unter 8,5 Punkten blieb. Wie stark Orlandos Verteidigung seine Wurfauswahl beeinflusste, lässt sich aus dem Boxscore allein nicht ableiten."
+      "note": "Da war noch ein Korb Luft! Barlow traf drei seiner sechs Würfe aus dem Feld und blieb in 13:33 Minuten bei sechs Punkten. Selbst ein weiterer Zweier hätte das Under 8,5 gehalten. Die kurze Spielzeit half hier klar mit.",
+      "noteTranslations": {
+        "en": "A whole basket to spare! Barlow went three for six from the field and finished with six points in 13:33. Even one more two-pointer would have kept him under 8.5. Those limited minutes certainly helped.",
+        "ru": "Даже ещё один двухочковый не помешал бы! Барлоу попал три раза из шести и набрал шесть очков за 13:33. Ставка на меньше 8,5 прошла с запасом. Небольшое игровое время нам помогло.",
+        "es": "¡Hasta cabía otra canasta de dos! Barlow acertó tres de sus seis tiros de campo y terminó con seis puntos en 13:33. Con dos puntos más, habría seguido por debajo de 8,5. Sus pocos minutos también ayudaron."
+      }
     },
     {
       "player": "Dyson Daniels",
@@ -376,7 +401,12 @@
           }
         ]
       },
-      "note": "Daniels hatte in 27:20 Minuten vier Rebounds, zwei defensiv und zwei offensiv. Das Under 8,5 traf klar. Aus dem Boxscore allein lässt sich der Einfluss seiner Zuordnung zu Avdija nicht ableiten."
+      "note": "Stark gelesen von Expert NBA! Nach Daniels’ Rebound-Serie lag die Linie bei 8,5. Gegen Portland holte er in 27:20 Minuten nur zwei Rebounds vorne und zwei hinten. Selbst mit doppelt so vielen wäre das Under noch durch gewesen.",
+      "noteTranslations": {
+        "en": "Great read by Expert NBA! After Daniels’ recent run on the boards, the line was up to 8.5. He grabbed two offensive and two defensive rebounds in 27:20 against Portland. Double that total and the under still hits.",
+        "ru": "Отличный прогноз от Expert NBA! После удачной серии Дэниелса линия поднялась до 8,5. Против «Портленда» он сделал за 27:20 два подбора в нападении и два в защите. Даже вдвое больше подборов не помешали бы ставке на меньше.",
+        "es": "¡Qué buena lectura de Expert NBA! Tras la buena racha de Daniels al rebote, la línea había subido a 8,5. Ante Portland capturó dos en ataque y dos en defensa en 27:20. Incluso con el doble de rebotes habríamos acertado."
+      }
     },
     {
       "player": "Yaxel Lendeborg",
@@ -429,7 +459,12 @@
           }
         ]
       },
-      "note": "Lendeborg kam in 35:45 Minuten auf sieben Rebounds und neun Assists. Curry spielte 30:17, Green kam nicht zum Einsatz. Mit 16 R+A trafen beide Linien."
+      "note": "Nur ein Assist fehlte zum Double-Double! Mit Curry auf dem Feld und ohne Green kam Lendeborg in 35:45 Minuten auf 27 Punkte, sieben Rebounds und neun Assists. Für uns zählten die letzten beiden Werte. Zusammen waren das 16, vier mehr als die zwölf, die wir brauchten.",
+      "noteTranslations": {
+        "en": "One assist shy of a double-double! With Curry playing and Green out, Lendeborg finished with 27 points, seven rebounds and nine assists in 35:45. Those last two columns gave us 16, four more than the 12 we needed.",
+        "ru": "До дабл-дабла не хватило одной передачи! Карри сыграл, а Грин пропустил матч. За 35:45 Лендеборг набрал 27 очков, сделал семь подборов и отдал девять передач. В зачёт пошли подборы и передачи — 16 в сумме при необходимых 12.",
+        "es": "¡A una asistencia del doble-doble! Con Curry en pista y sin Green, Lendeborg sumó 27 puntos, siete rebotes y nueve asistencias en 35:45. Nos contaban los dos últimos apartados y sumaron 16, cuatro más de los 12 que necesitábamos."
+      }
     }
   ],
   "openByDate": {},
