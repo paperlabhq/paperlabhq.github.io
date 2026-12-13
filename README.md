@@ -1,21 +1,15 @@
-# Expert NBA · Öffentliches Journal
+# Expert NBA · Wettjournal
 
-[Zum Journal](https://paperlabhq.github.io/)
+[Journal öffnen](https://paperlabhq.github.io/#dashboard)
 
-Dieses unabhängige Journal erfasst ab dem Spieltag 12. Dezember 2026 ausschließlich Tipps von Expert NBA. Die Website ist schreibgeschützt.
+Das Journal beginnt mit dem Spieltag vom 12. Dezember 2026 und enthält ausschließlich Tipps von Expert NBA. Die GitHub-Pages-Seite ist frei zugänglich.
 
-## Bilanz
+Die Bilanz basiert auf den tatsächlich gespielten Linien, Buchmachern, Quoten und Einsätzen in Euro. Die ursprünglichen Angaben von Expert NBA stehen unter `expert`. Das Journal wertet eine Kombi als einen Schein und zeigt beide Teilwetten. Bei einer Erstattung bleiben Gewinn und Verlust null. Der ROI bezieht sich auf den gewerteten Einsatz.
 
-- Die Modellrechnung startet bei 100 Units. Jeder Prozentpunkt des angegebenen Einsatzes entspricht einer Unit des Startkapitals. Es gibt keine automatische Wiederanlage.
-- Für jeden Schein gelten die von Expert NBA angegebene Linie, Quote und Gewichtung. Der erste genannte Buchmacher erscheint in der Übersicht. Die Detailansicht zeigt alle genannten Anbieter.
-- Eine Kombi zählt einmal. Ihre Teilwetten stehen unter `legs`. Ein Void verändert die Bilanz nicht. Für die Trefferquote zählen gewonnene und verlorene Scheine. Der ROI bezieht sich auf deren gesamten Einsatz.
-- Datum ist der Spieltag. Die Uhrzeit zeigt den Spielbeginn in deutscher Ortszeit an. Spiele nach Mitternacht können am nächsten Kalendertag beginnen.
+## Veröffentlichung
 
-## Aktualisierung
-
-1. Vor dem Bearbeiten den aktuellen Stand von `main` laden. Die öffentliche Datei `journal-data.json` verwendet `journalMode: "expert-nba-public"` und `unit: "u"`.
-2. Noch offene Tipps nur als Anzahl in `openByDate` führen. Ein ausdrücklich freigegebener Free Pick pro Spieltag kann mit `publicPick: "free"` sichtbar sein. Keine Rückschlüsse auf einzelne offene VIP-Tipps über Summen ermöglichen.
-3. Sobald die Ergebnisse vorliegen, jeden Spieler im offiziellen Boxscore prüfen. Den Marktwert und die Quelle festhalten, den Status setzen und den Tageszähler korrigieren. Den bisherigen Datenbestand ab dem Journalstart bei Aktualisierungen erhalten.
-4. Eine kurze Zusammenfassung der Vorschau unter `summary` und die Nachanalyse unter `review` für Deutsch, Englisch, Russisch und Spanisch pflegen. Beobachtungen aus dem Spielbericht und mögliche Ursachen unterscheiden. Keine vollständigen VIP-Nachrichten oder persönlichen Wettdaten veröffentlichen.
-5. Die letzten Spiele der Spieler unter `gameHistories` beziehen sich auf die Zeit vor dem jeweiligen Spieltag. Bei mehrfach vorkommenden Spieler-Markt-Paaren den Verlauf pro Spieltag speichern, damit historische Auswertungen unverändert bleiben.
-6. Den JSON-Stand in `index.html` unter `seed-data` und in `journal-data.json` gemeinsam aktualisieren. Anschließend die veröffentlichte Seite, die Navigation, den Kalender und die Bilanz prüfen.
+- Dashboard, Kalender, Statistiken, alle Wetten und Nachanalysen verwenden dieselben Dateien wie das persönliche Journal. Die beiden Veröffentlichungen sind technisch unabhängig.
+- Für den Abgleich die freigegebenen statischen Dateien einschließlich Bilder und Übersetzungen aus demselben geprüften Stand übernehmen. Die GitHub-Dateien sind öffentlich einsehbar, inklusive eingebetteter Daten und Versionsverlauf.
+- Bei Korrekturen die gespeicherten Angaben von Expert NBA vom gespielten Schein getrennt halten. Die Daten in `journal-data.json` und in `index.html` unter `seed-data` müssen übereinstimmen.
+- Die Vorschau enthält die Originalanalyse. Die Nachbetrachtung ordnet den tatsächlichen Wert und die Spielzeit ein und verlinkt den Spielbericht.
+- Vor der Veröffentlichung den aktuellen Stand auf beiden Seiten prüfen. Keine Anmeldedaten oder Konfigurationsdateien der privaten Website veröffentlichen. Nach der Veröffentlichung die ausgelieferten Dateien abgleichen.

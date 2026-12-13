@@ -1,10 +1,9 @@
 {
   "appVersion": 3,
-  "journalMode": "expert-nba-public",
-  "bankrollStart": 100,
-  "unit": "u",
+  "journalMode": "expert-nba",
+  "bankrollStart": null,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-13T13:15:28+00:00",
+  "publicUpdatedAt": "2026-12-13T13:23:44+00:00",
   "bets": [
     {
       "player": "Anthony Black",
@@ -13,7 +12,7 @@
       "market": "Rebounds + Assists",
       "sport": "NBA",
       "operator": "Over",
-      "line": 6.5,
+      "line": 7.5,
       "actual": 14,
       "status": "win",
       "pts": 10,
@@ -22,28 +21,43 @@
       "minutes": "29:41",
       "tipoffCET": "2026-12-13T01:30",
       "boxScore": "https://www.nba.com/game/0022600343/box-score",
-      "date": "2026-12-12",
       "id": 1,
-      "book": "Unibet",
-      "books": [
-        "Unibet",
-        "Betsson",
-        "1xBet"
-      ],
-      "odds": 1.9,
-      "stake": 7,
-      "summary": {
-        "de": "Expert NBA verwies auf Blacks Bilanz bei mindestens 23 Minuten Spielzeit. In dieser Rolle sammelte er regelmäßig genug Rebounds und Assists für das Over.",
-        "en": "Expert NBA focused on Black’s minutes. When he played at least 23 minutes, his combined rebounds and assists usually cleared this line.",
-        "ru": "Expert NBA выделял игровое время Блэка. Когда он проводил на площадке хотя бы 23 минуты, сумма подборов и передач обычно превышала эту отметку.",
-        "es": "Expert NBA se fijó en los minutos de Black. Cuando disputaba al menos 23 minutos, la suma de rebotes y asistencias solía superar la línea."
+      "date": "2026-12-12",
+      "book": "Rabona",
+      "stake": 25,
+      "odds": 2.05,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 7,
+        "books": [
+          "unibet",
+          "betsson",
+          "1xbet"
+        ],
+        "postedTipoff": "01:40",
+        "status": "win",
+        "legs": [
+          {
+            "player": "Anthony Black",
+            "teamCode": "ORL",
+            "matchup": "ORL @ PHI",
+            "market": "Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 6.5,
+            "actual": 14,
+            "status": "win",
+            "pts": 10,
+            "reb": 8,
+            "ast": 6,
+            "minutes": "29:41",
+            "tipoffCET": "2026-12-13T01:30",
+            "boxScore": "https://www.nba.com/game/0022600343/box-score",
+            "preview": "Over on 15 out of 16 games with 23+ minutes playing time this season averaging 11.1 RA in those games. 6+ RA on 16 out of 16 games with 23+ minutes this season!! No sense this line to be set at 6.5 only! Good luck!"
+          }
+        ]
       },
-      "review": {
-        "de": "Black spielte 29:41 Minuten. Allein seine acht Rebounds reichten für das Over. Sechs Assists brachten ihn auf insgesamt 14.",
-        "en": "Black played 29:41. His eight rebounds alone cleared the line, and six assists brought his total to 14.",
-        "ru": "Блэк провёл на площадке 29:41. Уже восьми подборов хватило для прохода ставки. Шесть передач довели сумму до 14.",
-        "es": "Black jugó 29:41. Sus ocho rebotes bastaron para superar la línea y las seis asistencias elevaron el total a 14."
-      }
+      "note": "Black kam in 29:41 Minuten auf acht Rebounds und sechs Assists. Seine Einsatzzeit lag über den 23 Minuten aus dem Preview. Die 14 R+A reichten für beide Linien."
     },
     {
       "player": "Jamal Murray",
@@ -61,26 +75,41 @@
       "minutes": "32:17",
       "tipoffCET": "2026-12-13T03:30",
       "boxScore": "https://www.nba.com/game/0022600347/box-score",
-      "date": "2026-12-12",
       "id": 2,
-      "book": "Betsson",
-      "books": [
-        "Betsson"
-      ],
-      "odds": 1.8,
-      "stake": 5,
-      "summary": {
-        "de": "Für Murray sprachen seine letzten Duelle mit Utah und die Probleme der Jazz gegen Guards im Pick-and-Roll.",
-        "en": "Murray’s recent games against Utah and the Jazz’s difficulties defending guards in the pick-and-roll were central to the pick.",
-        "ru": "В пользу Мюррея говорили его недавние матчи с «Ютой» и проблемы «Джаз» в защите против разыгрывающих при пик-н-роллах.",
-        "es": "Pesaron los últimos partidos de Murray ante Utah y las dificultades de los Jazz para defender al manejador en el bloqueo directo."
+      "date": "2026-12-12",
+      "book": "Rabona",
+      "stake": 25,
+      "odds": 1.76,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "betsson"
+        ],
+        "postedTipoff": "01:40",
+        "status": "win",
+        "legs": [
+          {
+            "player": "Jamal Murray",
+            "teamCode": "DEN",
+            "matchup": "DEN @ UTA",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 22.5,
+            "actual": 31,
+            "status": "win",
+            "pts": 31,
+            "reb": 5,
+            "ast": 4,
+            "minutes": "32:17",
+            "tipoffCET": "2026-12-13T03:30",
+            "boxScore": "https://www.nba.com/game/0022600347/box-score",
+            "preview": "We just cashed on Reaves against Jazz. Murray few games before that scored 36 points against them. Jazz are simply terrible defense for players like those two and I must go and take Jamal over again. He was over against them on 4 out of 4 games against them last season and he is over against them in 5 straight! The best thing is he is averaging 35.2 points in those five games which is huge. Jazz are 4th worst defense vs guards, worst defense vs PNR Ball Handlers, 4th worst vs above the break threes, worst vs Free throws, 5th worst vs transition. Good luck!"
+          }
+        ]
       },
-      "review": {
-        "de": "Murray traf elf seiner 18 Würfe aus dem Feld, darunter fünf Dreier. Seine 31 Punkte hatte er bereits nach drei Vierteln zusammen.",
-        "en": "Murray shot 11 of 18 from the field, including five made threes. He had all 31 points by the end of the third quarter.",
-        "ru": "Мюррей реализовал 11 из 18 бросков с игры, в том числе пять трёхочковых. Все 31 очко он набрал за три четверти.",
-        "es": "Murray anotó 11 de sus 18 tiros de campo, incluidos cinco triples. Ya sumaba sus 31 puntos al final del tercer cuarto."
-      }
+      "note": "Murray erzielte 31 Punkte in 32:17 Minuten. Er traf elf seiner 18 Feldwürfe, darunter fünf Dreier. Bereits nach drei Vierteln hatte er 31 Punkte."
     },
     {
       "player": "Cam Spencer + Wendell Carter Jr.",
@@ -90,6 +119,7 @@
       "actual": null,
       "matchup": "",
       "tipoffCET": "2026-12-12T23:00",
+      "status": "win",
       "legs": [
         {
           "player": "Cam Spencer",
@@ -107,8 +137,8 @@
           "minutes": "29:23",
           "tipoffCET": "2026-12-12T23:00",
           "boxScore": "https://www.nba.com/game/0022600341/box-score",
-          "minimum": 7,
-          "date": "2026-12-12"
+          "preview": "Over on 5 out of 6 games with Jerome OUT this season. In one miss he had 6 but had 17 potential assists. Good luck!",
+          "minimum": 7
         },
         {
           "player": "Wendell Carter Jr.",
@@ -126,32 +156,66 @@
           "minutes": "31:08",
           "tipoffCET": "2026-12-13T01:30",
           "boxScore": "https://www.nba.com/game/0022600343/box-score",
-          "minimum": 7,
-          "date": "2026-12-12"
+          "preview": "Over on 20 out of 22 games this season! Bitadze will draw the Embiid matchup and that will take him away from good rebounds spot. Wendell must be more active on the glass here! Good luck!",
+          "minimum": 7
         }
       ],
       "id": 3,
       "date": "2026-12-12",
       "sport": "NBA",
-      "book": "Unibet",
-      "books": [
-        "Unibet"
-      ],
-      "odds": 2.2,
-      "stake": 5,
-      "status": "win",
-      "summary": {
-        "de": "Ohne Ty Jerome erwartete Expert NBA mehr Spielaufbau von Spencer. Bei Carter setzte er darauf, dass Bitadze Embiid verteidigt und Carter zum Rebound gehen kann.",
-        "en": "With Ty Jerome out, Expert NBA expected Spencer to handle more of the playmaking. He also expected Bitadze to guard Embiid, leaving Carter free to rebound.",
-        "ru": "В отсутствие Тай Джерома Expert NBA ждал больше передач от Спенсера. Он также рассчитывал, что Битадзе будет опекать Эмбиида, освобождая Картера для борьбы за подборы.",
-        "es": "Sin Ty Jerome, Expert NBA esperaba que Spencer asumiera más creación de juego. También contaba con que Bitadze defendiera a Embiid y dejara a Carter más espacio para el rebote."
+      "book": "Thunderpick",
+      "stake": 23,
+      "odds": 2.12,
+      "expert": {
+        "odds": 2.2,
+        "stakePct": 5,
+        "books": [
+          "unibet"
+        ],
+        "postedTipoff": "23:10",
+        "status": "win",
+        "legs": [
+          {
+            "player": "Cam Spencer",
+            "teamCode": "MEM",
+            "matchup": "MIL @ MEM",
+            "market": "Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 6.5,
+            "actual": 8,
+            "status": "win",
+            "pts": 25,
+            "reb": 3,
+            "ast": 8,
+            "minutes": "29:23",
+            "tipoffCET": "2026-12-12T23:00",
+            "boxScore": "https://www.nba.com/game/0022600341/box-score",
+            "preview": "Over on 5 out of 6 games with Jerome OUT this season. In one miss he had 6 but had 17 potential assists. Good luck!",
+            "minimum": 7
+          },
+          {
+            "player": "Wendell Carter Jr.",
+            "teamCode": "ORL",
+            "matchup": "ORL @ PHI",
+            "market": "Rebounds",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 6.5,
+            "actual": 10,
+            "status": "win",
+            "pts": 6,
+            "reb": 10,
+            "ast": 1,
+            "minutes": "31:08",
+            "tipoffCET": "2026-12-13T01:30",
+            "boxScore": "https://www.nba.com/game/0022600343/box-score",
+            "preview": "Over on 20 out of 22 games this season! Bitadze will draw the Embiid matchup and that will take him away from good rebounds spot. Wendell must be more active on the glass here! Good luck!",
+            "minimum": 7
+          }
+        ]
       },
-      "review": {
-        "de": "Ty Jerome fehlte und Spencer gab in 29:23 Minuten acht Assists. Carter holte in 31:08 Minuten zehn Rebounds, obwohl auch Bitadze elf sammelte. Beide übertrafen die geforderten sieben.",
-        "en": "Ty Jerome sat out and Spencer recorded eight assists in 29:23. Carter grabbed ten rebounds in 31:08 even as Bitadze collected eleven. Both legs cleared seven.",
-        "ru": "Тай Джером не играл, а Спенсер отдал восемь передач за 29:23. Картер сделал десять подборов за 31:08, несмотря на одиннадцать подборов Битадзе. Оба игрока преодолели отметку в семь.",
-        "es": "Ty Jerome no jugó y Spencer dio ocho asistencias en 29:23. Carter capturó diez rebotes en 31:08, pese a los once de Bitadze. Ambos superaron los siete exigidos."
-      }
+      "note": "Spencer kam bei inaktivem Ty Jerome auf acht Assists in 29:23 Minuten. Carter holte zehn Rebounds in 31:08 Minuten. Bitadze startete ebenfalls und holte elf Rebounds. Die Boxscore-Daten zeigen beide Treffer, geben aber keinen Aufschluss über die direkte Zuordnung zu Embiid."
     },
     {
       "player": "Kris Murray",
@@ -160,7 +224,7 @@
       "market": "Punkte + Rebounds",
       "sport": "NBA",
       "operator": "Over",
-      "line": 9.5,
+      "line": 10.5,
       "actual": 17,
       "status": "win",
       "pts": 8,
@@ -169,26 +233,41 @@
       "minutes": "28:13",
       "tipoffCET": "2026-12-12T23:00",
       "boxScore": "https://www.nba.com/game/0022600341/box-score",
-      "date": "2026-12-12",
       "id": 4,
-      "book": "Bovada",
-      "books": [
-        "Bovada"
-      ],
-      "odds": 1.8,
-      "stake": 7,
-      "summary": {
-        "de": "Wegen der Ausfälle bei Memphis rechnete Expert NBA für Murray mit mindestens 22 Minuten. Dazu kam, dass Milwaukee gegnerischen Forwards viele Punkte und Rebounds erlaubte.",
-        "en": "Memphis’s absences pointed to at least 22 minutes for Murray. Expert NBA also highlighted how many points and rebounds Milwaukee allowed opposing forwards.",
-        "ru": "Из-за потерь в составе «Мемфиса» Expert NBA ожидал минимум 22 минуты для Мюррея. «Милуоки» позволял форвардам соперников много набирать и подбирать.",
-        "es": "Las bajas de Memphis apuntaban a que Murray jugaría al menos 22 minutos. Expert NBA también señaló los puntos y rebotes que Milwaukee concedía a los aleros rivales."
+      "date": "2026-12-12",
+      "book": "Betlabel",
+      "stake": 24,
+      "odds": 2.0,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 7,
+        "books": [
+          "Bovada"
+        ],
+        "postedTipoff": "23:10",
+        "status": "win",
+        "legs": [
+          {
+            "player": "Kris Murray",
+            "teamCode": "MEM",
+            "matchup": "MIL @ MEM",
+            "market": "Punkte + Rebounds",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 9.5,
+            "actual": 17,
+            "status": "win",
+            "pts": 8,
+            "reb": 9,
+            "ast": 3,
+            "minutes": "28:13",
+            "tipoffCET": "2026-12-12T23:00",
+            "boxScore": "https://www.nba.com/game/0022600341/box-score",
+            "preview": "Over on 7 out of 8 games with 22+ minutes playing time this season. Many injured players in Grizzlies squad so I expect 22+ minutes again here. He is averaging 12.3 PR in those games and we only need 10 tonight. The best thing is that he is playing against Bucks who are ranked dead last giving PR to forwards this season. Perfect matchup for Murray to destroy this line. Good luck!"
+          }
+        ]
       },
-      "review": {
-        "de": "Murray spielte 28:13 Minuten und übertraf damit die erwarteten 22. Zu seinen acht Punkten kamen neun Rebounds. Die Arbeit am Brett lieferte mehr als die Hälfte seiner 17 Zähler.",
-        "en": "Murray played 28:13, comfortably above the expected 22 minutes. His nine rebounds contributed more than half of his total of 17 alongside eight points.",
-        "ru": "Мюррей сыграл 28:13, заметно больше ожидаемых 22 минут. Он набрал восемь очков и сделал девять подборов, которые дали больше половины общей суммы в 17.",
-        "es": "Murray jugó 28:13, más de los 22 minutos previstos. Sumó ocho puntos y nueve rebotes, que aportaron más de la mitad del total de 17."
-      }
+      "note": "Kris Murray spielte 28:13 Minuten und kam auf acht Punkte und neun Rebounds. Die 17 P+R lagen über beiden Linien. Mehr als die Hälfte seiner P+R stammte von den Rebounds."
     },
     {
       "player": "Dominick Barlow",
@@ -206,29 +285,44 @@
       "minutes": "13:33",
       "tipoffCET": "2026-12-13T01:30",
       "boxScore": "https://www.nba.com/game/0022600343/box-score",
-      "date": "2026-12-12",
       "id": 5,
-      "book": "William Hill",
-      "books": [
-        "William Hill",
-        "Superbet",
-        "Betano",
-        "Betsson"
-      ],
-      "odds": 1.9,
-      "stake": 5,
-      "summary": {
-        "de": "Barlow erzielt den Großteil seiner Punkte am Korb. Expert NBA sah in Orlandos Innenverteidigung mit Carter und Bitadze ein Hindernis für ihn.",
-        "en": "Barlow scores mostly near the rim. Expert NBA expected Orlando’s frontcourt of Carter and Bitadze to make those shots difficult.",
-        "ru": "Барлоу набирает большую часть очков у кольца. По мнению Expert NBA, Картер и Битадзе должны были затруднить ему броски из этой зоны.",
-        "es": "Barlow anota sobre todo cerca del aro. Expert NBA esperaba que Carter y Bitadze le dificultaran esos lanzamientos."
+      "date": "2026-12-12",
+      "book": "Betsider",
+      "stake": 25,
+      "odds": 1.81,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 5,
+        "books": [
+          "Will Hill",
+          "superbet",
+          "betano",
+          "betsson"
+        ],
+        "postedTipoff": "01:40",
+        "status": "win",
+        "legs": [
+          {
+            "player": "Dominick Barlow",
+            "teamCode": "PHI",
+            "matchup": "ORL @ PHI",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Under",
+            "line": 8.5,
+            "actual": 6,
+            "status": "win",
+            "pts": 6,
+            "reb": 2,
+            "ast": 1,
+            "minutes": "13:33",
+            "tipoffCET": "2026-12-13T01:30",
+            "boxScore": "https://www.nba.com/game/0022600343/box-score",
+            "preview": "Over on 4 out of 5 with Brown and Wade out this season but this is the worst matchup possible for Barlow so far and I also love the moment where this line is set at 8.5 and with 4 two pointers we can cash on it. He is not shooting threes at all lately and all of his points come inside. 96% of his points coming <10ft from the rim and Orlando are ranked 3rd best in that area. They are even better in their last 5 games because playing with double big lineup whit Carter and Bitadze both starting. They are ranked 2nd best in giving points in the paint last 5 games so this is terrible matchup for Barlow as I said. Only playable at 8.5! Good luck!"
+          }
+        ]
       },
-      "review": {
-        "de": "Barlow nahm in 13:33 Minuten nur sechs Würfe aus dem Feld und erzielte sechs Punkte. Seine kurze Spielzeit trug zum Under bei. Wie groß der Einfluss der Verteidigung war, lässt sich aus dem Boxscore allein nicht sagen.",
-        "en": "Barlow took just six shots from the field in 13:33 and scored six points. Limited minutes helped the under. The box score alone cannot isolate the effect of Orlando’s defense.",
-        "ru": "Барлоу за 13:33 совершил лишь шесть бросков с игры и набрал шесть очков. Малое игровое время помогло ставке на меньше. По одному протоколу нельзя оценить вклад защиты «Орландо».",
-        "es": "Barlow solo intentó seis tiros de campo en 13:33 y anotó seis puntos. Sus pocos minutos favorecieron el acierto. La estadística por sí sola no permite aislar el efecto de la defensa de Orlando."
-      }
+      "note": "Barlow erzielte in 13:33 Minuten sechs Punkte. Er nahm nur sechs Würfe aus dem Feld. Seine kurze Spielzeit trug dazu bei, dass er unter 8,5 Punkten blieb. Wie stark Orlandos Verteidigung seine Wurfauswahl beeinflusste, lässt sich aus dem Boxscore allein nicht ableiten."
     },
     {
       "player": "Dyson Daniels",
@@ -246,28 +340,43 @@
       "minutes": "27:20",
       "tipoffCET": "2026-12-13T04:00",
       "boxScore": "https://www.nba.com/game/0022600348/box-score",
-      "date": "2026-12-12",
       "id": 6,
-      "book": "Betsson",
-      "books": [
-        "Betsson",
-        "Superbet",
-        "Unibet"
-      ],
-      "odds": 1.8,
-      "stake": 5,
-      "summary": {
-        "de": "Nach mehreren starken Spielen lag Daniels’ Rebound-Linie höher als üblich. Expert NBA erwartete gegen Portland weniger Chancen am Brett, besonders als Verteidiger von Avdija.",
-        "en": "Daniels’ line had risen after a strong run on the boards. Expert NBA expected fewer rebound chances against Portland, especially if Daniels guarded Avdija.",
-        "ru": "После серии сильных матчей линия подборов Дэниелса выросла. Expert NBA ожидал меньше возможностей на щите против «Портленда», особенно при опеке Авдии.",
-        "es": "La línea de Daniels había subido tras varios buenos partidos al rebote. Expert NBA esperaba menos oportunidades ante Portland, sobre todo si le tocaba defender a Avdija."
+      "date": "2026-12-12",
+      "book": "Betsider",
+      "stake": 25,
+      "odds": 1.7,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "betsson",
+          "superbet",
+          "unibet"
+        ],
+        "postedTipoff": "01:40",
+        "status": "win",
+        "legs": [
+          {
+            "player": "Dyson Daniels",
+            "teamCode": "ATL",
+            "matchup": "ATL @ POR",
+            "market": "Rebounds",
+            "sport": "NBA",
+            "operator": "Under",
+            "line": 8.5,
+            "actual": 4,
+            "status": "win",
+            "pts": 2,
+            "reb": 4,
+            "ast": 3,
+            "minutes": "27:20",
+            "tipoffCET": "2026-12-13T04:00",
+            "boxScore": "https://www.nba.com/game/0022600348/box-score",
+            "preview": "Daniels has been destroying teams with rebounds lately and that is why we get this big line for him now. His line was 5.5 or 6.5 most of the time this and last season so we get a 8.5 number now while also playing against Portland, team that is not giving rebounds that easy this season. Portland are ranked 10th best in giving rebounds overall this season and 2nd best in giving rebounds to forwards. He is going to be on Avdija most of the time and not going to be in good position to grab boards here. At 8.5 I must go and take it! Good luck!"
+          }
+        ]
       },
-      "review": {
-        "de": "Daniels kam in 27:20 Minuten auf je zwei Offensiv- und Defensivrebounds. Die vier Rebounds lagen klar unter 8,5. Ob die Zuordnung zu Avdija entscheidend war, bleibt offen.",
-        "en": "Daniels finished with two offensive and two defensive rebounds in 27:20. Four was well below 8.5. The box score does not establish how much the Avdija assignment mattered.",
-        "ru": "За 27:20 Дэниелс сделал по два подбора в нападении и защите. Четыре подбора заметно ниже линии 8,5. Роль опеки Авдии по протоколу определить нельзя.",
-        "es": "Daniels logró dos rebotes ofensivos y dos defensivos en 27:20. Los cuatro quedaron muy por debajo de 8,5. No se puede determinar cuánto influyó la defensa sobre Avdija."
-      }
+      "note": "Daniels hatte in 27:20 Minuten vier Rebounds, zwei defensiv und zwei offensiv. Das Under 8,5 traf klar. Aus dem Boxscore allein lässt sich der Einfluss seiner Zuordnung zu Avdija nicht ableiten."
     },
     {
       "player": "Yaxel Lendeborg",
@@ -276,7 +385,7 @@
       "market": "Rebounds + Assists",
       "sport": "NBA",
       "operator": "Over",
-      "line": 10.5,
+      "line": 11.5,
       "actual": 16,
       "status": "win",
       "pts": 27,
@@ -285,27 +394,42 @@
       "minutes": "35:45",
       "tipoffCET": "2026-12-13T02:00",
       "boxScore": "https://www.nba.com/game/0022600344/box-score",
-      "date": "2026-12-12",
       "id": 7,
-      "book": "Bovada",
-      "books": [
-        "Bovada",
-        "Betano"
-      ],
-      "odds": 1.7,
-      "stake": 6,
-      "summary": {
-        "de": "Expert NBA stützte sich auf ein Vergleichsspiel mit Curry und ohne Green. In dieser Besetzung hatte Lendeborg mehr Chancen auf Rebounds und Assists.",
-        "en": "Expert NBA cited one previous game with Curry playing and Green out. That lineup had given Lendeborg more chances to collect rebounds and create shots for teammates.",
-        "ru": "Expert NBA привёл в пример один матч с Карри, но без Грина. При таком составе у Лендеборга было больше возможностей для подборов и передач.",
-        "es": "Expert NBA se basó en un partido anterior con Curry y sin Green. En esa alineación, Lendeborg había tenido más opciones de sumar rebotes y asistencias."
+      "date": "2026-12-12",
+      "book": "Betsider",
+      "stake": 25,
+      "odds": 1.96,
+      "expert": {
+        "odds": 1.7,
+        "stakePct": 6,
+        "books": [
+          "bovada",
+          "betano"
+        ],
+        "postedTipoff": "02:10",
+        "status": "win",
+        "legs": [
+          {
+            "player": "Yaxel Lendeborg",
+            "teamCode": "GSW",
+            "matchup": "GSW @ CLE",
+            "market": "Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 10.5,
+            "actual": 16,
+            "status": "win",
+            "pts": 27,
+            "reb": 7,
+            "ast": 9,
+            "minutes": "35:45",
+            "tipoffCET": "2026-12-13T02:00",
+            "boxScore": "https://www.nba.com/game/0022600344/box-score",
+            "preview": "I one game with Green OUT and Curry in Lendeborg had 17 RA on 23 RA chances! I think this is low line for Yaxel in this scenario. Good luck!"
+          }
+        ]
       },
-      "review": {
-        "de": "Curry spielte und Green fehlte. Lendeborg kam in 35:45 Minuten auf sieben Rebounds und neun Assists. Seine neun Vorlagen brachten ihn schon dicht an die Marke von elf.",
-        "en": "Curry played and Green sat out. Lendeborg recorded seven rebounds and nine assists in 35:45. His assists alone put him two short of the 11 he needed.",
-        "ru": "Карри сыграл, а Грин пропустил матч. За 35:45 Лендеборг сделал семь подборов и девять передач. Одних передач ему не хватило всего на две единицы до необходимых 11.",
-        "es": "Curry jugó y Green fue baja. Lendeborg sumó siete rebotes y nueve asistencias en 35:45. Solo con las asistencias se quedó a dos de los 11 que necesitaba."
-      }
+      "note": "Lendeborg kam in 35:45 Minuten auf sieben Rebounds und neun Assists. Curry spielte 30:17, Green kam nicht zum Einsatz. Mit 16 R+A trafen beide Linien."
     }
   ],
   "openByDate": {},
@@ -321,695 +445,693 @@
     "Yaxel Lendeborg": "./assets/expert-1642865.webp"
   },
   "gameHistories": {
-    "2026-12-12": {
-      "Anthony Black|Rebounds + Assists": [
-        [
-          "2026-12-10",
-          "CHI",
-          10,
-          "https://www.nba.com/game/0022601217/box-score"
-        ],
-        [
-          "2026-12-06",
-          "@CLE",
-          11,
-          "https://www.nba.com/game/0022601207/box-score"
-        ],
-        [
-          "2026-12-02",
-          "@DAL",
-          16,
-          "https://www.nba.com/game/0022600330/box-score"
-        ],
-        [
-          "2026-11-29",
-          "@DET",
-          7,
-          "https://www.nba.com/game/0022600306/box-score"
-        ],
-        [
-          "2026-11-24",
-          "DET",
-          6,
-          "https://www.nba.com/game/0022600052/box-score"
-        ],
-        [
-          "2026-11-22",
-          "@WAS",
-          7,
-          "https://www.nba.com/game/0022600282/box-score"
-        ],
-        [
-          "2026-11-20",
-          "@BKN",
-          13,
-          "https://www.nba.com/game/0022600044/box-score"
-        ],
-        [
-          "2026-11-18",
-          "PHI",
-          8,
-          "https://www.nba.com/game/0022600261/box-score"
-        ],
-        [
-          "2026-11-16",
-          "@BOS",
-          9,
-          "https://www.nba.com/game/0022600245/box-score"
-        ],
-        [
-          "2026-11-13",
-          "MIL",
-          7,
-          "https://www.nba.com/game/0022600035/box-score"
-        ],
-        [
-          "2026-11-11",
-          "@UTA",
-          15,
-          "https://www.nba.com/game/0022600224/box-score"
-        ],
-        [
-          "2026-11-10",
-          "@SAC",
-          12,
-          "https://www.nba.com/game/0022600215/box-score"
-        ],
-        [
-          "2026-11-07",
-          "@GSW",
-          14,
-          "https://www.nba.com/game/0022600193/box-score"
-        ],
-        [
-          "2026-11-05",
-          "@PHX",
-          13,
-          "https://www.nba.com/game/0022600187/box-score"
-        ],
-        [
-          "2026-11-01",
-          "BOS",
-          11,
-          "https://www.nba.com/game/0022600154/box-score"
-        ]
+    "Anthony Black|Rebounds + Assists": [
+      [
+        "2026-12-10",
+        "CHI",
+        10,
+        "https://www.nba.com/game/0022601217/box-score"
       ],
-      "Jamal Murray|Punkte": [
-        [
-          "2026-12-10",
-          "@GSW",
-          17,
-          "https://www.nba.com/game/0022601223/box-score"
-        ],
-        [
-          "2026-12-06",
-          "SAC",
-          15,
-          "https://www.nba.com/game/0022601211/box-score"
-        ],
-        [
-          "2026-12-02",
-          "@PHI",
-          39,
-          "https://www.nba.com/game/0022600328/box-score"
-        ],
-        [
-          "2026-11-29",
-          "@TOR",
-          18,
-          "https://www.nba.com/game/0022600308/box-score"
-        ],
-        [
-          "2026-11-27",
-          "@UTA",
-          36,
-          "https://www.nba.com/game/0022600072/box-score"
-        ],
-        [
-          "2026-11-24",
-          "DAL",
-          20,
-          "https://www.nba.com/game/0022600054/box-score"
-        ],
-        [
-          "2026-11-22",
-          "@CHI",
-          45,
-          "https://www.nba.com/game/0022600283/box-score"
-        ],
-        [
-          "2026-11-20",
-          "HOU",
-          14,
-          "https://www.nba.com/game/0022600050/box-score"
-        ],
-        [
-          "2026-11-18",
-          "BOS",
-          21,
-          "https://www.nba.com/game/0022600266/box-score"
-        ],
-        [
-          "2026-11-16",
-          "PHX",
-          28,
-          "https://www.nba.com/game/0022600252/box-score"
-        ],
-        [
-          "2026-11-14",
-          "@NOP",
-          23,
-          "https://www.nba.com/game/0022600231/box-score"
-        ],
-        [
-          "2026-11-11",
-          "@MEM",
-          30,
-          "https://www.nba.com/game/0022600221/box-score"
-        ],
-        [
-          "2026-11-09",
-          "@HOU",
-          38,
-          "https://www.nba.com/game/0022600208/box-score"
-        ],
-        [
-          "2026-11-07",
-          "@IND",
-          16,
-          "https://www.nba.com/game/0022600189/box-score"
-        ],
-        [
-          "2026-11-04",
-          "TOR",
-          14,
-          "https://www.nba.com/game/0022600182/box-score"
-        ]
+      [
+        "2026-12-06",
+        "@CLE",
+        11,
+        "https://www.nba.com/game/0022601207/box-score"
       ],
-      "Cam Spencer|Assists": [
-        [
-          "2026-12-08",
-          "SAS",
-          6,
-          "https://www.nba.com/game/0022601230/box-score"
-        ],
-        [
-          "2026-12-05",
-          "@POR",
-          7,
-          "https://www.nba.com/game/0022601204/box-score"
-        ],
-        [
-          "2026-12-02",
-          "@DET",
-          5,
-          "https://www.nba.com/game/0022600327/box-score"
-        ],
-        [
-          "2026-12-01",
-          "@PHI",
-          7,
-          "https://www.nba.com/game/0022600320/box-score"
-        ],
-        [
-          "2026-11-29",
-          "LAL",
-          6,
-          "https://www.nba.com/game/0022600302/box-score"
-        ],
-        [
-          "2026-11-27",
-          "@MIN",
-          4,
-          "https://www.nba.com/game/0022600069/box-score"
-        ],
-        [
-          "2026-11-25",
-          "LAC",
-          4,
-          "https://www.nba.com/game/0022600059/box-score"
-        ],
-        [
-          "2026-11-23",
-          "@CHA",
-          5,
-          "https://www.nba.com/game/0022600287/box-score"
-        ],
-        [
-          "2026-11-21",
-          "@MIN",
-          5,
-          "https://www.nba.com/game/0022600277/box-score"
-        ],
-        [
-          "2026-11-19",
-          "GSW",
-          11,
-          "https://www.nba.com/game/0022600270/box-score"
-        ],
-        [
-          "2026-11-18",
-          "@CLE",
-          7,
-          "https://www.nba.com/game/0022600258/box-score"
-        ],
-        [
-          "2026-11-16",
-          "@WAS",
-          9,
-          "https://www.nba.com/game/0022600247/box-score"
-        ],
-        [
-          "2026-11-14",
-          "BKN",
-          8,
-          "https://www.nba.com/game/0022600234/box-score"
-        ],
-        [
-          "2026-11-13",
-          "@NOP",
-          5,
-          "https://www.nba.com/game/0022600038/box-score"
-        ],
-        [
-          "2026-11-11",
-          "DEN",
-          3,
-          "https://www.nba.com/game/0022600221/box-score"
-        ]
+      [
+        "2026-12-02",
+        "@DAL",
+        16,
+        "https://www.nba.com/game/0022600330/box-score"
       ],
-      "Wendell Carter Jr.|Rebounds": [
-        [
-          "2026-12-10",
-          "CHI",
-          11,
-          "https://www.nba.com/game/0022601217/box-score"
-        ],
-        [
-          "2026-12-06",
-          "@CLE",
-          7,
-          "https://www.nba.com/game/0022601207/box-score"
-        ],
-        [
-          "2026-12-02",
-          "@DAL",
-          9,
-          "https://www.nba.com/game/0022600330/box-score"
-        ],
-        [
-          "2026-11-29",
-          "@DET",
-          10,
-          "https://www.nba.com/game/0022600306/box-score"
-        ],
-        [
-          "2026-11-28",
-          "@WAS",
-          7,
-          "https://www.nba.com/game/0022600297/box-score"
-        ],
-        [
-          "2026-11-24",
-          "DET",
-          13,
-          "https://www.nba.com/game/0022600052/box-score"
-        ],
-        [
-          "2026-11-22",
-          "@WAS",
-          6,
-          "https://www.nba.com/game/0022600282/box-score"
-        ],
-        [
-          "2026-11-20",
-          "@BKN",
-          8,
-          "https://www.nba.com/game/0022600044/box-score"
-        ],
-        [
-          "2026-11-18",
-          "PHI",
-          8,
-          "https://www.nba.com/game/0022600261/box-score"
-        ],
-        [
-          "2026-11-16",
-          "@BOS",
-          3,
-          "https://www.nba.com/game/0022600245/box-score"
-        ],
-        [
-          "2026-11-13",
-          "MIL",
-          8,
-          "https://www.nba.com/game/0022600035/box-score"
-        ],
-        [
-          "2026-11-11",
-          "@UTA",
-          7,
-          "https://www.nba.com/game/0022600224/box-score"
-        ],
-        [
-          "2026-11-10",
-          "@SAC",
-          11,
-          "https://www.nba.com/game/0022600215/box-score"
-        ],
-        [
-          "2026-11-07",
-          "@GSW",
-          11,
-          "https://www.nba.com/game/0022600193/box-score"
-        ],
-        [
-          "2026-11-05",
-          "@PHX",
-          13,
-          "https://www.nba.com/game/0022600187/box-score"
-        ]
+      [
+        "2026-11-29",
+        "@DET",
+        7,
+        "https://www.nba.com/game/0022600306/box-score"
       ],
-      "Kris Murray|Punkte + Rebounds": [
-        [
-          "2026-12-08",
-          "SAS",
-          6,
-          "https://www.nba.com/game/0022601230/box-score"
-        ],
-        [
-          "2026-12-05",
-          "@POR",
-          16,
-          "https://www.nba.com/game/0022601204/box-score"
-        ],
-        [
-          "2026-12-02",
-          "@DET",
-          10,
-          "https://www.nba.com/game/0022600327/box-score"
-        ],
-        [
-          "2026-12-01",
-          "@PHI",
-          14,
-          "https://www.nba.com/game/0022600320/box-score"
-        ],
-        [
-          "2026-11-29",
-          "LAL",
-          16,
-          "https://www.nba.com/game/0022600302/box-score"
-        ],
-        [
-          "2026-11-27",
-          "@MIN",
-          12,
-          "https://www.nba.com/game/0022600069/box-score"
-        ],
-        [
-          "2026-11-25",
-          "LAC",
-          12,
-          "https://www.nba.com/game/0022600059/box-score"
-        ],
-        [
-          "2026-11-23",
-          "@CHA",
-          12,
-          "https://www.nba.com/game/0022600287/box-score"
-        ],
-        [
-          "2026-11-21",
-          "@MIN",
-          7,
-          "https://www.nba.com/game/0022600277/box-score"
-        ],
-        [
-          "2026-11-19",
-          "GSW",
-          1,
-          "https://www.nba.com/game/0022600270/box-score"
-        ],
-        [
-          "2026-11-18",
-          "@CLE",
-          5,
-          "https://www.nba.com/game/0022600258/box-score"
-        ],
-        [
-          "2026-11-16",
-          "@WAS",
-          1,
-          "https://www.nba.com/game/0022600247/box-score"
-        ],
-        [
-          "2026-11-14",
-          "BKN",
-          5,
-          "https://www.nba.com/game/0022600234/box-score"
-        ],
-        [
-          "2026-11-13",
-          "@NOP",
-          1,
-          "https://www.nba.com/game/0022600038/box-score"
-        ],
-        [
-          "2026-11-09",
-          "@TOR",
-          0,
-          "https://www.nba.com/game/0022600206/box-score"
-        ]
+      [
+        "2026-11-24",
+        "DET",
+        6,
+        "https://www.nba.com/game/0022600052/box-score"
       ],
-      "Dominick Barlow|Punkte": [
-        [
-          "2026-12-10",
-          "DET",
-          12,
-          "https://www.nba.com/game/0022601227/box-score"
-        ],
-        [
-          "2026-12-04",
-          "@ATL",
-          8,
-          "https://www.nba.com/game/0022601202/box-score"
-        ],
-        [
-          "2026-12-01",
-          "MEM",
-          16,
-          "https://www.nba.com/game/0022600320/box-score"
-        ],
-        [
-          "2026-11-27",
-          "@IND",
-          12,
-          "https://www.nba.com/game/0022600066/box-score"
-        ],
-        [
-          "2026-11-25",
-          "MIA",
-          9,
-          "https://www.nba.com/game/0022600055/box-score"
-        ],
-        [
-          "2026-11-23",
-          "POR",
-          6,
-          "https://www.nba.com/game/0022600288/box-score"
-        ],
-        [
-          "2026-11-21",
-          "MIL",
-          12,
-          "https://www.nba.com/game/0022600274/box-score"
-        ]
+      [
+        "2026-11-22",
+        "@WAS",
+        7,
+        "https://www.nba.com/game/0022600282/box-score"
       ],
-      "Dyson Daniels|Rebounds": [
-        [
-          "2026-12-08",
-          "BOS",
-          10,
-          "https://www.nba.com/game/0022601229/box-score"
-        ],
-        [
-          "2026-12-04",
-          "PHI",
-          10,
-          "https://www.nba.com/game/0022601202/box-score"
-        ],
-        [
-          "2026-12-02",
-          "IND",
-          7,
-          "https://www.nba.com/game/0022600336/box-score"
-        ],
-        [
-          "2026-12-01",
-          "@MIA",
-          9,
-          "https://www.nba.com/game/0022600321/box-score"
-        ],
-        [
-          "2026-11-29",
-          "@NYK",
-          9,
-          "https://www.nba.com/game/0022600307/box-score"
-        ],
-        [
-          "2026-11-27",
-          "@BOS",
-          6,
-          "https://www.nba.com/game/0022600068/box-score"
-        ],
-        [
-          "2026-11-22",
-          "DET",
-          14,
-          "https://www.nba.com/game/0022600280/box-score"
-        ],
-        [
-          "2026-11-20",
-          "CHA",
-          8,
-          "https://www.nba.com/game/0022600043/box-score"
-        ],
-        [
-          "2026-11-18",
-          "@OKC",
-          10,
-          "https://www.nba.com/game/0022600265/box-score"
-        ],
-        [
-          "2026-11-15",
-          "@MIL",
-          10,
-          "https://www.nba.com/game/0022600243/box-score"
-        ],
-        [
-          "2026-11-13",
-          "@CHI",
-          9,
-          "https://www.nba.com/game/0022600037/box-score"
-        ],
-        [
-          "2026-11-09",
-          "LAL",
-          6,
-          "https://www.nba.com/game/0022600203/box-score"
-        ],
-        [
-          "2026-11-07",
-          "BKN",
-          10,
-          "https://www.nba.com/game/0022600190/box-score"
-        ],
-        [
-          "2026-11-06",
-          "WAS",
-          9,
-          "https://www.nba.com/game/0022600025/box-score"
-        ],
-        [
-          "2026-11-04",
-          "@WAS",
-          16,
-          "https://www.nba.com/game/0022600174/box-score"
-        ]
+      [
+        "2026-11-20",
+        "@BKN",
+        13,
+        "https://www.nba.com/game/0022600044/box-score"
       ],
-      "Yaxel Lendeborg|Rebounds + Assists": [
-        [
-          "2026-12-10",
-          "DEN",
-          17,
-          "https://www.nba.com/game/0022601223/box-score"
-        ],
-        [
-          "2026-12-07",
-          "@NOP",
-          13,
-          "https://www.nba.com/game/0022601215/box-score"
-        ],
-        [
-          "2026-12-01",
-          "UTA",
-          11,
-          "https://www.nba.com/game/0022600326/box-score"
-        ],
-        [
-          "2026-11-29",
-          "LAC",
-          14,
-          "https://www.nba.com/game/0022600310/box-score"
-        ],
-        [
-          "2026-11-27",
-          "@POR",
-          9,
-          "https://www.nba.com/game/0022600074/box-score"
-        ],
-        [
-          "2026-11-25",
-          "SAC",
-          10,
-          "https://www.nba.com/game/0022600062/box-score"
-        ],
-        [
-          "2026-11-22",
-          "BOS",
-          11,
-          "https://www.nba.com/game/0022600286/box-score"
-        ],
-        [
-          "2026-11-19",
-          "@MEM",
-          15,
-          "https://www.nba.com/game/0022600270/box-score"
-        ],
-        [
-          "2026-11-18",
-          "@DAL",
-          9,
-          "https://www.nba.com/game/0022600267/box-score"
-        ],
-        [
-          "2026-11-16",
-          "@NOP",
-          11,
-          "https://www.nba.com/game/0022600251/box-score"
-        ],
-        [
-          "2026-11-13",
-          "@SAS",
-          8,
-          "https://www.nba.com/game/0022600040/box-score"
-        ],
-        [
-          "2026-11-11",
-          "@HOU",
-          10,
-          "https://www.nba.com/game/0022600225/box-score"
-        ],
-        [
-          "2026-11-09",
-          "NOP",
-          11,
-          "https://www.nba.com/game/0022600210/box-score"
-        ],
-        [
-          "2026-11-07",
-          "ORL",
-          11,
-          "https://www.nba.com/game/0022600193/box-score"
-        ],
-        [
-          "2026-11-05",
-          "MIA",
-          14,
-          "https://www.nba.com/game/0022600188/box-score"
-        ]
+      [
+        "2026-11-18",
+        "PHI",
+        8,
+        "https://www.nba.com/game/0022600261/box-score"
+      ],
+      [
+        "2026-11-16",
+        "@BOS",
+        9,
+        "https://www.nba.com/game/0022600245/box-score"
+      ],
+      [
+        "2026-11-13",
+        "MIL",
+        7,
+        "https://www.nba.com/game/0022600035/box-score"
+      ],
+      [
+        "2026-11-11",
+        "@UTA",
+        15,
+        "https://www.nba.com/game/0022600224/box-score"
+      ],
+      [
+        "2026-11-10",
+        "@SAC",
+        12,
+        "https://www.nba.com/game/0022600215/box-score"
+      ],
+      [
+        "2026-11-07",
+        "@GSW",
+        14,
+        "https://www.nba.com/game/0022600193/box-score"
+      ],
+      [
+        "2026-11-05",
+        "@PHX",
+        13,
+        "https://www.nba.com/game/0022600187/box-score"
+      ],
+      [
+        "2026-11-01",
+        "BOS",
+        11,
+        "https://www.nba.com/game/0022600154/box-score"
       ]
-    }
+    ],
+    "Jamal Murray|Punkte": [
+      [
+        "2026-12-10",
+        "@GSW",
+        17,
+        "https://www.nba.com/game/0022601223/box-score"
+      ],
+      [
+        "2026-12-06",
+        "SAC",
+        15,
+        "https://www.nba.com/game/0022601211/box-score"
+      ],
+      [
+        "2026-12-02",
+        "@PHI",
+        39,
+        "https://www.nba.com/game/0022600328/box-score"
+      ],
+      [
+        "2026-11-29",
+        "@TOR",
+        18,
+        "https://www.nba.com/game/0022600308/box-score"
+      ],
+      [
+        "2026-11-27",
+        "@UTA",
+        36,
+        "https://www.nba.com/game/0022600072/box-score"
+      ],
+      [
+        "2026-11-24",
+        "DAL",
+        20,
+        "https://www.nba.com/game/0022600054/box-score"
+      ],
+      [
+        "2026-11-22",
+        "@CHI",
+        45,
+        "https://www.nba.com/game/0022600283/box-score"
+      ],
+      [
+        "2026-11-20",
+        "HOU",
+        14,
+        "https://www.nba.com/game/0022600050/box-score"
+      ],
+      [
+        "2026-11-18",
+        "BOS",
+        21,
+        "https://www.nba.com/game/0022600266/box-score"
+      ],
+      [
+        "2026-11-16",
+        "PHX",
+        28,
+        "https://www.nba.com/game/0022600252/box-score"
+      ],
+      [
+        "2026-11-14",
+        "@NOP",
+        23,
+        "https://www.nba.com/game/0022600231/box-score"
+      ],
+      [
+        "2026-11-11",
+        "@MEM",
+        30,
+        "https://www.nba.com/game/0022600221/box-score"
+      ],
+      [
+        "2026-11-09",
+        "@HOU",
+        38,
+        "https://www.nba.com/game/0022600208/box-score"
+      ],
+      [
+        "2026-11-07",
+        "@IND",
+        16,
+        "https://www.nba.com/game/0022600189/box-score"
+      ],
+      [
+        "2026-11-04",
+        "TOR",
+        14,
+        "https://www.nba.com/game/0022600182/box-score"
+      ]
+    ],
+    "Cam Spencer|Assists": [
+      [
+        "2026-12-08",
+        "SAS",
+        6,
+        "https://www.nba.com/game/0022601230/box-score"
+      ],
+      [
+        "2026-12-05",
+        "@POR",
+        7,
+        "https://www.nba.com/game/0022601204/box-score"
+      ],
+      [
+        "2026-12-02",
+        "@DET",
+        5,
+        "https://www.nba.com/game/0022600327/box-score"
+      ],
+      [
+        "2026-12-01",
+        "@PHI",
+        7,
+        "https://www.nba.com/game/0022600320/box-score"
+      ],
+      [
+        "2026-11-29",
+        "LAL",
+        6,
+        "https://www.nba.com/game/0022600302/box-score"
+      ],
+      [
+        "2026-11-27",
+        "@MIN",
+        4,
+        "https://www.nba.com/game/0022600069/box-score"
+      ],
+      [
+        "2026-11-25",
+        "LAC",
+        4,
+        "https://www.nba.com/game/0022600059/box-score"
+      ],
+      [
+        "2026-11-23",
+        "@CHA",
+        5,
+        "https://www.nba.com/game/0022600287/box-score"
+      ],
+      [
+        "2026-11-21",
+        "@MIN",
+        5,
+        "https://www.nba.com/game/0022600277/box-score"
+      ],
+      [
+        "2026-11-19",
+        "GSW",
+        11,
+        "https://www.nba.com/game/0022600270/box-score"
+      ],
+      [
+        "2026-11-18",
+        "@CLE",
+        7,
+        "https://www.nba.com/game/0022600258/box-score"
+      ],
+      [
+        "2026-11-16",
+        "@WAS",
+        9,
+        "https://www.nba.com/game/0022600247/box-score"
+      ],
+      [
+        "2026-11-14",
+        "BKN",
+        8,
+        "https://www.nba.com/game/0022600234/box-score"
+      ],
+      [
+        "2026-11-13",
+        "@NOP",
+        5,
+        "https://www.nba.com/game/0022600038/box-score"
+      ],
+      [
+        "2026-11-11",
+        "DEN",
+        3,
+        "https://www.nba.com/game/0022600221/box-score"
+      ]
+    ],
+    "Wendell Carter Jr.|Rebounds": [
+      [
+        "2026-12-10",
+        "CHI",
+        11,
+        "https://www.nba.com/game/0022601217/box-score"
+      ],
+      [
+        "2026-12-06",
+        "@CLE",
+        7,
+        "https://www.nba.com/game/0022601207/box-score"
+      ],
+      [
+        "2026-12-02",
+        "@DAL",
+        9,
+        "https://www.nba.com/game/0022600330/box-score"
+      ],
+      [
+        "2026-11-29",
+        "@DET",
+        10,
+        "https://www.nba.com/game/0022600306/box-score"
+      ],
+      [
+        "2026-11-28",
+        "@WAS",
+        7,
+        "https://www.nba.com/game/0022600297/box-score"
+      ],
+      [
+        "2026-11-24",
+        "DET",
+        13,
+        "https://www.nba.com/game/0022600052/box-score"
+      ],
+      [
+        "2026-11-22",
+        "@WAS",
+        6,
+        "https://www.nba.com/game/0022600282/box-score"
+      ],
+      [
+        "2026-11-20",
+        "@BKN",
+        8,
+        "https://www.nba.com/game/0022600044/box-score"
+      ],
+      [
+        "2026-11-18",
+        "PHI",
+        8,
+        "https://www.nba.com/game/0022600261/box-score"
+      ],
+      [
+        "2026-11-16",
+        "@BOS",
+        3,
+        "https://www.nba.com/game/0022600245/box-score"
+      ],
+      [
+        "2026-11-13",
+        "MIL",
+        8,
+        "https://www.nba.com/game/0022600035/box-score"
+      ],
+      [
+        "2026-11-11",
+        "@UTA",
+        7,
+        "https://www.nba.com/game/0022600224/box-score"
+      ],
+      [
+        "2026-11-10",
+        "@SAC",
+        11,
+        "https://www.nba.com/game/0022600215/box-score"
+      ],
+      [
+        "2026-11-07",
+        "@GSW",
+        11,
+        "https://www.nba.com/game/0022600193/box-score"
+      ],
+      [
+        "2026-11-05",
+        "@PHX",
+        13,
+        "https://www.nba.com/game/0022600187/box-score"
+      ]
+    ],
+    "Kris Murray|Punkte + Rebounds": [
+      [
+        "2026-12-08",
+        "SAS",
+        6,
+        "https://www.nba.com/game/0022601230/box-score"
+      ],
+      [
+        "2026-12-05",
+        "@POR",
+        16,
+        "https://www.nba.com/game/0022601204/box-score"
+      ],
+      [
+        "2026-12-02",
+        "@DET",
+        10,
+        "https://www.nba.com/game/0022600327/box-score"
+      ],
+      [
+        "2026-12-01",
+        "@PHI",
+        14,
+        "https://www.nba.com/game/0022600320/box-score"
+      ],
+      [
+        "2026-11-29",
+        "LAL",
+        16,
+        "https://www.nba.com/game/0022600302/box-score"
+      ],
+      [
+        "2026-11-27",
+        "@MIN",
+        12,
+        "https://www.nba.com/game/0022600069/box-score"
+      ],
+      [
+        "2026-11-25",
+        "LAC",
+        12,
+        "https://www.nba.com/game/0022600059/box-score"
+      ],
+      [
+        "2026-11-23",
+        "@CHA",
+        12,
+        "https://www.nba.com/game/0022600287/box-score"
+      ],
+      [
+        "2026-11-21",
+        "@MIN",
+        7,
+        "https://www.nba.com/game/0022600277/box-score"
+      ],
+      [
+        "2026-11-19",
+        "GSW",
+        1,
+        "https://www.nba.com/game/0022600270/box-score"
+      ],
+      [
+        "2026-11-18",
+        "@CLE",
+        5,
+        "https://www.nba.com/game/0022600258/box-score"
+      ],
+      [
+        "2026-11-16",
+        "@WAS",
+        1,
+        "https://www.nba.com/game/0022600247/box-score"
+      ],
+      [
+        "2026-11-14",
+        "BKN",
+        5,
+        "https://www.nba.com/game/0022600234/box-score"
+      ],
+      [
+        "2026-11-13",
+        "@NOP",
+        1,
+        "https://www.nba.com/game/0022600038/box-score"
+      ],
+      [
+        "2026-11-09",
+        "@TOR",
+        0,
+        "https://www.nba.com/game/0022600206/box-score"
+      ]
+    ],
+    "Dominick Barlow|Punkte": [
+      [
+        "2026-12-10",
+        "DET",
+        12,
+        "https://www.nba.com/game/0022601227/box-score"
+      ],
+      [
+        "2026-12-04",
+        "@ATL",
+        8,
+        "https://www.nba.com/game/0022601202/box-score"
+      ],
+      [
+        "2026-12-01",
+        "MEM",
+        16,
+        "https://www.nba.com/game/0022600320/box-score"
+      ],
+      [
+        "2026-11-27",
+        "@IND",
+        12,
+        "https://www.nba.com/game/0022600066/box-score"
+      ],
+      [
+        "2026-11-25",
+        "MIA",
+        9,
+        "https://www.nba.com/game/0022600055/box-score"
+      ],
+      [
+        "2026-11-23",
+        "POR",
+        6,
+        "https://www.nba.com/game/0022600288/box-score"
+      ],
+      [
+        "2026-11-21",
+        "MIL",
+        12,
+        "https://www.nba.com/game/0022600274/box-score"
+      ]
+    ],
+    "Dyson Daniels|Rebounds": [
+      [
+        "2026-12-08",
+        "BOS",
+        10,
+        "https://www.nba.com/game/0022601229/box-score"
+      ],
+      [
+        "2026-12-04",
+        "PHI",
+        10,
+        "https://www.nba.com/game/0022601202/box-score"
+      ],
+      [
+        "2026-12-02",
+        "IND",
+        7,
+        "https://www.nba.com/game/0022600336/box-score"
+      ],
+      [
+        "2026-12-01",
+        "@MIA",
+        9,
+        "https://www.nba.com/game/0022600321/box-score"
+      ],
+      [
+        "2026-11-29",
+        "@NYK",
+        9,
+        "https://www.nba.com/game/0022600307/box-score"
+      ],
+      [
+        "2026-11-27",
+        "@BOS",
+        6,
+        "https://www.nba.com/game/0022600068/box-score"
+      ],
+      [
+        "2026-11-22",
+        "DET",
+        14,
+        "https://www.nba.com/game/0022600280/box-score"
+      ],
+      [
+        "2026-11-20",
+        "CHA",
+        8,
+        "https://www.nba.com/game/0022600043/box-score"
+      ],
+      [
+        "2026-11-18",
+        "@OKC",
+        10,
+        "https://www.nba.com/game/0022600265/box-score"
+      ],
+      [
+        "2026-11-15",
+        "@MIL",
+        10,
+        "https://www.nba.com/game/0022600243/box-score"
+      ],
+      [
+        "2026-11-13",
+        "@CHI",
+        9,
+        "https://www.nba.com/game/0022600037/box-score"
+      ],
+      [
+        "2026-11-09",
+        "LAL",
+        6,
+        "https://www.nba.com/game/0022600203/box-score"
+      ],
+      [
+        "2026-11-07",
+        "BKN",
+        10,
+        "https://www.nba.com/game/0022600190/box-score"
+      ],
+      [
+        "2026-11-06",
+        "WAS",
+        9,
+        "https://www.nba.com/game/0022600025/box-score"
+      ],
+      [
+        "2026-11-04",
+        "@WAS",
+        16,
+        "https://www.nba.com/game/0022600174/box-score"
+      ]
+    ],
+    "Yaxel Lendeborg|Rebounds + Assists": [
+      [
+        "2026-12-10",
+        "DEN",
+        17,
+        "https://www.nba.com/game/0022601223/box-score"
+      ],
+      [
+        "2026-12-07",
+        "@NOP",
+        13,
+        "https://www.nba.com/game/0022601215/box-score"
+      ],
+      [
+        "2026-12-01",
+        "UTA",
+        11,
+        "https://www.nba.com/game/0022600326/box-score"
+      ],
+      [
+        "2026-11-29",
+        "LAC",
+        14,
+        "https://www.nba.com/game/0022600310/box-score"
+      ],
+      [
+        "2026-11-27",
+        "@POR",
+        9,
+        "https://www.nba.com/game/0022600074/box-score"
+      ],
+      [
+        "2026-11-25",
+        "SAC",
+        10,
+        "https://www.nba.com/game/0022600062/box-score"
+      ],
+      [
+        "2026-11-22",
+        "BOS",
+        11,
+        "https://www.nba.com/game/0022600286/box-score"
+      ],
+      [
+        "2026-11-19",
+        "@MEM",
+        15,
+        "https://www.nba.com/game/0022600270/box-score"
+      ],
+      [
+        "2026-11-18",
+        "@DAL",
+        9,
+        "https://www.nba.com/game/0022600267/box-score"
+      ],
+      [
+        "2026-11-16",
+        "@NOP",
+        11,
+        "https://www.nba.com/game/0022600251/box-score"
+      ],
+      [
+        "2026-11-13",
+        "@SAS",
+        8,
+        "https://www.nba.com/game/0022600040/box-score"
+      ],
+      [
+        "2026-11-11",
+        "@HOU",
+        10,
+        "https://www.nba.com/game/0022600225/box-score"
+      ],
+      [
+        "2026-11-09",
+        "NOP",
+        11,
+        "https://www.nba.com/game/0022600210/box-score"
+      ],
+      [
+        "2026-11-07",
+        "ORL",
+        11,
+        "https://www.nba.com/game/0022600193/box-score"
+      ],
+      [
+        "2026-11-05",
+        "MIA",
+        14,
+        "https://www.nba.com/game/0022600188/box-score"
+      ]
+    ]
   }
 }

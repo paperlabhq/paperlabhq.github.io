@@ -2,13 +2,25 @@
 // Key analysis translations by source text so edited entries never show a stale translation.
 const paperLabLocales = {
   ui: {
-    "Seit 12. Dezember 2026": ["Since 12 December 2026","С 12 декабря 2026 года","Desde el 12 de diciembre de 2026"],
-    "Kombi": ["Double","Экспресс","Doble"],
-    "VIP-Gruppe beitreten": ["Join VIP group","Вступить в VIP-группу","Unirse al grupo VIP"],
-    "Modellrechnung mit 100 u Startkapital. Ein Prozent Einsatz entspricht 1 u. Die Bilanz basiert auf den Originalquoten von Expert NBA.": ["Model starting at 100 u. Each 1% stake equals 1 u. Results use the original odds published by Expert NBA.","Модель со стартовым балансом 100 u. Каждому 1 % ставки соответствует 1 u. Расчёт по исходным коэффициентам Expert NBA.","Modelo con un saldo inicial de 100 u. Cada 1 % equivale a 1 u. Se aplican las cuotas originales de Expert NBA."],
-    "Die Vorschauen fassen die Analysen von Expert NBA zusammen. Die Nachanalysen basieren auf den Spielberichten.": ["Previews summarize Expert NBA’s analysis. Reviews draw on the official box scores.","В прогнозах кратко изложен анализ Expert NBA. Обзоры основаны на официальных протоколах матчей.","Las previas resumen los análisis de Expert NBA. Las reseñas se basan en las estadísticas oficiales."],
-    "Modellrechnung mit den Originalquoten von Expert NBA": ["Model based on Expert NBA’s published odds","Расчёт по исходным коэффициентам Expert NBA","Modelo basado en las cuotas publicadas por Expert NBA"],
-    "Unabhängiges Journal ohne Verbindung zur NBA oder EuroLeague.": ["Independent journal unaffiliated with the NBA or EuroLeague.","Независимый журнал, не связанный с НБА или Евролигой.","Diario independiente sin afiliación a la NBA ni a la Euroliga."],
+    "{0} gewertete Tipps an einem Spieltag · Die Werte zeigen den bisherigen Verlauf.": ["{0} decided picks on one game day · Figures reflect results to date.", "{0} ставок с исходом за один игровой день · Показаны результаты на текущую дату.", "{0} apuestas decididas en una jornada · Las cifras reflejan los resultados hasta hoy."],
+    "Expert NBA · Wettjournal": ["Expert NBA · Betting journal", "Expert NBA · Журнал ставок", "Expert NBA · Diario de apuestas"],
+    "Persönliches Journal": ["Personal journal", "Личный журнал", "Diario personal"],
+    "Leseansicht": ["Read-only", "Только просмотр", "Solo lectura"],
+    "Dieses Journal ist unabhängig von der NBA und der EuroLeague.": ["This journal is independent of the NBA and EuroLeague.", "Этот журнал не связан с НБА и Евролигой.", "Este diario es independiente de la NBA y la Euroliga."],
+    "Kombi": ["Double", "Экспресс", "Doble"],
+    "Expert NBA · Privates Journal": ["Expert NBA · Private journal", "Expert NBA · Личный журнал", "Expert NBA · Diario privado"],
+    "Expert NBA · Privates Wettjournal": ["Expert NBA · Private betting journal", "Expert NBA · Личный журнал ставок", "Expert NBA · Diario privado de apuestas"],
+    "Dieses private Journal ist unabhängig von der NBA und der EuroLeague.": ["This private journal is independent of the NBA and EuroLeague.", "Этот личный журнал не связан с НБА и Евролигой.", "Este diario privado es independiente de la NBA y la Euroliga."],
+    "Privates Journal": ["Private journal", "Личный журнал", "Diario privado"],
+    "Startkapital offen": ["Starting balance unspecified", "Начальный баланс не указан", "Saldo inicial sin especificar"],
+    "Originalquote": ["Original odds", "Исходный коэффициент", "Cuota original"],
+    "Tip-off laut Post": ["Tip-off as posted", "Начало по публикации", "Inicio según el mensaje"],
+    "Kommentar": ["Comment", "Комментарий", "Comentario"],
+    "PaperLabHQ – Privates Journal": ["PaperLabHQ – Private journal", "PaperLabHQ – Личный журнал", "PaperLabHQ – Diario privado"],
+    "Privates Journal für NBA und EuroLeague mit Ergebnissen und Auswertungen.": ["Private NBA and EuroLeague journal with results and analysis.", "Личный журнал НБА и Евролиги с результатами и аналитикой.", "Diario privado de NBA y Euroliga con resultados y análisis."],
+    "PaperLab · Privates Wettjournal": ["PaperLab · Private betting journal", "PaperLab · Личный журнал ставок", "PaperLab · Diario privado de apuestas"],
+    "Privater Zugriff": ["Private access", "Закрытый доступ", "Acceso privado"],
+    "Seit über 10 Jahren im Sportwetten-Geschäft aktiv, spezialisiert auf Spielerwetten in NBA und EuroLeague. Gewinne und Verluste werden im Journal erfasst.": ["Over 10 years in sports betting, specialising in NBA and EuroLeague player props. The journal tracks wins and losses.", "Более 10 лет в спортивных ставках, специализация — ставки на игроков НБА и Евролиги. Журнал учитывает выигрыши и проигрыши.", "Más de 10 años en apuestas deportivas, con especialización en jugadores de la NBA y la Euroliga. El diario registra las apuestas ganadas y perdidas."],
     "Monat": ["Month", "Месяц", "Mes"],
     "Alle Monate": ["All months", "Все месяцы", "Todos los meses"],
     "Alle Märkte": ["All markets", "Все рынки", "Todos los mercados"],
@@ -20,19 +32,24 @@ const paperLabLocales = {
     "Einsätze gewonnener und verlorener Tipps": ["Stakes from wins and losses", "Сумма выигравших и проигравших ставок", "Importe de apuestas ganadas y perdidas"],
     "{0} Spieltag": ["{0} game day", "Игровой день: {0}", "{0} jornada"],
     "{0} Spieltage": ["{0} game days", "Игровых дней: {0}", "{0} jornadas"],
-    "Ein Tipp": ["1 pick", "1 ставка", "1 pronóstico"],
-    "{0} · {1} · {2} Siege · {3} Niederlagen · {4} Void · {5} offen": ["{0} · {1} · {2} wins · {3} losses · {4} void · {5} open", "{0} · {1} · победы: {2} · поражения: {3} · возвраты: {4} · открытые: {5}", "{0} · {1} · {2} ganados · {3} perdidos · {4} nulos · {5} abiertos"],
+    "{0} Tipps · {1} · {2} Siege · {3} Niederlagen · {4} Void · {5} offen": ["{0} picks · {1} · {2} wins · {3} losses · {4} void · {5} open", "Ставки: {0} · {1} · победы: {2} · поражения: {3} · возвраты: {4} · открытые: {5}", "{0} pronósticos · {1} · {2} ganados · {3} perdidos · {4} nulos · {5} abiertos"],
     "Keine Tipps für diese Auswahl.": ["No picks match these filters.", "Нет ставок по выбранным фильтрам.", "No hay pronósticos para estos filtros."],
     "Profit nach Spieltag": ["Profit by game day", "Прибыль по игровым дням", "Beneficio por jornada"],
     "Öffne einen Spieltag für die zugehörigen Tipps.": ["Open a game day to see its picks.", "Откройте игровой день, чтобы увидеть ставки.", "Abre una jornada para ver sus pronósticos."],
     "Kumuliert": ["Cumulative", "Накоплено", "Acumulado"],
-    "Ein weiterer offener Tipp ist privat.": ["One other open pick is private.", "Ещё одна открытая ставка скрыта.", "Hay un pronóstico abierto privado."],
-    "{0} weitere offene Tipps sind privat.": ["{0} other open picks are private.", "Другие скрытые открытые ставки: {0}.", "Hay {0} pronósticos abiertos privados."],
+    "Für {0} offene Tipps liegen nur Tageszahlen vor.": ["Only daily totals are available for {0} open picks.", "Для {0} открытых ставок доступны только дневные итоги.", "Solo hay totales diarios para {0} pronósticos abiertos."],
     "Siege": ["Wins", "Победы", "Aciertos"],
     "Gratis-Tipps": ["Free Picks", "Бесплатные прогнозы", "Pronósticos gratis"],
 "Dein Analyst": ["Your analyst", "Ваш аналитик", "Tu analista"],
+"Seit über 10 Jahren im Sportwetten-Geschäft aktiv, spezialisiert auf Spielerwetten in NBA und EuroLeague. Jeder Tipp wird öffentlich dokumentiert, Gewinne wie Verluste.": [
+  "Active in sports betting for over 10 years, specialised in NBA and EuroLeague player props. Every pick is logged publicly, wins and losses.",
+  "Более 10 лет в спортивных ставках, специализация — ставки на игроков NBA и Евролиги. Каждый прогноз публикуется открыто: и выигрышные, и проигрышные.",
+  "Más de 10 años en las apuestas deportivas, especializado en apuestas a jugadores de la NBA y la Euroliga. Cada pick se registra públicamente, ganados y perdidos."
+],
+"10+ Jahre Erfahrung": ["10+ years of experience", "Более 10 лет опыта", "Más de 10 años de experiencia"],
 "NBA × EuroLeague": ["NBA × EuroLeague", "NBA × Евролига", "NBA × Euroliga"],
 "Jeder Tipp dokumentiert": ["Every pick logged", "Каждый прогноз задокументирован", "Cada pick registrado"],
+"Papierjournal mit simulierten Einsätzen": ["Paper journal, simulated stakes", "Бумажный журнал, виртуальные ставки", "Diario en papel, apuestas simuladas"],
 "Kostenlosen Kanal beitreten": ["Join free channel", "Вступить в бесплатный канал", "Unirse al canal gratuito"],
 "VIP-Zugang anfragen": ["Get VIP access", "Получить VIP-доступ", "Pedir acceso VIP"],
 "Letzte Ergebnisse": ["Latest results", "Последние результаты", "Últimos resultados"],
@@ -74,10 +91,10 @@ const paperLabLocales = {
     "Linie": ["Line","Линия","Línea"],
     "{0} über dem Ziel": ["{0} above target","на {0} выше цели","{0} por encima del objetivo"],
     "{0} gefehlt": ["{0} short","не хватило {0}","faltó {0}"],
-    "Expert NBA – Öffentliches Wettjournal für NBA und EuroLeague": [
-      "Expert NBA – NBA × EuroLeague Betting Journal",
-      "Expert NBA – журнал ставок на НБА и Евролигу",
-      "Expert NBA – Diario de apuestas NBA × Euroliga"
+    "PaperLab – Öffentliches Wettjournal für NBA und EuroLeague": [
+      "PaperLab – NBA × EuroLeague Betting Journal",
+      "PaperLab – журнал ставок на НБА и Евролигу",
+      "PaperLab – Diario de apuestas NBA × Euroliga"
     ],
     "Öffentliches Wettjournal für NBA und EuroLeague mit Statistiken, Verlauf und Nachanalysen.": [
       "Public NBA and EuroLeague betting journal with stats, results and post-game analysis.",
@@ -389,10 +406,10 @@ const paperLabLocales = {
       "Фото игрока, коэффициент, сумма и обоснование ставки",
       "Foto, cuota, importe y razonamiento de cada apuesta"
     ],
-    "Expert NBA · Öffentliches Wettjournal": [
-      "Expert NBA · Public betting journal",
-      "Expert NBA · Публичный журнал ставок",
-      "Expert NBA · Diario público de apuestas"
+    "PaperLab · Öffentliches Wettjournal": [
+      "PaperLab · Public betting journal",
+      "PaperLab · Публичный журнал ставок",
+      "PaperLab · Diario público de apuestas"
     ],
     "Bilanz nach hinterlegten Quoten und Einsätzen": [
       "Balance based on recorded odds and stakes",
@@ -938,6 +955,11 @@ const paperLabLocales = {
       "NBA × EuroLeague Journal",
       "Журнал НБА × Евролига",
       "Diario NBA × Euroliga"
+    ],
+    "PaperLab ist unabhängig von der NBA und der EuroLeague.": [
+      "PaperLab is independent of the NBA and EuroLeague.",
+      "PaperLab — независимый проект, не связанный с НБА и Евролигой.",
+      "PaperLab es independiente de la NBA y la Euroliga."
     ],
     "Spieltage (inkl. offen)": [
       "Game days (incl. open)",
