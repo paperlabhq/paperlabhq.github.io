@@ -1,40 +1,21 @@
-# PaperLabHQ – öffentliches NBA- und EuroLeague-Wettjournal
+# Expert NBA · Öffentliches Journal
 
-**Öffentliche Webseite:** https://paperlabhq.github.io/
+[Zum Journal](https://paperlabhq.github.io/)
 
-Dieses Repository ist die **maßgebliche Datenquelle** für die öffentliche, schreibgeschützte Ansicht. Die GitHub-Pages-Seite lädt abgerechnete Tipps aus `journal-data.json`. Offene Tipps erscheinen mit ihrer Anzahl pro Datum. Ein bestätigter Free Pick pro Spieltag kann bereits vor der Abrechnung sichtbar sein.
+Dieses unabhängige Journal erfasst ab dem Spieltag 12. Dezember 2026 ausschließlich Tipps von Expert NBA. Die Website ist schreibgeschützt.
 
-## Update-Workflow
+## Bilanz
 
-1. Vor Änderungen die aktuelle `journal-data.json` vom `main`-Branch laden; keine alten lokalen Kopien überschreiben lassen.
-2. Neue Tipps nur nach ausdrücklicher Bestätigung des Nutzers als gespielt eintragen. Spielergebnis und Start-/Einsatzwerte nicht erfinden.
-3. Nach Spielende die tatsächlichen Spielerstatistiken anhand eines verlässlichen Boxscores verifizieren; Treffer/Verlust oder DNP/Void korrekt eintragen und die Nachanalyse dokumentieren.
-4. Die bereits vorhandenen Datensätze, IDs, Quoten und Einsatzwerte unverändert lassen, soweit keine konkrete Korrektur beauftragt wurde.
-5. Offene Tipps privat führen. Öffentlich enthält `openByDate` pro Spieltag nur die Anzahl, zum Beispiel `{"2026-11-12": 4}`. Die Liste `bets` enthält abgerechnete Tipps mit Status `win`, `loss` oder `void` und höchstens einen ausdrücklich freigegebenen offenen Tipp pro Spieltag mit `publicPick: "free"`. Bei genau einem weiteren offenen Tipp keine Tagesaggregate veröffentlichen, aus denen sich sein Einsatz oder seine Quote ableiten lassen.
-6. Beim Abrechnen die betreffenden Tipps in `bets` aufnehmen, den Tageszähler entsprechend senken und Einträge mit Anzahl null aus `openByDate` entfernen. `journal-data.json` und den eingebetteten JSON-Stand in `index.html` im selben Commit aktualisieren. Danach GitHub Pages prüfen. Die Versionsnummer bleibt bei reinen Wett- und Ergebnisupdates gleich.
+- Die Modellrechnung startet bei 100 Units. Jeder Prozentpunkt des angegebenen Einsatzes entspricht einer Unit des Startkapitals. Es gibt keine automatische Wiederanlage.
+- Für jeden Schein gelten die von Expert NBA angegebene Linie, Quote und Gewichtung. Der erste genannte Buchmacher erscheint in der Übersicht. Die Detailansicht zeigt alle genannten Anbieter.
+- Eine Kombi zählt einmal. Ihre Teilwetten stehen unter `legs`. Ein Void verändert die Bilanz nicht. Für die Trefferquote zählen gewonnene und verlorene Scheine. Der ROI bezieht sich auf deren gesamten Einsatz.
+- Datum ist der Spieltag. Die Uhrzeit zeigt den Spielbeginn in deutscher Ortszeit an. Spiele nach Mitternacht können am nächsten Kalendertag beginnen.
 
-## Verbindlicher Analyse-Standard
+## Aktualisierung
 
-Der **vollständige, aktuelle Master-Prompt** für NBA-/EuroLeague-Player-Prop-Analysen ist in [ANALYSE_STANDARD.md](ANALYSE_STANDARD.md) dokumentiert. **Diese Datei hat für neue Analysen Vorrang vor den verkürzten Hinweisen unten.** Insbesondere: keine Tipps ohne bestätigte Quote, exakte L5/L10/L20-Game-Logs, relevante historische On/Off-Vergleiche, vorsichtige EV-Schätzung, maximal zwei Picks pro Matchup, und keine Pflicht zu wetten.
-
-## Verbindliche Regeln für künftige Picks (zuletzt aktualisiert 11.11.2026)
-
-- **Pro NBA-/EuroLeague-Spiel maximal ZWEI platzierte Tipps insgesamt**. Das Limit gilt für alle Spieler und erlaubten Marktarten zusammen (Punkte, Assists, Rebounds, Dreier und Kombimärkte P+R, P+A, R+A, PRA). Nicht drei Tipps aus demselben Matchup empfehlen oder spielen lassen.
-- Die Obergrenze ist keine Pflicht, zwei Wetten zu finden. Nur Picks mit fundierter Markt-/Quotenprüfung und einem plausiblen positiven Erwartungswert empfehlen; bei unklarem Vorteil auslassen.
-- **Steals, Blocks und Steals + Blocks nicht analysieren oder empfehlen.** Dies ist eine ausdrückliche Nutzerpräferenz wegen der hohen Varianz dieser seltenen Ereignisse, nicht eine technische Einschränkung des Bots.
-- Rotation, Ausfälle, tatsächlich vergleichbare On/Off-Game-Logs, Spielminuten, Spieltempo, Matchup sowie Korrelation mehrerer Props berücksichtigen. Historische Trefferquoten nicht als sichere Prognosen behandeln.
-- Nur tatsächliche bestätigte Quoten und Buchmacher nennen, und ohne ausdrückliche Bestätigung keine Einsätze verändern.
-
-## Lessons learned – 09.11.2026
-
-- SAS @ PHX wurde mit drei Props überbelegt (Harper, Bridges, Castle); daraus folgten 1 Sieg und 2 Niederlagen. Die Partie endete 122:96. Gemeinsame Spielverlaufsrisiken künftig durch die 2-Picks-Grenze begrenzen.
-- Stephon Castle erzielte 4 Punkte + 8 Rebounds bei einer Linie von 19,5 P+R trotz seiner zuvor starken kleinen 10-Spiele-Stichprobe; Trefferquoten aus kleinen Samples nicht übergewichten.
-- Daniel Gafford erzielte 0 Blocks bei Over 1,5; historische Lehre: Die hohe Varianz seltener Defensivstatistiken kann kurze Treffer-Serien irreführend machen. Seit 11.11.2026 sind Steals-/Blocks-Märkte auf ausdrücklichen Nutzerwunsch ausgeschlossen.
-- Austin Reaves spielte krankheitsbedingt nicht; als DNP/Void im simulierten Journal verbucht. Eine reale Buchmacherabrechnung muss separat geprüft werden.
-
-## Dateien
-
-- `index.html` – öffentliches Dashboard
-- `journal-data.json` – abgerechnete Tipps und Anzahl der offenen Tipps je Spieltag
-
-Die alte Seite unter `cl0ckh0us3.github.io/paperlab/` dient nicht mehr als primäre Veröffentlichungsquelle. Dieses Repository ist die aktuelle Produktionsversion.
+1. Vor dem Bearbeiten den aktuellen Stand von `main` laden. Die öffentliche Datei `journal-data.json` verwendet `journalMode: "expert-nba-public"` und `unit: "u"`.
+2. Noch offene Tipps nur als Anzahl in `openByDate` führen. Ein ausdrücklich freigegebener Free Pick pro Spieltag kann mit `publicPick: "free"` sichtbar sein. Keine Rückschlüsse auf einzelne offene VIP-Tipps über Summen ermöglichen.
+3. Sobald die Ergebnisse vorliegen, jeden Spieler im offiziellen Boxscore prüfen. Den Marktwert und die Quelle festhalten, den Status setzen und den Tageszähler korrigieren. Den bisherigen Datenbestand ab dem Journalstart bei Aktualisierungen erhalten.
+4. Eine kurze Zusammenfassung der Vorschau unter `summary` und die Nachanalyse unter `review` für Deutsch, Englisch, Russisch und Spanisch pflegen. Beobachtungen aus dem Spielbericht und mögliche Ursachen unterscheiden. Keine vollständigen VIP-Nachrichten oder persönlichen Wettdaten veröffentlichen.
+5. Die letzten Spiele der Spieler unter `gameHistories` beziehen sich auf die Zeit vor dem jeweiligen Spieltag. Bei mehrfach vorkommenden Spieler-Markt-Paaren den Verlauf pro Spieltag speichern, damit historische Auswertungen unverändert bleiben.
+6. Den JSON-Stand in `index.html` unter `seed-data` und in `journal-data.json` gemeinsam aktualisieren. Anschließend die veröffentlichte Seite, die Navigation, den Kalender und die Bilanz prüfen.
