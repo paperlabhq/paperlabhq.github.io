@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-14T13:53:28.303Z",
+  "publicUpdatedAt": "2026-12-14T21:42:14.586Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -775,6 +775,180 @@
             "status": "open",
             "tipoffCET": "2026-12-15T02:10",
             "preview": "Going again with the well known under we already had in out VIP this season many times. Rollins is playing terrible this season and he is under this line on 16 out of 21 games with Herro and Jaquez active this season averaging only 17.5 PRA. He played 20 and 17 minutes last two games and in matches with less than 30 min playing time he is under this line on 15 out of 18 games with Herro and Jaquez active this season averaging 16.7 PRA. Dallas are 7th best vs PNR Ball Handlers and 11th best in PRA vs guards this season so this is not easy matchup for Rollins as well. Give us the under once again. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Julius Randle",
+      "teamCode": "BKN",
+      "matchup": "BKN vs DET",
+      "market": "Punkte",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 20.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-15T01:10",
+      "id": 14,
+      "date": "2026-12-15",
+      "book": "20bet",
+      "stake": 25,
+      "odds": 1.81,
+      "preview": "Everybody is OUT in Nets team and Randle is going to have the ball in his hands all night. Only risk here is a blowout but Pistons with all their injured players are not that strong than they use to be so I will take my chances here. Low line for Randle with Traore, Murphy, Wagner and Porter all out tonight. Good luck!",
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "betano",
+          "superbet",
+          "pinnacle"
+        ],
+        "postedTipoff": "01:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Julius Randle",
+            "teamCode": "BKN",
+            "matchup": "BKN vs DET",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 20.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T01:10",
+            "preview": "Everybody is OUT in Nets team and Randle is going to have the ball in his hands all night. Only risk here is a blowout but Pistons with all their injured players are not that strong than they use to be so I will take my chances here. Low line for Randle with Traore, Murphy, Wagner and Porter all out tonight. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Gui Santos",
+      "teamCode": "GSW",
+      "matchup": "GSW vs MEM",
+      "market": "Punkte",
+      "sport": "NBA",
+      "operator": "Under",
+      "line": 9.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-15T02:10",
+      "id": 15,
+      "date": "2026-12-15",
+      "book": "Tipico",
+      "stake": 25,
+      "odds": 1.95,
+      "preview": "Green was at shootaround so I expect him to play. Santos is averaging 6.4 points with Curry and Green active this season while we get this line set at 9.5!! Also playing against Grizzlies who are terrible matchup for him ranked 7th best vs forwards, 10th best vs spot up, 6th best vs C&S!! In one game with Green and Curry active against Grizzlies this season he scored only 5 points and took only 3 shots. Good luck!",
+      "expert": {
+        "odds": 1.85,
+        "stakePct": 5,
+        "books": [
+          "betano",
+          "bwin",
+          "pinnacle"
+        ],
+        "postedTipoff": "02:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Gui Santos",
+            "teamCode": "GSW",
+            "matchup": "GSW vs MEM",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Under",
+            "line": 9.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T02:10",
+            "preview": "Green was at shootaround so I expect him to play. Santos is averaging 6.4 points with Curry and Green active this season while we get this line set at 9.5!! Also playing against Grizzlies who are terrible matchup for him ranked 7th best vs forwards, 10th best vs spot up, 6th best vs C&S!! In one game with Green and Curry active against Grizzlies this season he scored only 5 points and took only 3 shots. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Onyeka Okongwu",
+      "teamCode": "ATL",
+      "matchup": "ATL @ PHX",
+      "market": "Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 11.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-15T03:10",
+      "id": 16,
+      "date": "2026-12-15",
+      "book": "Rabona",
+      "stake": 25,
+      "odds": 2,
+      "preview": "Suns are ranked dead last in giving RA to centers this season. If we add that Jalen Johnson is going to be out for the Hawks tonight who is one of their best rebounders then this play has a lot of sense. In three games without Jalen in the team Okongwu is over this line in all three of them averaging 14,7 RA in those games. Good luck!",
+      "expert": {
+        "odds": 1.75,
+        "stakePct": 6,
+        "books": [
+          "betano"
+        ],
+        "postedTipoff": "03:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Onyeka Okongwu",
+            "teamCode": "ATL",
+            "matchup": "ATL @ PHX",
+            "market": "Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 10.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T03:10",
+            "preview": "Suns are ranked dead last in giving RA to centers this season. If we add that Jalen Johnson is going to be out for the Hawks tonight who is one of their best rebounders then this play has a lot of sense. In three games without Jalen in the team Okongwu is over this line in all three of them averaging 14,7 RA in those games. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Jaren Jackson Jr.",
+      "teamCode": "UTA",
+      "matchup": "MIN @ UTA",
+      "market": "Punkte",
+      "sport": "NBA",
+      "operator": "Under",
+      "line": 15.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-15T03:10",
+      "id": 17,
+      "date": "2026-12-15",
+      "book": "22bet",
+      "stake": 25,
+      "odds": 1.79,
+      "preview": "Jaren is upgraded to questionable here if he plays I hope for an easy win if not we get our money back. He is averaging 16 points per 26 minutes on average this season. If he plays I expect him to be heavily limited and I see him playing 18 to 22 minutes playing time. If he is averaging 16 per 26 then per 19.5 minutes his average is 12 points. while we got a 15.5 points line. I have this line being 12.5 and no bigger than that. Let's take the under. Good luck!",
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "betano",
+          "superbet",
+          "pinnacle"
+        ],
+        "postedTipoff": "03:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Jaren Jackson Jr.",
+            "teamCode": "UTA",
+            "matchup": "MIN @ UTA",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Under",
+            "line": 15.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T03:10",
+            "preview": "Jaren is upgraded to questionable here if he plays I hope for an easy win if not we get our money back. He is averaging 16 points per 26 minutes on average this season. If he plays I expect him to be heavily limited and I see him playing 18 to 22 minutes playing time. If he is averaging 16 per 26 then per 19.5 minutes his average is 12 points. while we got a 15.5 points line. I have this line being 12.5 and no bigger than that. Let's take the under. Good luck!"
           }
         ]
       }
