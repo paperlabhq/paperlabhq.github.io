@@ -475,7 +475,7 @@
       "operator": "Over",
       "line": 18.5,
       "actual": null,
-      "status": "open",
+      "status": "loss",
       "id": 8,
       "date": "2026-12-13",
       "book": "Betsider",
@@ -489,7 +489,7 @@
           "Sportsbet"
         ],
         "postedTipoff": "21:10",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Trey Murphy III",
@@ -500,9 +500,180 @@
             "operator": "Over",
             "line": 17.5,
             "actual": null,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-13T21:10",
             "preview": "With Porter Jr gone there are no other high usg players in this Brooklyn team expect Randle so that means that Murphy is going to have big usg at the start in his first game playing tonight. He is over on 83 out of 89 games with USG bigger than 20% in the last three season averaging 27 PA in those games. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Tyrese Maxey",
+      "teamCode": "PHI",
+      "matchup": "PHI @ ORL",
+      "market": "Punkte",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 23.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-15T01:10",
+      "preview": "Playing against Orlando who are playing single coverage so I expect Maxey to dominate once again here. These two teams just played 2 days ago and Maxey scored 29 points in that game where he did not make a single three pointer. Brown is still out, Embiid also playing like a shit, Lebron is 55 years old so I expect Maxey to dominate here once again. Averaging 25 points in the season and in a great matchup I do not see why this line is set this low. Maxey said by himself after the game vs Detroit that he need to be more aggressive and to play better so here we go let's trust him tonight. Good luck!",
+      "id": 9,
+      "date": "2026-12-15",
+      "book": "Betlabel",
+      "stake": 25,
+      "odds": 1.9,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "01:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Tyrese Maxey",
+            "teamCode": "PHI",
+            "matchup": "PHI @ ORL",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 23.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T01:10",
+            "preview": "Playing against Orlando who are playing single coverage so I expect Maxey to dominate once again here. These two teams just played 2 days ago and Maxey scored 29 points in that game where he did not make a single three pointer. Brown is still out, Embiid also playing like a shit, Lebron is 55 years old so I expect Maxey to dominate here once again. Averaging 25 points in the season and in a great matchup I do not see why this line is set this low. Maxey said by himself after the game vs Detroit that he need to be more aggressive and to play better so here we go let's trust him tonight. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Kris Murray",
+      "teamCode": "MEM",
+      "matchup": "GSW @ MEM",
+      "market": "Rebounds",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 3.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-15T02:10",
+      "preview": "Going back again with Kris here since he cashed with ease for us last game against Bucks and few times before that. He never disappointed us so let's give him another chance. After the injury of Boozer, Kris is playing big minutes so I expect another game with 22+ minutes for him tonight against Warriors. He is over on 6 out of 9 games with 22+ minutes playing time averaging 5 rebounds and 10.5 rebounds chances in those games. Warriors are undersized so I think Kris can do great rebounding here. Good luck!",
+      "id": 10,
+      "date": "2026-12-15",
+      "book": "Betlabel",
+      "stake": 25,
+      "odds": 2.1,
+      "expert": {
+        "odds": 2.1,
+        "stakePct": 5,
+        "books": [
+          "sportsbet"
+        ],
+        "postedTipoff": "02:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Kris Murray",
+            "teamCode": "MEM",
+            "matchup": "GSW @ MEM",
+            "market": "Rebounds",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 3.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T02:10",
+            "preview": "Going back again with Kris here since he cashed with ease for us last game against Bucks and few times before that. He never disappointed us so let's give him another chance. After the injury of Boozer, Kris is playing big minutes so I expect another game with 22+ minutes for him tonight against Warriors. He is over on 6 out of 9 games with 22+ minutes playing time averaging 5 rebounds and 10.5 rebounds chances in those games. Warriors are undersized so I think Kris can do great rebounding here. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Cam Spencer + Wendell Carter Jr.",
+      "market": "Kombi",
+      "operator": "",
+      "line": null,
+      "actual": null,
+      "matchup": "",
+      "tipoffCET": "2026-12-15T01:10",
+      "status": "open",
+      "legs": [
+        {
+          "player": "Cam Spencer",
+          "teamCode": "MEM",
+          "matchup": "GSW @ MEM",
+          "market": "Assists",
+          "sport": "NBA",
+          "operator": "Over",
+          "line": 6.5,
+          "actual": null,
+          "status": "open",
+          "tipoffCET": "2026-12-15T02:10",
+          "preview": "Over on 6 out of 7 games with Jerome OUT this season. In one miss he had 6 but had 17 potential assists. Already played against Warriors with Jerome out and had 11 assists in 27 minutes playing time only because of a big blowout! Good luck!",
+          "minimum": 7
+        },
+        {
+          "player": "Wendell Carter Jr.",
+          "teamCode": "ORL",
+          "matchup": "ORL @ PHI",
+          "market": "Rebounds",
+          "sport": "NBA",
+          "operator": "Over",
+          "line": 6.5,
+          "actual": null,
+          "status": "open",
+          "tipoffCET": "2026-12-15T01:10",
+          "preview": "Over on 21 out of 23 games this season! Wagner is OUT for this game for the Magic. Wendell must be more active on the glass here! Good luck!",
+          "minimum": 7
+        }
+      ],
+      "id": 11,
+      "date": "2026-12-15",
+      "sport": "NBA",
+      "book": "Betlabel",
+      "stake": 25,
+      "odds": 2.06,
+      "expert": {
+        "odds": 2.1,
+        "stakePct": 5,
+        "books": [
+          "unibet",
+          "superbet",
+          "bet365"
+        ],
+        "postedTipoff": "01:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Cam Spencer",
+            "teamCode": "MEM",
+            "matchup": "GSW @ MEM",
+            "market": "Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 6.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T02:10",
+            "preview": "Over on 6 out of 7 games with Jerome OUT this season. In one miss he had 6 but had 17 potential assists. Already played against Warriors with Jerome out and had 11 assists in 27 minutes playing time only because of a big blowout! Good luck!",
+            "minimum": 7
+          },
+          {
+            "player": "Wendell Carter Jr.",
+            "teamCode": "ORL",
+            "matchup": "ORL @ PHI",
+            "market": "Rebounds",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 6.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T01:10",
+            "preview": "Over on 21 out of 23 games this season! Wagner is OUT for this game for the Magic. Wendell must be more active on the glass here! Good luck!",
+            "minimum": 7
           }
         ]
       }
