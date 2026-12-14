@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-14T12:55:27.453Z",
+  "publicUpdatedAt": "2026-12-14T13:00:02.088Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -474,7 +474,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 18.5,
-      "actual": null,
+      "actual": 15,
       "status": "loss",
       "id": 8,
       "date": "2026-12-13",
@@ -499,12 +499,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 17.5,
-            "actual": null,
+            "actual": 15,
             "status": "loss",
             "tipoffCET": "2026-12-13T21:10",
-            "preview": "With Porter Jr gone there are no other high usg players in this Brooklyn team expect Randle so that means that Murphy is going to have big usg at the start in his first game playing tonight. He is over on 83 out of 89 games with USG bigger than 20% in the last three season averaging 27 PA in those games. Good luck!"
+            "preview": "With Porter Jr gone there are no other high usg players in this Brooklyn team expect Randle so that means that Murphy is going to have big usg at the start in his first game playing tonight. He is over on 83 out of 89 games with USG bigger than 20% in the last three season averaging 27 PA in those games. Good luck!",
+            "pts": 12,
+            "reb": 4,
+            "ast": 3,
+            "minutes": "34:24",
+            "boxScore": "https://www.nba.com/game/0022600354/box-score"
           }
         ]
+      },
+      "pts": 12,
+      "reb": 4,
+      "ast": 3,
+      "minutes": "34:24",
+      "boxScore": "https://www.nba.com/game/0022600354/box-score",
+      "note": "Die Spielzeit war da, die Produktion nicht: Murphy stand 34:24 Minuten auf dem Feld, kam aber nur auf 12 Punkte und drei Assists – 15 P+A. Damit blieb er sowohl unter deiner 18,5er-Line als auch unter der VIP-Line von 17,5. Er traf nur drei seiner neun Würfe und zwei von sieben Dreiern. Der Einsatz in der Rotation und die erwartete große Rolle waren also vorhanden; die Effizienz und das offensive Volumen reichten an diesem Abend schlicht nicht. Kein perfekter Read: Die Usage-Erwartung allein war kein ausreichender Grund, den Output als sicher anzusehen.",
+      "noteTranslations": {
+        "en": "The minutes were there, but the production was not: Murphy played 34:24 and finished with 12 points and three assists for 15 P+A. That fell short of both your 18.5 line and the VIP line of 17.5. He made just three of nine field-goal attempts and two of seven threes. His role and playing time were present; the efficiency and offensive output simply were not. Not a perfect read: expected usage alone was not enough to treat the over as safe.",
+        "ru": "Игровое время было, но результативности не хватило: Мёрфи провёл на площадке 34:24, набрал 12 очков и отдал три передачи — всего 15 P+A. Это ниже и вашей линии 18,5, и VIP-линии 17,5. Он реализовал лишь три из девяти бросков с игры и два из семи трёхочковых. Роль и игровое время были, но эффективности и атакующего объёма не хватило. Это не идеальный прогноз: одного ожидания высокой нагрузки недостаточно, чтобы считать такой тотал надёжным.",
+        "es": "Los minutos estuvieron ahí, pero no la producción: Murphy jugó 34:24 y terminó con 12 puntos y tres asistencias, 15 P+A. Se quedó por debajo tanto de tu línea de 18,5 como de la línea VIP de 17,5. Solo anotó tres de nueve tiros de campo y dos de siete triples. Tuvo el rol y el tiempo de juego esperados, pero faltaron eficiencia y volumen ofensivo. No fue una lectura perfecta: esperar mucho uso por sí solo no bastaba para considerar seguro el over."
       }
     },
     {
