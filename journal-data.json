@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-13T21:37:00+00:00",
+  "publicUpdatedAt": "2026-12-14T12:55:27.453Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -674,6 +674,48 @@
             "tipoffCET": "2026-12-15T01:10",
             "preview": "Over on 21 out of 23 games this season! Wagner is OUT for this game for the Magic. Wendell must be more active on the glass here! Good luck!",
             "minimum": 7
+          }
+        ]
+      }
+    },
+    {
+      "player": "Austin Reaves",
+      "teamCode": "LAL",
+      "matchup": "LAL @ NOP",
+      "market": "Punkte",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 29.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-15T04:10",
+      "preview": "28+ points on 6 out of 7 games with both Lebron and Luka OUT since last season. He is averaging 36 points in those games and he gets another perfect matchup tonight playing against New Orleans Pelicans very similar matchup as we won last night when he was playing against Utah Jazz.They are ranked 2nd worst defending guards this season, 6th worst vs points in a paint, 3rd worst vs free throws, 5th worst vs transition! Pelicans are also on a b2b here so with their tired legs I expect their defense to be very vulnerable tonight! Good luck!",
+      "id": 12,
+      "date": "2026-12-15",
+      "book": "Rabona",
+      "stake": 25,
+      "odds": 1.9,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 5,
+        "books": [
+          "betano"
+        ],
+        "postedTipoff": "04:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Austin Reaves",
+            "teamCode": "LAL",
+            "matchup": "LAL @ NOP",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 28.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T04:10",
+            "preview": "28+ points on 6 out of 7 games with both Lebron and Luka OUT since last season. He is averaging 36 points in those games and he gets another perfect matchup tonight playing against New Orleans Pelicans very similar matchup as we won last night when he was playing against Utah Jazz.They are ranked 2nd worst defending guards this season, 6th worst vs points in a paint, 3rd worst vs free throws, 5th worst vs transition! Pelicans are also on a b2b here so with their tired legs I expect their defense to be very vulnerable tonight! Good luck!"
           }
         ]
       }
