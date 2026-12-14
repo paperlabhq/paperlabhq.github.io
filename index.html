@@ -1672,7 +1672,7 @@ function vipLockedPicks(count) {
  </a>`;
 }
 function renderTickets() {
- const groups=groupByDate(data.bets.slice().sort(compareBetsRecentFirst));
+ const groups=groupByDate(data.bets.slice().sort(compareBetsChronological));
  const dates=journalDates().reverse();
  const latest=dates[0];
  const markup=dates.map(date=>{
