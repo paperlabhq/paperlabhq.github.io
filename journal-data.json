@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-14T21:42:14.586Z",
+  "publicUpdatedAt": "2026-12-15T06:27:41.354Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -531,8 +531,8 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 23.5,
-      "actual": null,
-      "status": "open",
+      "actual": 15,
+      "status": "lost",
       "tipoffCET": "2026-12-15T01:10",
       "preview": "Playing against Orlando who are playing single coverage so I expect Maxey to dominate once again here. These two teams just played 2 days ago and Maxey scored 29 points in that game where he did not make a single three pointer. Brown is still out, Embiid also playing like a shit, Lebron is 55 years old so I expect Maxey to dominate here once again. Averaging 25 points in the season and in a great matchup I do not see why this line is set this low. Maxey said by himself after the game vs Detroit that he need to be more aggressive and to play better so here we go let's trust him tonight. Good luck!",
       "id": 9,
@@ -547,7 +547,7 @@
           "superbet"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "lost",
         "legs": [
           {
             "player": "Tyrese Maxey",
@@ -557,13 +557,24 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 22.5,
-            "actual": null,
-            "status": "open",
+            "actual": 15,
+            "status": "lost",
             "tipoffCET": "2026-12-15T01:10",
-            "preview": "Playing against Orlando who are playing single coverage so I expect Maxey to dominate once again here. These two teams just played 2 days ago and Maxey scored 29 points in that game where he did not make a single three pointer. Brown is still out, Embiid also playing like a shit, Lebron is 55 years old so I expect Maxey to dominate here once again. Averaging 25 points in the season and in a great matchup I do not see why this line is set this low. Maxey said by himself after the game vs Detroit that he need to be more aggressive and to play better so here we go let's trust him tonight. Good luck!"
+            "preview": "Playing against Orlando who are playing single coverage so I expect Maxey to dominate once again here. These two teams just played 2 days ago and Maxey scored 29 points in that game where he did not make a single three pointer. Brown is still out, Embiid also playing like a shit, Lebron is 55 years old so I expect Maxey to dominate here once again. Averaging 25 points in the season and in a great matchup I do not see why this line is set this low. Maxey said by himself after the game vs Detroit that he need to be more aggressive and to play better so here we go let's trust him tonight. Good luck!",
+            "pts": 15,
+            "reb": 3,
+            "ast": 2,
+            "minutes": "30:55",
+            "boxScore": "https://www.nba.com/game/phi-vs-orl-0022600357/box-score"
           }
         ]
-      }
+      },
+      "pts": 15,
+      "reb": 3,
+      "ast": 2,
+      "minutes": "30:55",
+      "boxScore": "https://www.nba.com/game/phi-vs-orl-0022600357/box-score",
+      "note": "Maxey beendet das Spiel mit 15 Punkten in 30:55 Minuten (6/12 FG, 1/5 Dreier, 2/2 Freiwürfe). Damit bleibt er deutlich unter unserer gespielten Over-Line von 23,5 und auch unter der VIP-Line von 22,5. Der Matchup-Read auf Orlando ging diesmal nicht auf; die offensive Produktion blieb weit hinter der benötigten Schwelle."
     },
     {
       "player": "Kris Murray",
@@ -573,8 +584,8 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 3.5,
-      "actual": null,
-      "status": "open",
+      "actual": 5,
+      "status": "win",
       "tipoffCET": "2026-12-15T02:10",
       "preview": "Going back again with Kris here since he cashed with ease for us last game against Bucks and few times before that. He never disappointed us so let's give him another chance. After the injury of Boozer, Kris is playing big minutes so I expect another game with 22+ minutes for him tonight against Warriors. He is over on 6 out of 9 games with 22+ minutes playing time averaging 5 rebounds and 10.5 rebounds chances in those games. Warriors are undersized so I think Kris can do great rebounding here. Good luck!",
       "id": 10,
@@ -589,7 +600,7 @@
           "sportsbet"
         ],
         "postedTipoff": "02:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Kris Murray",
@@ -599,13 +610,24 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 3.5,
-            "actual": null,
-            "status": "open",
+            "actual": 5,
+            "status": "win",
             "tipoffCET": "2026-12-15T02:10",
-            "preview": "Going back again with Kris here since he cashed with ease for us last game against Bucks and few times before that. He never disappointed us so let's give him another chance. After the injury of Boozer, Kris is playing big minutes so I expect another game with 22+ minutes for him tonight against Warriors. He is over on 6 out of 9 games with 22+ minutes playing time averaging 5 rebounds and 10.5 rebounds chances in those games. Warriors are undersized so I think Kris can do great rebounding here. Good luck!"
+            "preview": "Going back again with Kris here since he cashed with ease for us last game against Bucks and few times before that. He never disappointed us so let's give him another chance. After the injury of Boozer, Kris is playing big minutes so I expect another game with 22+ minutes for him tonight against Warriors. He is over on 6 out of 9 games with 22+ minutes playing time averaging 5 rebounds and 10.5 rebounds chances in those games. Warriors are undersized so I think Kris can do great rebounding here. Good luck!",
+            "pts": 4,
+            "reb": 5,
+            "ast": 4,
+            "minutes": "26:00",
+            "boxScore": "https://www.nba.com/game/gsw-vs-mem-0022600361/box-score"
           }
         ]
-      }
+      },
+      "pts": 4,
+      "reb": 5,
+      "ast": 4,
+      "minutes": "26:00",
+      "boxScore": "https://www.nba.com/game/gsw-vs-mem-0022600361/box-score",
+      "note": "Kris Murray kommt gegen Golden State auf fünf Rebounds in rund 26 Minuten. Damit übertrifft er unsere Over-Line von 3,5 um 1,5 Rebounds. Die ursprüngliche VIP-Line war identisch und ebenfalls gewonnen. Der Minutenansatz ging auf und Murray lieferte genug Volumen am Brett."
     },
     {
       "player": "Cam Spencer + Wendell Carter Jr.",
@@ -615,7 +637,7 @@
       "actual": null,
       "matchup": "",
       "tipoffCET": "2026-12-15T01:10",
-      "status": "open",
+      "status": "lost",
       "legs": [
         {
           "player": "Cam Spencer",
@@ -625,11 +647,16 @@
           "sport": "NBA",
           "operator": "Over",
           "line": 6.5,
-          "actual": null,
-          "status": "open",
+          "actual": 6,
+          "status": "lost",
           "tipoffCET": "2026-12-15T02:10",
           "preview": "Over on 6 out of 7 games with Jerome OUT this season. In one miss he had 6 but had 17 potential assists. Already played against Warriors with Jerome out and had 11 assists in 27 minutes playing time only because of a big blowout! Good luck!",
-          "minimum": 7
+          "minimum": 7,
+          "pts": 12,
+          "reb": 1,
+          "ast": 6,
+          "minutes": "34:30",
+          "boxScore": "https://www.nba.com/game/gsw-vs-mem-0022600361/box-score"
         },
         {
           "player": "Wendell Carter Jr.",
@@ -639,11 +666,16 @@
           "sport": "NBA",
           "operator": "Over",
           "line": 6.5,
-          "actual": null,
-          "status": "open",
+          "actual": 7,
+          "status": "win",
           "tipoffCET": "2026-12-15T01:10",
           "preview": "Over on 21 out of 23 games this season! Wagner is OUT for this game for the Magic. Wendell must be more active on the glass here! Good luck!",
-          "minimum": 7
+          "minimum": 7,
+          "pts": 7,
+          "reb": 7,
+          "ast": 0,
+          "minutes": "25:52",
+          "boxScore": "https://www.nba.com/game/phi-vs-orl-0022600357/box-score"
         }
       ],
       "id": 11,
@@ -661,7 +693,7 @@
           "bet365"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "lost",
         "legs": [
           {
             "player": "Cam Spencer",
@@ -671,11 +703,16 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 6.5,
-            "actual": null,
-            "status": "open",
+            "actual": 6,
+            "status": "lost",
             "tipoffCET": "2026-12-15T02:10",
             "preview": "Over on 6 out of 7 games with Jerome OUT this season. In one miss he had 6 but had 17 potential assists. Already played against Warriors with Jerome out and had 11 assists in 27 minutes playing time only because of a big blowout! Good luck!",
-            "minimum": 7
+            "minimum": 7,
+            "pts": 12,
+            "reb": 1,
+            "ast": 6,
+            "minutes": "34:30",
+            "boxScore": "https://www.nba.com/game/gsw-vs-mem-0022600361/box-score"
           },
           {
             "player": "Wendell Carter Jr.",
@@ -685,13 +722,22 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 6.5,
-            "actual": null,
-            "status": "open",
+            "actual": 7,
+            "status": "win",
             "tipoffCET": "2026-12-15T01:10",
             "preview": "Over on 21 out of 23 games this season! Wagner is OUT for this game for the Magic. Wendell must be more active on the glass here! Good luck!",
-            "minimum": 7
+            "minimum": 7,
+            "pts": 7,
+            "reb": 7,
+            "ast": 0,
+            "minutes": "25:52",
+            "boxScore": "https://www.nba.com/game/phi-vs-orl-0022600357/box-score"
           }
         ]
+      },
+      "note": "Die Kombi scheitert knapp an einer Leg: Cam Spencer kommt gegen Golden State auf sechs Assists und verfehlt damit die benötigten sieben – sowohl unsere 7+ als auch die VIP-Line von 6,5. Wendell Carter Jr. erreicht mit sieben Rebounds genau die Schwelle und gewinnt seine Leg (7+ bzw. Over 6,5). Da beide Legs nötig waren, ist der Gesamtschein verloren.",
+      "noteTranslations": {
+        "de": "Die Kombi scheitert knapp an einer Leg: Cam Spencer kommt gegen Golden State auf sechs Assists und verfehlt damit die benötigten sieben – sowohl unsere 7+ als auch die VIP-Line von 6,5. Wendell Carter Jr. erreicht mit sieben Rebounds genau die Schwelle und gewinnt seine Leg (7+ bzw. Over 6,5). Da beide Legs nötig waren, ist der Gesamtschein verloren."
       }
     },
     {
@@ -744,8 +790,8 @@
       "sport": "NBA",
       "operator": "Under",
       "line": 21.5,
-      "actual": null,
-      "status": "open",
+      "actual": 31,
+      "status": "lost",
       "tipoffCET": "2026-12-15T02:10",
       "preview": "Going again with the well known under we already had in out VIP this season many times. Rollins is playing terrible this season and he is under this line on 16 out of 21 games with Herro and Jaquez active this season averaging only 17.5 PRA. He played 20 and 17 minutes last two games and in matches with less than 30 min playing time he is under this line on 15 out of 18 games with Herro and Jaquez active this season averaging 16.7 PRA. Dallas are 7th best vs PNR Ball Handlers and 11th best in PRA vs guards this season so this is not easy matchup for Rollins as well. Give us the under once again. Good luck!",
       "id": 13,
@@ -761,7 +807,7 @@
           "unibet"
         ],
         "postedTipoff": "02:10",
-        "status": "open",
+        "status": "lost",
         "legs": [
           {
             "player": "Ryan Rollins",
@@ -771,13 +817,24 @@
             "sport": "NBA",
             "operator": "Under",
             "line": 22.5,
-            "actual": null,
-            "status": "open",
+            "actual": 31,
+            "status": "lost",
             "tipoffCET": "2026-12-15T02:10",
-            "preview": "Going again with the well known under we already had in out VIP this season many times. Rollins is playing terrible this season and he is under this line on 16 out of 21 games with Herro and Jaquez active this season averaging only 17.5 PRA. He played 20 and 17 minutes last two games and in matches with less than 30 min playing time he is under this line on 15 out of 18 games with Herro and Jaquez active this season averaging 16.7 PRA. Dallas are 7th best vs PNR Ball Handlers and 11th best in PRA vs guards this season so this is not easy matchup for Rollins as well. Give us the under once again. Good luck!"
+            "preview": "Going again with the well known under we already had in out VIP this season many times. Rollins is playing terrible this season and he is under this line on 16 out of 21 games with Herro and Jaquez active this season averaging only 17.5 PRA. He played 20 and 17 minutes last two games and in matches with less than 30 min playing time he is under this line on 15 out of 18 games with Herro and Jaquez active this season averaging 16.7 PRA. Dallas are 7th best vs PNR Ball Handlers and 11th best in PRA vs guards this season so this is not easy matchup for Rollins as well. Give us the under once again. Good luck!",
+            "pts": 24,
+            "reb": 3,
+            "ast": 4,
+            "minutes": "31:58",
+            "boxScore": "https://www.nba.com/game/mil-vs-dal-0022600360/box-score"
           }
         ]
-      }
+      },
+      "pts": 24,
+      "reb": 3,
+      "ast": 4,
+      "minutes": "31:58",
+      "boxScore": "https://www.nba.com/game/mil-vs-dal-0022600360/box-score",
+      "note": "Rollins verbucht 24 Punkte, drei Rebounds und vier Assists – insgesamt 31 PRA in 31:58 Minuten. Das Under 21,5 wird damit klar verfehlt; auch die höhere VIP-Line von 22,5 wäre verloren gegangen. Die erwartete schwache Offensivleistung trat nicht ein: Rollins traf 11 von 14 Würfen und kam zu deutlich mehr Punkten als angenommen."
     },
     {
       "player": "Julius Randle",
@@ -787,8 +844,8 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 20.5,
-      "actual": null,
-      "status": "open",
+      "actual": 25,
+      "status": "win",
       "tipoffCET": "2026-12-15T01:10",
       "id": 14,
       "date": "2026-12-15",
@@ -805,7 +862,7 @@
           "pinnacle"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Julius Randle",
@@ -815,13 +872,24 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 20.5,
-            "actual": null,
-            "status": "open",
+            "actual": 25,
+            "status": "win",
             "tipoffCET": "2026-12-15T01:10",
-            "preview": "Everybody is OUT in Nets team and Randle is going to have the ball in his hands all night. Only risk here is a blowout but Pistons with all their injured players are not that strong than they use to be so I will take my chances here. Low line for Randle with Traore, Murphy, Wagner and Porter all out tonight. Good luck!"
+            "preview": "Everybody is OUT in Nets team and Randle is going to have the ball in his hands all night. Only risk here is a blowout but Pistons with all their injured players are not that strong than they use to be so I will take my chances here. Low line for Randle with Traore, Murphy, Wagner and Porter all out tonight. Good luck!",
+            "pts": 25,
+            "reb": 11,
+            "ast": 1,
+            "minutes": "34:33",
+            "boxScore": "https://www.nba.com/game/bkn-vs-det-0022600356/box-score"
           }
         ]
-      }
+      },
+      "pts": 25,
+      "reb": 11,
+      "ast": 1,
+      "minutes": "34:33",
+      "boxScore": "https://www.nba.com/game/bkn-vs-det-0022600356/box-score",
+      "note": "Randle liefert 25 Punkte, elf Rebounds und einen Assist in 34:33 Minuten. Unser Over 20,5 gewinnt mit 4,5 Punkten Luft; die VIP-Line war dieselbe und ebenfalls erfolgreich. Die erwartete zentrale Rolle im Nets-Angriff spiegelte sich in 21 Würfen aus dem Feld wider."
     },
     {
       "player": "Gui Santos",
@@ -875,8 +943,8 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 11.5,
-      "actual": null,
-      "status": "open",
+      "actual": 7,
+      "status": "lost",
       "tipoffCET": "2026-12-15T03:10",
       "id": 16,
       "date": "2026-12-15",
@@ -891,7 +959,7 @@
           "betano"
         ],
         "postedTipoff": "03:10",
-        "status": "open",
+        "status": "lost",
         "legs": [
           {
             "player": "Onyeka Okongwu",
@@ -901,13 +969,24 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 10.5,
-            "actual": null,
-            "status": "open",
+            "actual": 7,
+            "status": "lost",
             "tipoffCET": "2026-12-15T03:10",
-            "preview": "Suns are ranked dead last in giving RA to centers this season. If we add that Jalen Johnson is going to be out for the Hawks tonight who is one of their best rebounders then this play has a lot of sense. In three games without Jalen in the team Okongwu is over this line in all three of them averaging 14,7 RA in those games. Good luck!"
+            "preview": "Suns are ranked dead last in giving RA to centers this season. If we add that Jalen Johnson is going to be out for the Hawks tonight who is one of their best rebounders then this play has a lot of sense. In three games without Jalen in the team Okongwu is over this line in all three of them averaging 14,7 RA in those games. Good luck!",
+            "pts": 18,
+            "reb": 5,
+            "ast": 2,
+            "minutes": "28:00",
+            "boxScore": "https://www.nba.com/game/atl-vs-phx-0022600363/box-score"
           }
         ]
-      }
+      },
+      "pts": 18,
+      "reb": 5,
+      "ast": 2,
+      "minutes": "28:00",
+      "boxScore": "https://www.nba.com/game/atl-vs-phx-0022600363/box-score",
+      "note": "Okongwu beendet die Partie mit 18 Punkten, fünf Rebounds und zwei Assists. Für den getippten Markt zählen Rebounds plus Assists: sieben insgesamt. Damit verfehlt er unsere Over-Line von 11,5 ebenso wie die VIP-Line von 10,5. Die Punkteausbeute war stark, kam aber nicht mit genügend Rebounds und Assists zusammen."
     },
     {
       "player": "Jaren Jackson Jr.",
@@ -917,8 +996,8 @@
       "sport": "NBA",
       "operator": "Under",
       "line": 15.5,
-      "actual": null,
-      "status": "open",
+      "actual": 13,
+      "status": "win",
       "tipoffCET": "2026-12-15T03:10",
       "id": 17,
       "date": "2026-12-15",
@@ -935,7 +1014,7 @@
           "pinnacle"
         ],
         "postedTipoff": "03:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Jaren Jackson Jr.",
@@ -945,13 +1024,24 @@
             "sport": "NBA",
             "operator": "Under",
             "line": 15.5,
-            "actual": null,
-            "status": "open",
+            "actual": 13,
+            "status": "win",
             "tipoffCET": "2026-12-15T03:10",
-            "preview": "Jaren is upgraded to questionable here if he plays I hope for an easy win if not we get our money back. He is averaging 16 points per 26 minutes on average this season. If he plays I expect him to be heavily limited and I see him playing 18 to 22 minutes playing time. If he is averaging 16 per 26 then per 19.5 minutes his average is 12 points. while we got a 15.5 points line. I have this line being 12.5 and no bigger than that. Let's take the under. Good luck!"
+            "preview": "Jaren is upgraded to questionable here if he plays I hope for an easy win if not we get our money back. He is averaging 16 points per 26 minutes on average this season. If he plays I expect him to be heavily limited and I see him playing 18 to 22 minutes playing time. If he is averaging 16 per 26 then per 19.5 minutes his average is 12 points. while we got a 15.5 points line. I have this line being 12.5 and no bigger than that. Let's take the under. Good luck!",
+            "pts": 13,
+            "reb": 4,
+            "ast": 2,
+            "minutes": "16:00",
+            "boxScore": "https://www.nba.com/game/min-vs-uta-0022600364/box-score"
           }
         ]
-      }
+      },
+      "pts": 13,
+      "reb": 4,
+      "ast": 2,
+      "minutes": "16:00",
+      "boxScore": "https://www.nba.com/game/min-vs-uta-0022600364/box-score",
+      "note": "Jackson Jr. erzielt 13 Punkte in 16 Minuten, dazu vier Rebounds und zwei Assists. Das Under 15,5 ist damit gewonnen – ebenso die identische VIP-Line. Die erwartete begrenzte Einsatzzeit trat ein und hielt seine Punkteproduktion unter der Schwelle."
     }
   ],
   "openByDate": {},
