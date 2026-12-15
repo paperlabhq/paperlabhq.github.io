@@ -1244,7 +1244,15 @@ function expertJournal(journal) {
  for (const [date,count] of Object.entries(journal.openByDate || {})) {
   if (/^\d{4}-\d{2}-\d{2}$/.test(date)&&Number.isSafeInteger(count)&&count>0) openByDate[date]=count;
  }
- const bets=journal.bets.filter(b=>['win','loss','void','open'].includes(b.status));
+ // Accept both journal spellings: "lost" (stored data) and "loss" (UI convention).
+ const normalizeResult = item => {
+  if (!item || typeof item !== 'object') return item;
+  const normalized = {...item, status:item.status==='lost'?'loss':item.status};
+  if (Array.isArray(item.legs)) normalized.legs=item.legs.map(normalizeResult);
+  if (item.expert && Array.isArray(item.expert.legs)) normalized.expert={...item.expert,legs:item.expert.legs.map(normalizeResult)};
+  return normalized;
+ };
+ const bets=journal.bets.map(normalizeResult).filter(b=>['win','loss','void','open'].includes(b.status));
  const knownOpen=Object.create(null);
  for (const bet of bets) {
   if (bet.status==='open') knownOpen[bet.date]=(knownOpen[bet.date]||0)+1;
