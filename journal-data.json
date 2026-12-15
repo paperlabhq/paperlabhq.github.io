@@ -748,8 +748,8 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 29.5,
-      "actual": null,
-      "status": "open",
+      "actual": 31,
+      "status": "win",
       "tipoffCET": "2026-12-15T04:10",
       "preview": "28+ points on 6 out of 7 games with both Lebron and Luka OUT since last season. He is averaging 36 points in those games and he gets another perfect matchup tonight playing against New Orleans Pelicans very similar matchup as we won last night when he was playing against Utah Jazz.They are ranked 2nd worst defending guards this season, 6th worst vs points in a paint, 3rd worst vs free throws, 5th worst vs transition! Pelicans are also on a b2b here so with their tired legs I expect their defense to be very vulnerable tonight! Good luck!",
       "id": 12,
@@ -764,7 +764,7 @@
           "betano"
         ],
         "postedTipoff": "04:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Austin Reaves",
@@ -774,13 +774,23 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 28.5,
-            "actual": null,
-            "status": "open",
+            "actual": 31,
+            "status": "win",
             "tipoffCET": "2026-12-15T04:10",
-            "preview": "28+ points on 6 out of 7 games with both Lebron and Luka OUT since last season. He is averaging 36 points in those games and he gets another perfect matchup tonight playing against New Orleans Pelicans very similar matchup as we won last night when he was playing against Utah Jazz.They are ranked 2nd worst defending guards this season, 6th worst vs points in a paint, 3rd worst vs free throws, 5th worst vs transition! Pelicans are also on a b2b here so with their tired legs I expect their defense to be very vulnerable tonight! Good luck!"
+            "preview": "28+ points on 6 out of 7 games with both Lebron and Luka OUT since last season. He is averaging 36 points in those games and he gets another perfect matchup tonight playing against New Orleans Pelicans very similar matchup as we won last night when he was playing against Utah Jazz.They are ranked 2nd worst defending guards this season, 6th worst vs points in a paint, 3rd worst vs free throws, 5th worst vs transition! Pelicans are also on a b2b here so with their tired legs I expect their defense to be very vulnerable tonight! Good luck!",
+            "pts": 31,
+            "reb": 3,
+            "ast": 10,
+            "minutes": "36:00",
+            "boxScore": "https://www.cbssports.com/nba/gametracker/preview/NBA_20261214_NO%40LAL/"
           }
         ]
-      }
+      },
+      "pts": 31,
+      "reb": 3,
+      "ast": 10,
+      "minutes": "36:00",
+      "note": "Austin Reaves beendet die Partie gegen New Orleans mit 31 Punkten, drei Rebounds und zehn Assists in 36 Minuten. Damit gewinnt unser Over 29,5 Punkte mit 1,5 Punkten Vorsprung; auch die ursprüngliche VIP-Line Over 28,5 ist klar gewonnen. Der offensive Rollen-Read ging auf: Reaves war mit 24 Feldwürfen und zehn Freiwürfenvolumen zentral in der Lakers-Offense. Guter Read – die tatsächlich gespielte Line war allerdings enger als die VIP-Line."
     },
     {
       "player": "Ryan Rollins",
@@ -899,8 +909,8 @@
       "sport": "NBA",
       "operator": "Under",
       "line": 9.5,
-      "actual": null,
-      "status": "open",
+      "actual": 6,
+      "status": "win",
       "tipoffCET": "2026-12-15T02:10",
       "id": 15,
       "date": "2026-12-15",
@@ -917,7 +927,7 @@
           "pinnacle"
         ],
         "postedTipoff": "02:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Gui Santos",
@@ -927,13 +937,23 @@
             "sport": "NBA",
             "operator": "Under",
             "line": 9.5,
-            "actual": null,
-            "status": "open",
+            "actual": 6,
+            "status": "win",
             "tipoffCET": "2026-12-15T02:10",
-            "preview": "Green was at shootaround so I expect him to play. Santos is averaging 6.4 points with Curry and Green active this season while we get this line set at 9.5!! Also playing against Grizzlies who are terrible matchup for him ranked 7th best vs forwards, 10th best vs spot up, 6th best vs C&S!! In one game with Green and Curry active against Grizzlies this season he scored only 5 points and took only 3 shots. Good luck!"
+            "preview": "Green was at shootaround so I expect him to play. Santos is averaging 6.4 points with Curry and Green active this season while we get this line set at 9.5!! Also playing against Grizzlies who are terrible matchup for him ranked 7th best vs forwards, 10th best vs spot up, 6th best vs C&S!! In one game with Green and Curry active against Grizzlies this season he scored only 5 points and took only 3 shots. Good luck!",
+            "pts": 6,
+            "reb": 2,
+            "ast": 3,
+            "minutes": "21:45",
+            "boxScore": "https://basketball.realgm.com/nba/boxscore/2026-12-14/Golden-State-at-Memphis/530872"
           }
         ]
-      }
+      },
+      "pts": 6,
+      "reb": 2,
+      "ast": 3,
+      "minutes": "21:45",
+      "note": "Gui Santos kommt gegen Memphis in 21:45 Minuten auf sechs Punkte, zwei Rebounds und drei Assists. Das Under 9,5 Punkte gewinnt mit 3,5 Punkten Abstand; die identische VIP-Line Under 9,5 ebenfalls. Santos blieb bei drei Feldwurfversuchen und traf einen davon. Der Under-Read ging auf; die geringe Wurfmenge passte zur Einschätzung, auch wenn seine Spielzeit nicht ganz kurz war."
     },
     {
       "player": "Onyeka Okongwu",
