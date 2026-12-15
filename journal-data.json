@@ -1062,6 +1062,222 @@
       "minutes": "16:00",
       "boxScore": "https://www.nba.com/game/min-vs-uta-0022600364/box-score",
       "note": "Jackson Jr. erzielt 13 Punkte in 16 Minuten, dazu vier Rebounds und zwei Assists. Das Under 15,5 ist damit gewonnen – ebenso die identische VIP-Line. Die erwartete begrenzte Einsatzzeit trat ein und hielt seine Punkteproduktion unter der Schwelle."
+    },
+    {
+      "player": "Nikola Jokic",
+      "teamCode": "DEN",
+      "matchup": "DEN vs POR",
+      "market": "3-Punkte-Wurfversuche",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 3.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-16T05:10",
+      "preview": "We were playing these kind of bets a lot in the past so here we go again. Centers love to shoot threes against Clingan and Jokic took 7 threes attempts in their first meeting this season. Line only 3.5 now so I must go and take it. Good luck!",
+      "id": 18,
+      "date": "2026-12-15",
+      "book": "Rabona",
+      "stake": 30,
+      "odds": 1.62,
+      "expert": {
+        "odds": 1.65,
+        "stakePct": 6,
+        "books": [
+          "superbet",
+          "betsson"
+        ],
+        "postedTipoff": "05:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Nikola Jokic",
+            "teamCode": "DEN",
+            "matchup": "DEN vs POR",
+            "market": "3-Punkte-Wurfversuche",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 3.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-16T05:10",
+            "preview": "We were playing these kind of bets a lot in the past so here we go again. Centers love to shoot threes against Clingan and Jokic took 7 threes attempts in their first meeting this season. Line only 3.5 now so I must go and take it. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Theo Maledon",
+      "teamCode": "RMA",
+      "matchup": "Real Madrid vs Bayern Munich",
+      "market": "Assists",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 3.5,
+      "actual": null,
+      "status": "win",
+      "tipoffCET": "2026-12-15T20:45",
+      "preview": "Bayern are in top 3 worst teams giving assists in Euroleague this season. Maledon is averaging 4.6 assists in the euroleague this season with 11 potential assists on average. We are getting this line this low only because he is under in two straight games so it is time to buy low. Good luck!",
+      "id": 19,
+      "date": "2026-12-15",
+      "book": "22bet",
+      "stake": 25,
+      "odds": 1.78,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "20:45",
+        "status": "win",
+        "legs": [
+          {
+            "player": "Theo Maledon",
+            "teamCode": "RMA",
+            "matchup": "Real Madrid vs Bayern Munich",
+            "market": "Assists",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 3.5,
+            "actual": null,
+            "status": "win",
+            "tipoffCET": "2026-12-15T20:45",
+            "preview": "Bayern are in top 3 worst teams giving assists in Euroleague this season. Maledon is averaging 4.6 assists in the euroleague this season with 11 potential assists on average. We are getting this line this low only because he is under in two straight games so it is time to buy low. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Jimmy Clark",
+      "teamCode": "MTA",
+      "matchup": "Maccabi Tel Aviv vs Zalgiris",
+      "market": "Assists",
+      "sport": "EuroLeague",
+      "operator": "Under",
+      "line": 4.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-15T18:00",
+      "preview": "Clark is playing around 20 minutes lately so I think that this line is big for him playing against Zalgiris tonight. He is averaging 3.7 assists on the season per 22 minutes playing time on average so if we compare that to his 19 minutes playing time lately that number will go down to 3.4 assists on average while the bookies are giving us a 4.5 line. Zalgiris middle of the table in giving assists to opponents so this is not easy matchup for Clark as well. Good luck!",
+      "id": 20,
+      "date": "2026-12-15",
+      "book": "Betlabel",
+      "stake": 25,
+      "odds": 1.89,
+      "expert": {
+        "odds": 1.85,
+        "stakePct": 5,
+        "books": [
+          "betfair",
+          "bwin",
+          "superbet"
+        ],
+        "postedTipoff": "18:00",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Jimmy Clark",
+            "teamCode": "MTA",
+            "matchup": "Maccabi Tel Aviv vs Zalgiris",
+            "market": "Assists",
+            "sport": "EuroLeague",
+            "operator": "Under",
+            "line": 4.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T18:00",
+            "preview": "Clark is playing around 20 minutes lately so I think that this line is big for him playing against Zalgiris tonight. He is averaging 3.7 assists on the season per 22 minutes playing time on average so if we compare that to his 19 minutes playing time lately that number will go down to 3.4 assists on average while the bookies are giving us a 4.5 line. Zalgiris middle of the table in giving assists to opponents so this is not easy matchup for Clark as well. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Joel Bolomboy",
+      "teamCode": "ASVEL",
+      "matchup": "Virtus Bologna vs ASVEL",
+      "market": "Rebounds",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 3.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-15T20:30",
+      "preview": "Bolomboy is averaging 4.1 rebounds on the season in Euroleague while we got his line set at 3.5 at some bookies so let's go and take the over here. Big reason why we going with this bet is because we already cashed many times on rebounds against Virtus this season. One of the worst teams in giving rebounds to opponents this season in the Euroleague and always in top 3 worst teams in that segment. Good luck!",
+      "id": 21,
+      "date": "2026-12-15",
+      "book": "Rabona",
+      "stake": 25.72,
+      "odds": 1.68,
+      "expert": {
+        "odds": 1.7,
+        "stakePct": 5,
+        "books": [
+          "betfair",
+          "bwin"
+        ],
+        "postedTipoff": "20:30",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Joel Bolomboy",
+            "teamCode": "ASVEL",
+            "matchup": "Virtus Bologna vs ASVEL",
+            "market": "Rebounds",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 3.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-15T20:30",
+            "preview": "Bolomboy is averaging 4.1 rebounds on the season in Euroleague while we got his line set at 3.5 at some bookies so let's go and take the over here. Big reason why we going with this bet is because we already cashed many times on rebounds against Virtus this season. One of the worst teams in giving rebounds to opponents this season in the Euroleague and always in top 3 worst teams in that segment. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Stephon Castle",
+      "teamCode": "SAS",
+      "matchup": "SA Spurs vs CLE Cavaliers",
+      "market": "3-Punkte-Würfe",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 1.5,
+      "actual": null,
+      "status": "open",
+      "tipoffCET": "2026-12-16T02:10",
+      "preview": "Over this line on 11 out of his last 12 games so I think that this can be very easy to cash for us. Spurs. Kornet, Fox Johnson are all out for the Spurs so Castle will be needed here. Cavs are terrible defense so I expect Castle to use that and to keep shooting those threes and score at least 2 of them. Good luck!",
+      "id": 22,
+      "date": "2026-12-15",
+      "book": "20bet",
+      "stake": 25,
+      "odds": 1.76,
+      "expert": {
+        "odds": 1.7,
+        "stakePct": 6,
+        "books": [
+          "unibet",
+          "superbet",
+          "betsson"
+        ],
+        "postedTipoff": "02:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Stephon Castle",
+            "teamCode": "SAS",
+            "matchup": "SA Spurs vs CLE Cavaliers",
+            "market": "3-Punkte-Würfe",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 1.5,
+            "actual": null,
+            "status": "open",
+            "tipoffCET": "2026-12-16T02:10",
+            "preview": "Over this line on 11 out of his last 12 games so I think that this can be very easy to cash for us. Spurs. Kornet, Fox Johnson are all out for the Spurs so Castle will be needed here. Cavs are terrible defense so I expect Castle to use that and to keep shooting those threes and score at least 2 of them. Good luck!"
+          }
+        ]
+      }
     }
   ],
   "openByDate": {},
