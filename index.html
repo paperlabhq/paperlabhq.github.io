@@ -1410,7 +1410,7 @@ function expertSummary(bets) {
  return `<div class="expert-summary"><span><strong>Expert NBA</strong> · ${esc(tr('{0} Treffer',wins+'/'+(wins+losses)))}</span>${clean?`<span class="day-result-day-note clean">★ ${esc(tr('Clean Sheet'))}</span>`:''}</div>`;
 }
 function comboRows(b) {
- return `<ul class="expert-combo">${b.legs.map(leg=>`<li>${ticketPlayerPhoto(leg)}<span><strong>${esc(leg.player)}</strong><small>${esc(marketText(leg))}${Number.isFinite(leg.actual)?' · '+esc(tr('Ist'))+' '+esc(leg.actual):''}</small></span></li>`).join('')}</ul>`;
+ return `<ul class="expert-combo">${b.legs.map(leg=>`<li>${ticketPlayerPhoto(leg)}<span><strong>${esc(leg.player)}</strong><small>${esc(marketText(leg))}${Number.isFinite(leg.line)?' · '+esc(tr('Line'))+' '+esc(num(leg.line,Number.isInteger(leg.line)?0:1)):''}${Number.isFinite(leg.actual)?' · '+esc(tr('Actual'))+' '+esc(num(leg.actual,Number.isInteger(leg.actual)?0:1)):''}</small></span></li>`).join('')}</ul>`;
 }
 function historyHtml(leg) {
  const games=data.gameHistories?.[leg.player+'|'+leg.market]||[];
@@ -1439,7 +1439,7 @@ function postGameReview(b, sources) {
    <div class="expert-boxscores">${sources}</div>
  </div>`;
 }
-function analysisText(b,showHistory=true) {
+function analysisText(b,showHistory=true,showReview=true) {
  const expert=b.expert;
  if (!expert) return '';
  const original=expert.legs.map(leg=>`<div class="expert-preview-leg">
@@ -1454,7 +1454,7 @@ function analysisText(b,showHistory=true) {
   <p class="muted">${esc(tr('Originalquote'))} ${num(expert.odds,2)} · ${esc(tr('Einsatz'))} ${num(expert.stakePct,0)} % · ${esc(expert.books.join(', '))} · ${esc(tr('Tip-off laut Post'))} ${esc(expert.postedTipoff)} · ${statusTag(expert)}</p>
   ${original}
  </div>
- ${postGameReview(b,sources)}
+ ${showReview?postGameReview(b,sources):''}
  ${b.expertComment?`<div class="journal-analysis-text"><span class="analysis-label">Expert NBA · ${esc(tr('Kommentar'))}</span><p>${esc(b.expertComment)}</p></div>`:''}`;
 }
 
@@ -1666,9 +1666,11 @@ function ticketHtml(b,mobileList=false){let v=profit(b),gain=payout(b),isOpen=b.
  const status=`<span class="ticket-status ${b.status}">${statusLabel(b)}</span>`;
  const freeBadge=freePickBadge(b,!mobileList);
  const meter=mobileList?'':ticketResultMeter(b);
+ const reviewSources=(b.expert?.legs||[]).filter(leg=>leg.boxScore).map(leg=>'<a href="'+esc(leg.boxScore)+'" target="_blank" rel="noopener noreferrer">'+esc(tr('Boxscore ansehen'))+'</a>').join(' · ');
+ const review=mobileList?'':postGameReview(b,reviewSources);
  const isVoid=b.status==='void';
  const combo=b.legs?.length?comboRows(b):"";
- return `<div class="ticket pick-result ${b.status}${freeBadge?' ticket-free':''}" data-ticket="${b.id}" tabindex="0" role="button" aria-label="${esc(tr("Details zu {0} öffnen", b.player))}"${mobileList?` aria-expanded="${openDetail===b.id}"`:''}><div class="ticket-main">${mobileList?`<div class="ticket-head-badges">${sportBadge(b.sport)}${bookBadge(b.book)}${freeBadge}${status}</div>`:''}${combo?`<div class="ticket-combo">${combo}<div class="ticket-sub">${mobileList?esc(dateStr(b.date)):`<span class="ticket-book-chip">${bookBadge(b.book,true)}${esc(brandName(b.book))}</span>`}</div></div>`:`<div class="playerline">${mobileList?avatarHtml(b,'player-avatar'):ticketPlayerPhoto(b)}<div style="min-width:0"><div class="ticket-name"><div><strong class="ellipsis">${esc(b.player)}</strong>${mobileList?'':sportBadge(b.sport)+freeBadge}<span class="market-inline">${esc(marketText(b))}</span></div></div><div class="ticket-sub${mobileList?'':' ticket-match-meta'}"><span>${mobileList?dateStr(b.date)+' · ':''}${matchupWithTime(b)}${!meter&&b.actual!==null&&b.actual!==undefined?' · '+tr('Ist')+': '+(b.actualMin?tr('mind.')+' ':'')+esc(num(b.actual,Number.isInteger(b.actual)?0:1)):''}</span>${!mobileList&&b.book?`<span class="ticket-book-chip">${bookBadge(b.book,true)}${esc(brandName(b.book))}</span>`:''}</div>${meter}</div></div>`}</div><div class="ticket-stat mono"><strong>${num(b.odds,2)}</strong><small>${tr("Quote")}</small></div><div class="ticket-stat mono"><strong>${euro(b.stake)}</strong><small>${tr("Einsatz")}</small></div><div class="ticket-stat mono"><strong class="${isOpen?'muted':isVoid?'void-amount':'good'}">${isOpen?'—':euro(gain)}</strong><small>${tr("Auszahlung")}</small></div><div class="ticket-stat mono"><strong class="${isOpen?'amber':isVoid?'void-amount':v<0?'bad':'good'}">${res}</strong><small>${tr("Profit")}</small></div>${mobileList?'':status+dayResultHtml(b,res)}</div>${openDetail===b.id?`<div class="ticket-detail"><div class="smalltext">${analysisText(b,false)}</div><div><h4>${tr("Wettdetails")}</h4><div class="smalltext">${tr("Markt")}: ${esc(marketText(b))}<br>${tr("Quote")}: ${num(b.odds,2)} · ${tr("Einsatz")}: ${euro(b.stake)}<br>${isOpen?tr('Mögliche Auszahlung')+': '+euro(round(b.stake*b.odds)):tr('Abgerechnet')+': '+statusLabel(b)}</div></div></div>`:''}`}
+ return `<div class="ticket pick-result ${b.status}${freeBadge?' ticket-free':''}" data-ticket="${b.id}" tabindex="0" role="button" aria-label="${esc(tr("Details zu {0} öffnen", b.player))}"${mobileList?` aria-expanded="${openDetail===b.id}"`:''}><div class="ticket-main">${mobileList?`<div class="ticket-head-badges">${sportBadge(b.sport)}${bookBadge(b.book)}${freeBadge}${status}</div>`:''}${combo?`<div class="ticket-combo">${combo}<div class="ticket-sub">${mobileList?esc(dateStr(b.date)):`<span class="ticket-book-chip">${bookBadge(b.book,true)}${esc(brandName(b.book))}</span>`}</div></div>`:`<div class="playerline">${mobileList?avatarHtml(b,'player-avatar'):ticketPlayerPhoto(b)}<div style="min-width:0"><div class="ticket-name"><div><strong class="ellipsis">${esc(b.player)}</strong>${mobileList?'':sportBadge(b.sport)+freeBadge}<span class="market-inline">${esc(marketText(b))}</span></div></div><div class="ticket-sub${mobileList?'':' ticket-match-meta'}"><span>${mobileList?dateStr(b.date)+' · ':''}${matchupWithTime(b)}${!meter&&b.actual!==null&&b.actual!==undefined?' · '+tr('Ist')+': '+(b.actualMin?tr('mind.')+' ':'')+esc(num(b.actual,Number.isInteger(b.actual)?0:1)):''}</span>${!mobileList&&b.book?`<span class="ticket-book-chip">${bookBadge(b.book,true)}${esc(brandName(b.book))}</span>`:''}</div>${meter}${review}</div></div>`}</div><div class="ticket-stat mono"><strong>${num(b.odds,2)}</strong><small>${tr("Quote")}</small></div><div class="ticket-stat mono"><strong>${euro(b.stake)}</strong><small>${tr("Einsatz")}</small></div><div class="ticket-stat mono"><strong class="${isOpen?'muted':isVoid?'void-amount':'good'}">${isOpen?'—':euro(gain)}</strong><small>${tr("Auszahlung")}</small></div><div class="ticket-stat mono"><strong class="${isOpen?'amber':isVoid?'void-amount':v<0?'bad':'good'}">${res}</strong><small>${tr("Profit")}</small></div>${mobileList?'':status+dayResultHtml(b,res)}</div>${openDetail===b.id?`<div class="ticket-detail"><div class="smalltext">${analysisText(b,false,false)}</div><div><h4>${tr("Wettdetails")}</h4><div class="smalltext">${tr("Markt")}: ${esc(marketText(b))}<br>${tr("Quote")}: ${num(b.odds,2)} · ${tr("Einsatz")}: ${euro(b.stake)}<br>${isOpen?tr('Mögliche Auszahlung')+': '+euro(round(b.stake*b.odds)):tr('Abgerechnet')+': '+statusLabel(b)}</div></div></div>`:''}`}
 function vipLockedPicks(count) {
  const label=count===1?tr('1 VIP-Tipp auf Telegram freischalten'):tr('{0} VIP-Tipps auf Telegram freischalten',count);
  const ghost=`<div class="vip-ghost" aria-hidden="true">
