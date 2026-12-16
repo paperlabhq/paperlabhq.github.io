@@ -941,6 +941,18 @@ html:has(.calendar-sheet[open]){overflow:hidden}
 #groupedBets .ticket.open{
  --card-frame:linear-gradient(#3b3d49,#30313a)
 }
+#groupedBets .ticket.loss,#groupedBets .ticket.lost{
+ --result-color:#ef7f93;
+ --card-fill:linear-gradient(105deg,#2e141d,#1d1418 44%,#121216 82%);
+ --card-frame:linear-gradient(108deg,#e8768e,#8d3f53 23%,#4f2c37 55%,#37302f);
+ --result-halo:rgba(232,118,142,.13)
+}
+#groupedBets .ticket.open{
+ --result-color:#f2cd7c;
+ --card-fill:linear-gradient(105deg,#272012,#1a1814 44%,#121216 82%);
+ --card-frame:linear-gradient(108deg,#f6d784,#c99f4a 35%,#a7843f 65%,#d9b462);
+ --result-halo:rgba(240,196,110,.16)
+}
 #groupedBets .ticket.ticket-free{
  --free-frame-light:radial-gradient(ellipse 72% 85% at 50% 0%,#abc5ff 0%,rgba(126,164,250,.83) 36%,transparent 100%);
  --free-halo:rgba(126,164,250,.19)
