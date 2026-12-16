@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-16T07:50:00.000Z",
+  "publicUpdatedAt": "2026-12-16T19:58:47.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1327,6 +1327,208 @@
       "minutes": "35:49",
       "boxScore": "https://www.nba.com/game/sas-vs-cle-0022600366/box-score",
       "note": "Castle spielt 35:49 Minuten und kommt auf 23 Punkte, sechs Rebounds und 14 Assists. Er trifft drei von sieben Dreiern. Für unser Over 1,5 reichten zwei, also gewinnt die Wette mit 1,5 Treffern Luft, ebenso die identische VIP-Line. Wie im Post erwartet, fehlte Fox verletzt, und auch Harper war nicht dabei. Castle trug entsprechend viel Ballverantwortung. San Antonio gewann 117:113 in Cleveland."
+    },
+    {
+      "player": "Brook Lopez",
+      "teamCode": "LAC",
+      "matchup": "LAC @ CHA",
+      "market": "Punkte + Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Under",
+      "line": 16.5,
+      "status": "open",
+      "tipoffCET": "2026-12-17T01:10",
+      "preview": "Under on 6 out of 8 games with Ingram active this season. He is averaging 12.5 PRA in those games while his minutes also went down to 23.3 on average. He is playing against Hornets and they are terrible matchup for Lopez ranked best defense vs centers. Playing single coverage so I think there is no way Lopez can go over this line. Let's take the under here!! Good luck!",
+      "id": 23,
+      "date": "2026-12-16",
+      "book": "Rabona",
+      "stake": 28.96,
+      "odds": 1.76,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "betsson"
+        ],
+        "postedTipoff": "01:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Brook Lopez",
+            "teamCode": "LAC",
+            "matchup": "LAC @ CHA",
+            "market": "Punkte + Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Under",
+            "line": 16.5,
+            "status": "open",
+            "tipoffCET": "2026-12-17T01:10",
+            "preview": "Under on 6 out of 8 games with Ingram active this season. He is averaging 12.5 PRA in those games while his minutes also went down to 23.3 on average. He is playing against Hornets and they are terrible matchup for Lopez ranked best defense vs centers. Playing single coverage so I think there is no way Lopez can go over this line. Let's take the under here!! Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Kris Murray",
+      "teamCode": "MEM",
+      "matchup": "MIA @ MEM",
+      "market": "Rebounds",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 3.5,
+      "status": "open",
+      "tipoffCET": "2026-12-17T02:10",
+      "preview": "We cashed on Kris over PR and R so many times this season so let's go with the same play again. I will go with rebounds only this time same as I did last time because Miami are great defense inside and that is where Kris is scoring most of his points. I love rebounds only because Miami ranked 6th worst in giving rebounds to forwards this season and playing and 2nd fastest pace in the league. Faster playing = more rebounds chances for Kris!! Kris is averaging 5 rebounds in games with 22+ minutes playing time and averaging 10.2 rebounds chances so let's go and cash on this prop again. Good luck!",
+      "id": 24,
+      "date": "2026-12-16",
+      "book": "Cryptorino",
+      "stake": 23.11,
+      "odds": 1.92,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 5,
+        "books": [
+          "sportsbet",
+          "superbet",
+          "unibet"
+        ],
+        "postedTipoff": "02:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Kris Murray",
+            "teamCode": "MEM",
+            "matchup": "MIA @ MEM",
+            "market": "Rebounds",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 3.5,
+            "status": "open",
+            "tipoffCET": "2026-12-17T02:10",
+            "preview": "We cashed on Kris over PR and R so many times this season so let's go with the same play again. I will go with rebounds only this time same as I did last time because Miami are great defense inside and that is where Kris is scoring most of his points. I love rebounds only because Miami ranked 6th worst in giving rebounds to forwards this season and playing and 2nd fastest pace in the league. Faster playing = more rebounds chances for Kris!! Kris is averaging 5 rebounds in games with 22+ minutes playing time and averaging 10.2 rebounds chances so let's go and cash on this prop again. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Sylvain Francisco",
+      "teamCode": "PAO",
+      "matchup": "Panathinaikos vs Crvena Zvezda",
+      "market": "Rebounds",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 1.5,
+      "status": "open",
+      "tipoffCET": "2026-12-16T20:15",
+      "preview": "Crvena Zvezda together with Virtus are top teams in giving rebounds to opponents this season in the Euroleague! Francisco is averaging 2.4 rebounds in the Euroleague this season so this play has value on this low line for him. He is over this line on 12 out of 16 games in the Euroelague this season so I have this line being too low. Good luck!",
+      "id": 25,
+      "date": "2026-12-16",
+      "book": "Thunderpick",
+      "stake": 25,
+      "odds": 1.77,
+      "expert": {
+        "odds": 1.6,
+        "stakePct": 6,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "20:15",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Sylvain Francisco",
+            "teamCode": "PAO",
+            "matchup": "Panathinaikos vs Crvena Zvezda",
+            "market": "Rebounds",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 1.5,
+            "status": "open",
+            "tipoffCET": "2026-12-16T20:15",
+            "preview": "Crvena Zvezda together with Virtus are top teams in giving rebounds to opponents this season in the Euroleague! Francisco is averaging 2.4 rebounds in the Euroleague this season so this play has value on this low line for him. He is over this line on 12 out of 16 games in the Euroelague this season so I have this line being too low. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "RJ Barrett",
+      "teamCode": "TOR",
+      "matchup": "SAS @ TOR",
+      "market": "Punkte + Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 17.5,
+      "status": "open",
+      "tipoffCET": "2026-12-17T01:40",
+      "preview": "Over this line on 15 out of 16 games this season. He played 29 minutes last game so I expect 30+ minutes here. He is averaging 24.6 PA on the season per 33 minutes on average so this line doesn't make sense. Good luck!",
+      "id": 26,
+      "date": "2026-12-16",
+      "book": "Betlabel",
+      "stake": 25,
+      "odds": 1.89,
+      "expert": {
+        "odds": 1.85,
+        "stakePct": 5,
+        "books": [
+          "betano"
+        ],
+        "postedTipoff": "01:40",
+        "status": "open",
+        "legs": [
+          {
+            "player": "RJ Barrett",
+            "teamCode": "TOR",
+            "matchup": "SAS @ TOR",
+            "market": "Punkte + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 17.5,
+            "status": "open",
+            "tipoffCET": "2026-12-17T01:40",
+            "preview": "Over this line on 15 out of 16 games this season. He played 29 minutes last game so I expect 30+ minutes here. He is averaging 24.6 PA on the season per 33 minutes on average so this line doesn't make sense. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Zaccharie Risacher",
+      "teamCode": "DAL",
+      "matchup": "DAL @ BKN",
+      "market": "Punkte + Rebounds",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 12.5,
+      "status": "open",
+      "tipoffCET": "2026-12-17T01:40",
+      "preview": "PJ Washington OUT for this game for Dallas against Nets. In two games with PJ out Risacher played 28 and 29 minutes back in November. I expect same minutes tonight and I see him at 25+ minutes playing time against Nets. In games with 24+ minutes playing time this season he is over this line on 11 out of 13 games averaging 17.4 PR in those games. We already cashed on Risacher earlier in the season so here we go again. Nets are perfect matchup for him as well ranked 4th worst in giving PR to forwards this season. 8th worst defense vs restricted area, 3rs worst vs spot up. Love this play. Let's roll with Risacher again tonight. Good luck!",
+      "id": 27,
+      "date": "2026-12-16",
+      "book": "22bet",
+      "stake": 30,
+      "odds": 1.76,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 6,
+        "books": [
+          "DK"
+        ],
+        "postedTipoff": "01:40",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Zaccharie Risacher",
+            "teamCode": "DAL",
+            "matchup": "DAL @ BKN",
+            "market": "Punkte + Rebounds",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 12.5,
+            "status": "open",
+            "tipoffCET": "2026-12-17T01:40",
+            "preview": "PJ Washington OUT for this game for Dallas against Nets. In two games with PJ out Risacher played 28 and 29 minutes back in November. I expect same minutes tonight and I see him at 25+ minutes playing time against Nets. In games with 24+ minutes playing time this season he is over this line on 11 out of 13 games averaging 17.4 PR in those games. We already cashed on Risacher earlier in the season so here we go again. Nets are perfect matchup for him as well ranked 4th worst in giving PR to forwards this season. 8th worst defense vs restricted area, 3rs worst vs spot up. Love this play. Let's roll with Risacher again tonight. Good luck!"
+          }
+        ]
+      }
     }
   ],
   "openByDate": {},
@@ -1339,7 +1541,11 @@
     "Kris Murray": "./assets/expert-1631200.webp",
     "Dominick Barlow": "./assets/expert-1631230.webp",
     "Dyson Daniels": "./assets/expert-1630700.webp",
-    "Yaxel Lendeborg": "./assets/expert-1642865.webp"
+    "Yaxel Lendeborg": "./assets/expert-1642865.webp",
+    "Brook Lopez": "https://cdn.nba.com/headshots/nba/latest/1040x760/201572.png",
+    "RJ Barrett": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629628.png",
+    "Zaccharie Risacher": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642258.png",
+    "Sylvain Francisco": "https://media-cdn.incrowdsports.com/d8ed0384-c072-4d4b-abd9-387733b0534a.png?width=320&resizeType=fill&format=webp"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
