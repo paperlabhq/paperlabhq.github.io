@@ -1045,6 +1045,14 @@ html:has(.calendar-sheet[open]){overflow:hidden}
 .mini-meter .mm-fill{position:absolute;left:0;top:0;bottom:0;width:var(--a);border-radius:9px;background:var(--result-color,#9a9aa6)}
 .mini-meter .mm-line{position:absolute;left:var(--l);top:-3px;bottom:-3px;width:2px;border-radius:2px;background:#ececf2}
 .mini-meter small{font-size:10.5px;color:var(--muted);text-align:right;white-space:nowrap}
+
+.mini-meter-stack{gap:5px}
+.mini-meter-stack .mm-leg{display:flex;flex-direction:column;gap:3px;min-width:0}
+.mini-meter-stack .mm-leg.mm-win{--result-color:#39e5ab}
+.mini-meter-stack .mm-leg.mm-loss{--result-color:#e7798b}
+.mini-meter-stack small{display:flex;justify-content:flex-end;gap:4px;min-width:0}
+.mini-meter-stack .mm-tag{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.mini-meter-stack .mm-head{color:var(--muted)}
 </style>
 <link rel="stylesheet" href="./journal-stats.css">
 <style>
@@ -1709,6 +1717,18 @@ function ticketResultMeter(b){
   <span class="pick-meter-labels"><span>${esc(tr('Linie'))} ${esc(lineText)}</span><strong>${esc(resultText)}</strong></span>
  </div>`;
 }
+function comboMeterHtml(b,head){
+ if(!b.legs?.length||b.status==='open')return '';
+ const legs=b.legs.filter(l=>Number.isFinite(l.line)&&Number.isFinite(l.actual));
+ if(!legs.length)return '';
+ const same=b.legs.every(l=>l.player===b.legs[0].player);
+ const fmt=v=>num(v,Number.isInteger(v)?0:1);
+ const rows=legs.map(l=>{const st=l.status==='lost'?'loss':l.status;const scale=Math.max(l.line*1.6,l.actual*1.1,1),diff=l.operator==='Under'?l.line-l.actual:l.actual-l.line;
+  const tag=same?marketLabel(l.market):String(l.player).split(' ').filter(w=>!/^(jr\.?|sr\.?|ii|iii|iv)$/i.test(w)).slice(-1)[0];
+  const full=`${l.player} · ${marketText(l)} · ${tr('Ist')} ${fmt(l.actual)} (${diff>0?'+':'−'}${fmt(Math.abs(diff))})`;
+  return `<span class="mm-leg ${st==='win'?'mm-win':st==='loss'?'mm-loss':''}" title="${esc(full)}" style="--a:${Math.min(100,l.actual/scale*100).toFixed(1)}%;--l:${(l.line/scale*100).toFixed(1)}%"><i class="mm-track" aria-hidden="true"><i class="mm-fill"></i><i class="mm-line"></i></i><small><span class="mm-tag">${esc(tag)}</span> ${esc(fmt(l.actual))}/${esc(fmt(l.line))}</small></span>`;}).join('');
+ return `<span class="day-result-line mini-meter mini-meter-stack">${head?`<small class="mm-head">${esc(head)}</small>`:''}${rows}</span>`;
+}
 function dayResultHtml(b, net) {
  const icon={win:'✓',loss:'×',void:'—',open:'◷'}[b.status]||'';
  const format=value=>num(value,Number.isInteger(value)?0:1);
@@ -1725,7 +1745,7 @@ function dayResultHtml(b, net) {
  return `<div class="day-result-result">
    <span class="day-result-status"><span aria-hidden="true">${icon}</span> ${esc(status)}</span>
    ${b.status==='open'?'<span class="day-result-countdown"></span>':`<strong class="day-result-amount">${esc(net)}</strong>`}
-   ${meterHtml||(lineResult?`<span class="day-result-line">${esc(lineResult)}</span>`:'')}
+   ${meterHtml||comboMeterHtml(b,lineResult)||(lineResult?`<span class="day-result-line">${esc(lineResult)}</span>`:'')}
   </div>`;
 }
 function vipLineChip(b){
