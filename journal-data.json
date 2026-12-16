@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-16T19:58:47.000Z",
+  "publicUpdatedAt": "2026-12-16T21:04:10.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1528,6 +1528,99 @@
             "preview": "PJ Washington OUT for this game for Dallas against Nets. In two games with PJ out Risacher played 28 and 29 minutes back in November. I expect same minutes tonight and I see him at 25+ minutes playing time against Nets. In games with 24+ minutes playing time this season he is over this line on 11 out of 13 games averaging 17.4 PR in those games. We already cashed on Risacher earlier in the season so here we go again. Nets are perfect matchup for him as well ranked 4th worst in giving PR to forwards this season. 8th worst defense vs restricted area, 3rs worst vs spot up. Love this play. Let's roll with Risacher again tonight. Good luck!"
           }
         ]
+      }
+    },
+    {
+      "player": "Devon Hall",
+      "market": "Kombi",
+      "operator": "",
+      "line": null,
+      "actual": null,
+      "matchup": "",
+      "tipoffCET": "2026-12-16T18:00",
+      "status": "win",
+      "legs": [
+        {
+          "player": "Devon Hall",
+          "teamCode": "EA7",
+          "matchup": "Besiktas vs Milano",
+          "sport": "EuroLeague",
+          "operator": "Over",
+          "tipoffCET": "2026-12-16T18:00",
+          "preview": "Guduric is OUT for Milano today. Hall is really good player who is getting huge minutes on the court. Now with Guduric out I expect bigger role for Hall. Good luck!",
+          "market": "Assists",
+          "line": 2.5,
+          "actual": 4,
+          "status": "win",
+          "ast": 4,
+          "pts": 15,
+          "minimum": 3
+        },
+        {
+          "player": "Devon Hall",
+          "teamCode": "EA7",
+          "matchup": "Besiktas vs Milano",
+          "sport": "EuroLeague",
+          "operator": "Over",
+          "tipoffCET": "2026-12-16T18:00",
+          "preview": "Guduric is OUT for Milano today. Hall is really good player who is getting huge minutes on the court. Now with Guduric out I expect bigger role for Hall. Good luck!",
+          "market": "Dreier",
+          "line": 0.5,
+          "status": "win",
+          "minimum": 1
+        }
+      ],
+      "id": 28,
+      "date": "2026-12-16",
+      "sport": "EuroLeague",
+      "book": "22bet",
+      "stake": 30,
+      "odds": 1.67,
+      "expert": {
+        "odds": 1.65,
+        "stakePct": 6,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "18:00",
+        "status": "win",
+        "legs": [
+          {
+            "player": "Devon Hall",
+            "teamCode": "EA7",
+            "matchup": "Besiktas vs Milano",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "tipoffCET": "2026-12-16T18:00",
+            "preview": "Guduric is OUT for Milano today. Hall is really good player who is getting huge minutes on the court. Now with Guduric out I expect bigger role for Hall. Good luck!",
+            "market": "Assists",
+            "line": 2.5,
+            "actual": 4,
+            "status": "win",
+            "ast": 4,
+            "pts": 15,
+            "minimum": 3
+          },
+          {
+            "player": "Devon Hall",
+            "teamCode": "EA7",
+            "matchup": "Besiktas vs Milano",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "tipoffCET": "2026-12-16T18:00",
+            "preview": "Guduric is OUT for Milano today. Hall is really good player who is getting huge minutes on the court. Now with Guduric out I expect bigger role for Hall. Good luck!",
+            "market": "Dreier",
+            "line": 0.5,
+            "status": "win",
+            "minimum": 1
+          }
+        ]
+      },
+      "note": "Hall trifft beim 84:77 von Milano in Istanbul beide Teile der Kombi. Mit Guduric auf der Bank bekommt er die größere Rolle und liefert vier Assists bei 15 Punkten. Gefordert waren drei. Auch der geforderte Dreier fiel. Die genaue Dreierzahl und seine Minuten liegen uns noch nicht belegt vor, deshalb tragen wir hier keine geschätzten Werte ein.",
+      "noteTranslations": {
+        "en": "Hall hits both parts of the combo in Milano's 84-77 win in Istanbul. With Guduric out he gets the bigger role and delivers four assists along with 15 points. We needed three. The required three-pointer also dropped. His exact three-point count and minutes are not confirmed yet, so we are not entering estimated values here.",
+        "ru": "Холл закрывает обе части экспресса в победе «Милана» 84:77 в Стамбуле. Без Гудурича у него больше роли, и он отдаёт четыре передачи при 15 очках. Нам нужно было три. Нужный трёхочковый тоже был. Точное число трёхочковых и минуты пока не подтверждены, поэтому оценочные значения мы не вносим.",
+        "es": "Hall cumple las dos partes de la combinada en el 84-77 de Milán en Estambul. Sin Guduric tiene más protagonismo y reparte cuatro asistencias con 15 puntos. Necesitábamos tres. El triple exigido también cayó. Su número exacto de triples y sus minutos aún no están confirmados, así que no introducimos valores estimados."
       }
     }
   ],
