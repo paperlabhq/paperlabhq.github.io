@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-16T21:07:17.000Z",
+  "publicUpdatedAt": "2026-12-16T21:37:26.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1418,7 +1418,7 @@
       "sport": "EuroLeague",
       "operator": "Over",
       "line": 1.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-16T20:15",
       "preview": "Crvena Zvezda together with Virtus are top teams in giving rebounds to opponents this season in the Euroleague! Francisco is averaging 2.4 rebounds in the Euroleague this season so this play has value on this low line for him. He is over this line on 12 out of 16 games in the Euroelague this season so I have this line being too low. Good luck!",
       "id": 25,
@@ -1433,7 +1433,7 @@
           "superbet"
         ],
         "postedTipoff": "20:15",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Sylvain Francisco",
@@ -1443,11 +1443,27 @@
             "sport": "EuroLeague",
             "operator": "Over",
             "line": 1.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-16T20:15",
-            "preview": "Crvena Zvezda together with Virtus are top teams in giving rebounds to opponents this season in the Euroleague! Francisco is averaging 2.4 rebounds in the Euroleague this season so this play has value on this low line for him. He is over this line on 12 out of 16 games in the Euroelague this season so I have this line being too low. Good luck!"
+            "preview": "Crvena Zvezda together with Virtus are top teams in giving rebounds to opponents this season in the Euroleague! Francisco is averaging 2.4 rebounds in the Euroleague this season so this play has value on this low line for him. He is over this line on 12 out of 16 games in the Euroelague this season so I have this line being too low. Good luck!",
+            "actual": 2,
+            "pts": 16,
+            "reb": 2,
+            "ast": 6,
+            "boxScore": "https://www.sofascore.com/basketball/match/kk-crvena-zvezda-panathinaikos-bc/ivbsITx"
           }
         ]
+      },
+      "actual": 2,
+      "pts": 16,
+      "reb": 2,
+      "ast": 6,
+      "boxScore": "https://www.sofascore.com/basketball/match/kk-crvena-zvezda-panathinaikos-bc/ivbsITx",
+      "note": "Punktlandung! Francisco holt in 28 Minuten genau zwei Rebounds, beide in der Defense, und genau zwei brauchten wir für das Over 1,5. Dazu kommen 16 Punkte und sechs Assists, aber auch eine schwache Wurfquote: 4 von 11 aus dem Feld und 2 von 9 von draußen. Die niedrige Linie war der Wert in diesem Tipp, Luft gab es allerdings keine. Panathinaikos verlor die Partie gegen Crvena Zvezda mit 91:103.",
+      "noteTranslations": {
+        "en": "Right on the number! Francisco grabbed exactly two rebounds in 28 minutes, both on the defensive glass, and two was exactly what we needed for the over 1.5. He added 16 points and six assists, but shot poorly: 4 of 11 from the field and 2 of 9 from deep. The low line was where the value was, though there was no room to spare. Panathinaikos lost the game to Crvena Zvezda 91-103.",
+        "ru": "Точно в цель! Франсиско сделал за 28 минут ровно два подбора, оба в защите, и ровно два нам и было нужно для тотала больше 1,5. Он добавил 16 очков и шесть передач, но бросал слабо: 4 из 11 с игры и 2 из 9 из-за дуги. Ценность была в низкой линии, хотя запаса не осталось. «Панатинаикос» уступил «Црвене Звезде» 91:103.",
+        "es": "¡Justo en la línea! Francisco capturó exactamente dos rebotes en 28 minutos, ambos defensivos, y dos era justo lo que necesitábamos para el over 1,5. Sumó 16 puntos y seis asistencias, pero con mal porcentaje: 4 de 11 en tiros de campo y 2 de 9 desde el perímetro. El valor estaba en la línea baja, aunque sin margen. Panathinaikos perdió ante Crvena Zvezda por 91-103."
       }
     },
     {
