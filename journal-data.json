@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-16T21:04:10.000Z",
+  "publicUpdatedAt": "2026-12-16T21:07:17.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1554,7 +1554,9 @@
           "status": "win",
           "ast": 4,
           "pts": 15,
-          "minimum": 3
+          "minimum": 3,
+          "reb": 2,
+          "boxScore": "https://www.sofascore.com/basketball/match/besiktas-gain-ea7-emporio-armani-milano/FwbsDIc"
         },
         {
           "player": "Devon Hall",
@@ -1567,7 +1569,12 @@
           "market": "Dreier",
           "line": 0.5,
           "status": "win",
-          "minimum": 1
+          "minimum": 1,
+          "pts": 15,
+          "reb": 2,
+          "ast": 4,
+          "boxScore": "https://www.sofascore.com/basketball/match/besiktas-gain-ea7-emporio-armani-milano/FwbsDIc",
+          "actual": 3
         }
       ],
       "id": 28,
@@ -1599,7 +1606,9 @@
             "status": "win",
             "ast": 4,
             "pts": 15,
-            "minimum": 3
+            "minimum": 3,
+            "reb": 2,
+            "boxScore": "https://www.sofascore.com/basketball/match/besiktas-gain-ea7-emporio-armani-milano/FwbsDIc"
           },
           {
             "player": "Devon Hall",
@@ -1612,15 +1621,20 @@
             "market": "Dreier",
             "line": 0.5,
             "status": "win",
-            "minimum": 1
+            "minimum": 1,
+            "pts": 15,
+            "reb": 2,
+            "ast": 4,
+            "boxScore": "https://www.sofascore.com/basketball/match/besiktas-gain-ea7-emporio-armani-milano/FwbsDIc",
+            "actual": 3
           }
         ]
       },
-      "note": "Hall trifft beim 84:77 von Milano in Istanbul beide Teile der Kombi. Mit Guduric auf der Bank bekommt er die größere Rolle und liefert vier Assists bei 15 Punkten. Gefordert waren drei. Auch der geforderte Dreier fiel. Die genaue Dreierzahl und seine Minuten liegen uns noch nicht belegt vor, deshalb tragen wir hier keine geschätzten Werte ein.",
+      "note": "Beide Teile der Kombi gehen durch: Hall trifft beim 84:77 von Milano in Istanbul drei von fünf Dreiern und verteilt vier Assists, dazu 15 Punkte und zwei Rebounds in 32 Minuten. Gefordert waren mindestens ein Dreier und drei Assists. Ohne Guduric bekam er die größere Rolle, die Rechnung ging in beiden Märkten mit Luft auf. 6 von 11 aus dem Feld, Plus-Minus +9.",
       "noteTranslations": {
-        "en": "Hall hits both parts of the combo in Milano's 84-77 win in Istanbul. With Guduric out he gets the bigger role and delivers four assists along with 15 points. We needed three. The required three-pointer also dropped. His exact three-point count and minutes are not confirmed yet, so we are not entering estimated values here.",
-        "ru": "Холл закрывает обе части экспресса в победе «Милана» 84:77 в Стамбуле. Без Гудурича у него больше роли, и он отдаёт четыре передачи при 15 очках. Нам нужно было три. Нужный трёхочковый тоже был. Точное число трёхочковых и минуты пока не подтверждены, поэтому оценочные значения мы не вносим.",
-        "es": "Hall cumple las dos partes de la combinada en el 84-77 de Milán en Estambul. Sin Guduric tiene más protagonismo y reparte cuatro asistencias con 15 puntos. Necesitábamos tres. El triple exigido también cayó. Su número exacto de triples y sus minutos aún no están confirmados, así que no introducimos valores estimados."
+        "en": "Both legs of the combo hit: Hall made three of five threes and dished four assists in Milano's 84-77 win in Istanbul, adding 15 points and two rebounds in 32 minutes. We needed at least one three and three assists. With Guduric out he got the bigger role, and both markets cleared with room to spare. He shot 6 of 11 from the field with a plus-minus of +9.",
+        "ru": "Обе части экспресса зашли: Холл забил три трёхочковых из пяти и отдал четыре передачи в победе «Милана» 84:77 в Стамбуле, добавив 15 очков и два подбора за 32 минуты. Нам нужны были минимум один трёхочковый и три передачи. Без Гудурича у него больше роли, и оба рынка прошли с запасом. С игры он попал 6 из 11, плюс-минус +9.",
+        "es": "Acertamos las dos partes de la combinada: Hall metió tres de cinco triples y dio cuatro asistencias en el 84-77 de Milán en Estambul, con 15 puntos y dos rebotes en 32 minutos. Necesitábamos al menos un triple y tres asistencias. Sin Guduric tuvo más protagonismo y ambos mercados se superaron con margen. Acertó 6 de 11 tiros de campo con un +/- de +9."
       }
     }
   ],
