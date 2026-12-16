@@ -949,8 +949,12 @@ html:has(.calendar-sheet[open]){overflow:hidden}
 }
 #groupedBets .ticket.open{
  --result-color:#f2cd7c;
- --card-frame:linear-gradient(108deg,#e9c771,#b8913f 35%,#9c7a37 65%,#c9a557)
+ --card-frame:conic-gradient(from var(--gold-shine),#9c7a37 0deg,#b8913f 70deg,#c9a557 150deg,#a7843f 230deg,#b8913f 300deg,#f1d27f 328deg,#fff3cc 340deg,#f1d27f 352deg,#9c7a37 360deg);
+ animation:gold-shine-run 3.6s linear infinite
 }
+@property --gold-shine{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes gold-shine-run{to{--gold-shine:360deg}}
+@media(prefers-reduced-motion:reduce){#groupedBets .ticket.open{animation:none}}
 #groupedBets .ticket.ticket-free{
  --free-frame-light:radial-gradient(ellipse 72% 85% at 50% 0%,#abc5ff 0%,rgba(126,164,250,.83) 36%,transparent 100%);
  --free-halo:rgba(126,164,250,.19)
