@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-15T23:52:00.000Z",
+  "publicUpdatedAt": "2026-12-16T07:50:00.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1071,8 +1071,8 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 3.5,
-      "actual": null,
-      "status": "open",
+      "actual": 3,
+      "status": "lost",
       "tipoffCET": "2026-12-16T05:10",
       "preview": "We were playing these kind of bets a lot in the past so here we go again. Centers love to shoot threes against Clingan and Jokic took 7 threes attempts in their first meeting this season. Line only 3.5 now so I must go and take it. Good luck!",
       "id": 18,
@@ -1088,7 +1088,7 @@
           "betsson"
         ],
         "postedTipoff": "05:10",
-        "status": "open",
+        "status": "lost",
         "legs": [
           {
             "player": "Nikola Jokic",
@@ -1098,13 +1098,24 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 3.5,
-            "actual": null,
-            "status": "open",
+            "actual": 3,
+            "status": "lost",
             "tipoffCET": "2026-12-16T05:10",
-            "preview": "We were playing these kind of bets a lot in the past so here we go again. Centers love to shoot threes against Clingan and Jokic took 7 threes attempts in their first meeting this season. Line only 3.5 now so I must go and take it. Good luck!"
+            "preview": "We were playing these kind of bets a lot in the past so here we go again. Centers love to shoot threes against Clingan and Jokic took 7 threes attempts in their first meeting this season. Line only 3.5 now so I must go and take it. Good luck!",
+            "pts": 30,
+            "reb": 5,
+            "ast": 6,
+            "minutes": "34:04",
+            "boxScore": "https://www.nba.com/game/den-vs-por-0022600367/box-score"
           }
         ]
-      }
+      },
+      "pts": 30,
+      "reb": 5,
+      "ast": 6,
+      "minutes": "34:04",
+      "boxScore": "https://www.nba.com/game/den-vs-por-0022600367/box-score",
+      "note": "Jokić spielt 34:04 Minuten und kommt auf 30 Punkte, fünf Rebounds und sechs Assists. Von der Dreierlinie nimmt er aber nur drei Würfe (einer trifft). Das Over 3,5 verliert damit um einen Versuch; die VIP-Line lag ebenfalls bei 3,5. Belegt ist, dass er seine Punkte vor allem aus der Zone und von der Freiwurflinie holte: 9 von 20 aus dem Feld, 11 von 16 Freiwürfe. Die sieben Dreierversuche aus dem ersten Duell mit Portland hat er diesmal nicht wiederholt. Denver gewann 120:111 in Portland."
     },
     {
       "player": "Theo Maledon",
@@ -1270,8 +1281,8 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 1.5,
-      "actual": null,
-      "status": "open",
+      "actual": 3,
+      "status": "win",
       "tipoffCET": "2026-12-16T02:10",
       "preview": "Over this line on 11 out of his last 12 games so I think that this can be very easy to cash for us. Spurs. Kornet, Fox Johnson are all out for the Spurs so Castle will be needed here. Cavs are terrible defense so I expect Castle to use that and to keep shooting those threes and score at least 2 of them. Good luck!",
       "id": 22,
@@ -1288,7 +1299,7 @@
           "betsson"
         ],
         "postedTipoff": "02:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Stephon Castle",
@@ -1298,13 +1309,24 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 1.5,
-            "actual": null,
-            "status": "open",
+            "actual": 3,
+            "status": "win",
             "tipoffCET": "2026-12-16T02:10",
-            "preview": "Over this line on 11 out of his last 12 games so I think that this can be very easy to cash for us. Spurs. Kornet, Fox Johnson are all out for the Spurs so Castle will be needed here. Cavs are terrible defense so I expect Castle to use that and to keep shooting those threes and score at least 2 of them. Good luck!"
+            "preview": "Over this line on 11 out of his last 12 games so I think that this can be very easy to cash for us. Spurs. Kornet, Fox Johnson are all out for the Spurs so Castle will be needed here. Cavs are terrible defense so I expect Castle to use that and to keep shooting those threes and score at least 2 of them. Good luck!",
+            "pts": 23,
+            "reb": 6,
+            "ast": 14,
+            "minutes": "35:49",
+            "boxScore": "https://www.nba.com/game/sas-vs-cle-0022600366/box-score"
           }
         ]
-      }
+      },
+      "pts": 23,
+      "reb": 6,
+      "ast": 14,
+      "minutes": "35:49",
+      "boxScore": "https://www.nba.com/game/sas-vs-cle-0022600366/box-score",
+      "note": "Castle spielt 35:49 Minuten und kommt auf 23 Punkte, sechs Rebounds und 14 Assists. Er trifft drei von sieben Dreiern. Für unser Over 1,5 reichten zwei, also gewinnt die Wette mit 1,5 Treffern Luft, ebenso die identische VIP-Line. Wie im Post erwartet, fehlte Fox verletzt, und auch Harper war nicht dabei. Castle trug entsprechend viel Ballverantwortung. San Antonio gewann 117:113 in Cleveland."
     }
   ],
   "openByDate": {},
