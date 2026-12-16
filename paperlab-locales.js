@@ -2,6 +2,23 @@
 // Key analysis translations by source text so edited entries never show a stale translation.
 const paperLabLocales = {
   ui: {
+    "{0}× schlechtere Linie": ["{0}× worse line", "{0}× линия хуже", "{0}× peor línea"],
+    "gekostet: {0}": ["cost: {0}", "стоило: {0}", "costó: {0}"],
+    "{0}× bessere Linie": ["{0}× better line", "{0}× линия лучше", "{0}× mejor línea"],
+    "gerettet: {0}": ["saved: {0}", "спасло: {0}", "salvó: {0}"],
+    "Ø Quote {0} vs. Tipster": ["avg. odds {0} vs. tipster", "ср. кэф {0} к типстеру", "cuota media {0} vs. tipster"],
+    "Originallinien": ["original lines", "исходные линии", "líneas originales"],
+    "Linien-Check": ["Line check", "Сверка линий", "Control de líneas"],
+    "Vergleich deiner gespielten Linie und Quote mit dem Original-Tipp": ["Your played line and odds compared with the original pick", "Сравнение вашей линии и коэффициента с исходным прогнозом", "Tu línea y cuota jugadas frente al pronóstico original"],
+    "Läuft": ["Live", "Идёт", "En juego"],
+    "in {0}": ["in {0}", "через {0}", "en {0}"],
+    "{0} laufen": ["{0} live", "{0} идут", "{0} en juego"],
+    "1 offener Tipp": ["1 open pick", "1 открытая ставка", "1 pronóstico abierto"],
+    "Max. möglich": ["Max. possible", "Макс. возможно", "Máx. posible"],
+    "wenn alle treffen": ["if all hit", "если все зайдут", "si aciertan todos"],
+    "Nächster Tip-off": ["Next tip-off", "Следующее начало", "Próximo inicio"],
+    "Möglich {0}": ["Possible {0}", "Возможно {0}", "Posible {0}"],
+    "Original-Tipp: Linie {0}, Quote {1}": ["Original pick: line {0}, odds {1}", "Исходный прогноз: линия {0}, кэф {1}", "Pronóstico original: línea {0}, cuota {1}"],
     "Boxscore": ["Box score","Протокол","Estadísticas"],
     "{0} richtig": ["{0} legs hit","{0} исходов угадано","{0} aciertos"],
 

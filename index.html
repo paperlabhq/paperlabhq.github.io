@@ -1029,6 +1029,22 @@ html:has(.calendar-sheet[open]){overflow:hidden}
  #groupedBets .ticket *::before,#groupedBets .ticket *::after{animation:none;transition:none}
 }
 
+
+.live-stake{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 16px;margin:10px 0;padding:11px 14px;border:1px solid #6b5628;border-radius:10px;background:linear-gradient(100deg,#1d1910,#141416 55%)}
+.live-stake>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.live-stake span{font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:#b9a77d;font-weight:700}
+.live-stake strong{font-size:19px;color:#f3f3f6;font-variant-numeric:tabular-nums}
+.live-stake strong.good{color:var(--green)}
+.live-stake small{font-size:11px;color:var(--muted);overflow-wrap:anywhere}
+.expert-summary .line-check{font-size:12px;color:var(--muted)}
+.vip-line-chip{display:inline-flex;align-items:center;margin-left:6px;padding:2px 7px;border-radius:6px;font-size:10.5px;font-weight:700;border:1px solid #3a3a44;color:#c9c9d3;white-space:nowrap}
+.vip-line-chip.worse{border-color:#5a3540;color:#ef9aa9}
+.vip-line-chip.better{border-color:#2c5546;color:#7fe3bf}
+.mini-meter{display:flex;flex-direction:column;align-items:stretch;gap:4px;min-width:0}
+.mini-meter .mm-track{display:block;position:relative;height:5px;border-radius:9px;background:#ffffff14}
+.mini-meter .mm-fill{position:absolute;left:0;top:0;bottom:0;width:var(--a);border-radius:9px;background:var(--result-color,#9a9aa6)}
+.mini-meter .mm-line{position:absolute;left:var(--l);top:-3px;bottom:-3px;width:2px;border-radius:2px;background:#ececf2}
+.mini-meter small{font-size:10.5px;color:var(--muted);text-align:right;white-space:nowrap}
 </style>
 <link rel="stylesheet" href="./journal-stats.css">
 <style>
@@ -1129,7 +1145,7 @@ html:has(.calendar-sheet[open]){overflow:hidden}
   <div class="pn-ticker-view"><div class="pn-ticker-track" id="pnTickerTrack"></div></div>
 </section>
   <div class="metrics" id="kpis"></div>
-  <p id="journalSample" class="journal-sample"></p><div id="expertOverview"></div>
+  <p id="journalSample" class="journal-sample"></p><div id="expertOverview"></div><div id="liveStake"></div>
   <section class="pn-form" id="pnForm" aria-label="Last 10 picks" data-i18n-aria-label="Letzte 10 Tipps" hidden>
   <div class="pn-form-main">
     <div class="pn-form-head">
@@ -1417,13 +1433,40 @@ function bookBadge(book, decorative=false){
  return `<span class="bookie-logo-pill compact-badge ${n==='Betsider'?'betsider-badge':''}" title="${esc(n)}" ${accessibility}><img src="${cfg.src}" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"/><span class="bookie-fallback" style="display:none">${esc(fallback)}</span></span>`;
 }
 function expertSummary(bets) {
+ const st=s=>s==='lost'?'loss':s;
  const picks=bets.map(b=>b.expert).filter(Boolean);
  if (!picks.length) return '';
- const wins=picks.filter(p=>p.status==='win').length;
- const losses=picks.filter(p=>p.status==='loss').length;
- const clean=wins===picks.length;
- return `<div class="expert-summary"><span><strong>Expert NBA</strong> · ${esc(tr('{0} Treffer',wins+'/'+(wins+losses)))}</span>${clean?`<span class="day-result-day-note clean">★ ${esc(tr('Clean Sheet'))}</span>`:''}</div>`;
+ const wins=picks.filter(p=>st(p.status)==='win').length;
+ const losses=picks.filter(p=>st(p.status)==='loss').length;
+ const clean=wins>0&&losses===0;
+ let worse=0,better=0,cost=0,saved=0;const ratios=[];
+ for(const b of bets){const e=b.expert;if(!e)continue;
+  if(e.odds&&b.odds)ratios.push(b.odds/e.odds-1);
+  const leg=e.legs?.length===1?e.legs[0]:null;
+  if(b.legs?.length||!leg||!Number.isFinite(b.line)||!Number.isFinite(leg.line)||b.line===leg.line)continue;
+  const isWorse=b.operator==='Under'?b.line<leg.line:b.line>leg.line;
+  if(isWorse){worse++;if(st(b.status)==='loss'&&st(e.status)==='win')cost++;}else{better++;if(st(b.status)==='win'&&st(e.status)==='loss')saved++;}}
+ const avg=ratios.length?ratios.reduce((a,c)=>a+c,0)/ratios.length*100:null;
+ const parts=[tr('{0}× schlechtere Linie',worse)+(worse?' ('+tr('gekostet: {0}',cost)+')':'')];
+ if(better)parts.push(tr('{0}× bessere Linie',better)+(saved?' ('+tr('gerettet: {0}',saved)+')':''));
+ if(avg!==null)parts.push(tr('Ø Quote {0} vs. Tipster',(avg>=0?'+':'')+num(avg,1)+' %'));
+ return `<div class="expert-summary"><span><strong>Expert NBA</strong> · ${esc(tr('Originallinien'))}: ${esc(tr('{0} Treffer',wins+'/'+(wins+losses)))}</span><span class="line-check" title="${esc(tr('Vergleich deiner gespielten Linie und Quote mit dem Original-Tipp'))}">${esc(tr('Linien-Check'))}: ${esc(parts.join(' · '))}</span>${clean?`<span class="day-result-day-note clean">★ ${esc(tr('Clean Sheet'))}</span>`:''}</div>`;
 }
+function liveStakeHtml(){
+ const open=data.bets.filter(b=>b.status==='open');
+ if(!open.length)return '';
+ const stake=open.reduce((s,b)=>s+b.stake,0),max=open.reduce((s,b)=>s+b.stake*(b.odds-1),0);
+ const toMs=t=>typeof pnBerlinMs==='function'?pnBerlinMs(t):Date.parse(t+'+01:00');
+ const dur=ms=>typeof pnDur==='function'?pnDur(ms):Math.round(ms/60000)+'m';
+ const now=Date.now();
+ const times=open.map(b=>({b,t:tipoffCETOf(b)})).filter(x=>x.t).map(x=>({...x,ms:toMs(x.t)})).sort((a,c)=>a.ms-c.ms);
+ const next=times.find(x=>x.ms>now),live=times.filter(x=>x.ms<=now&&x.ms>now-3*3600e3).length;
+ const nextMain=next?next.t.slice(11,16):(live?tr('Läuft'):'—');
+ const nextSub=next?next.b.player+' · '+tr('in {0}',dur(next.ms-now))+(live?' · '+tr('{0} laufen',live):''):(live?tr('{0} laufen',live):tr('Ergebnis ausstehend'));
+ return `<div class="live-stake"><div><span>${esc(tr('Im Spiel'))}</span><strong>${euro(round(stake))}</strong><small>${esc(open.length===1?tr('1 offener Tipp'):tr('{0} offene Tipps',open.length))}</small></div><div><span>${esc(tr('Max. möglich'))}</span><strong class="good">+${euro(round(max))}</strong><small>${esc(tr('wenn alle treffen'))}</small></div><div><span>${esc(tr('Nächster Tip-off'))}</span><strong>${esc(nextMain)}</strong><small>${esc(nextSub)}</small></div></div>`;
+}
+function renderLiveStake(){const n=el('liveStake');if(n)n.innerHTML=liveStakeHtml();}
+setInterval(()=>{try{renderLiveStake()}catch(e){}},30000);
 function comboRows(b) {
  const legActual=leg=>Number.isFinite(leg.actual)?' · '+esc(tr('Ist'))+' '+esc(leg.actual):'';
  const same=b.legs.length>1&&b.legs.every(leg=>leg.player===b.legs[0].player);
@@ -1546,7 +1589,7 @@ function drawChart(animateLine=false){
  const reference = `<line class="chart-break-even" x1="${l}" y1="${baseline}" x2="${r}" y2="${baseline}"/>`;
  let labels=ticks.map(v=>`<g><line class="chart-gridline" x1="${l}" y1="${Y(v).toFixed(2)}" x2="${r}" y2="${Y(v).toFixed(2)}"/><text class="chart-text" x="${l-13}" y="${(Y(v)+4).toFixed(2)}" text-anchor="end">${new Intl.NumberFormat(LOCALES[language],{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(v)}</text></g>`).join('');
  const steps = width < 500 ? [0,.5,1] : [0,.25,.5,.75,1];
- let xidx=[...new Set(steps.map(f=>Math.floor((chartPoints.length-1)*f)))];xidx=xidx.filter(i=>i>=0&&i<chartPoints.length);labels+=xidx.map(i=>`<text class="chart-label" text-anchor="middle" x="${X(i)}" y="${b+21}">${esc(chartPoints[i].label)}</text>`).join('');marks.innerHTML=labels+reference;
+ const dayStarts=[];chartPoints.forEach((p,i)=>{if(!dayStarts.length||chartPoints[dayStarts.at(-1)].label!==p.label)dayStarts.push(i)});let xidx=dayStarts.length<=steps.length+1?dayStarts:[...new Set(steps.map(f=>dayStarts[Math.round((dayStarts.length-1)*f)]))];{const gap=width<500?58:76,kept=[];for(const i of xidx){if(kept.length&&X(i)-X(kept.at(-1))<gap){if(i===xidx.at(-1)&&kept.length>1)kept[kept.length-1]=i;continue}kept.push(i)}xidx=kept;}labels+=xidx.map(i=>`<text class="chart-label" text-anchor="middle" x="${X(i)}" y="${b+21}">${esc(chartPoints[i].label)}</text>`).join('');marks.innerHTML=labels+reference;
  if(chartCoords.length<2){line.setAttribute('d','');fill.setAttribute('d','');endpoint.classList.add('hide');hideTooltip();return}
  // Monotone-ish spline, continuous shape but no fake intermediary data points.
  let arr=chartCoords;let path='M '+arr[0].x.toFixed(2)+' '+arr[0].y.toFixed(2);for(let i=0;i<arr.length-1;i++){let p0=arr[Math.max(0,i-1)],p1=arr[i],p2=arr[i+1],p3=arr[Math.min(arr.length-1,i+2)],dx=(p2.x-p1.x)/3;let dy1=(p2.y-p0.y)/6,dy2=(p3.y-p1.y)/6;path+=` C ${(p1.x+dx).toFixed(2)} ${(p1.y+dy1).toFixed(2)} ${(p2.x-dx).toFixed(2)} ${(p2.y-dy2).toFixed(2)} ${p2.x.toFixed(2)} ${p2.y.toFixed(2)}`}
@@ -1591,6 +1634,7 @@ function renderKpis(){let t=totals();el('kpis').innerHTML=metricCard(tr("Nettobi
  const sample = tr(decidedDays===1?'{0} gewertete Tipps an einem Spieltag · Die Werte zeigen den bisherigen Verlauf.':'{0} gewertete Tipps an {1} Spieltagen · Die Werte zeigen den bisherigen Verlauf.', t.wins+t.losses, decidedDays);
  el('journalSample').textContent=sample;
  el('expertOverview').innerHTML=expertSummary(data.bets);
+ renderLiveStake();
  const balanceButton=el('chartMetric').querySelector('[data-metric="balance"]');
  balanceButton.disabled=data.bankrollStart===null;
  balanceButton.title=balanceButton.disabled?tr('Startkapital offen'):'';
@@ -1673,12 +1717,22 @@ function dayResultHtml(b, net) {
  const status=b.status==='open'&&b.tipoffCET&&isFreePick(b)?tr('Offen'):statusLabel(b);
  const lineResult=b.legs?.length && b.status!=='open'
   ? tr('{0} richtig',b.legs.filter(leg=>leg.status==='win').length+'/'+b.legs.length)
+  : b.status==='open'?tr('Möglich {0}','+'+euro(round(b.stake*(b.odds-1))))
   : line&&actual?`${tr('Linie')} ${line} · ${tr('Ist')} ${actual}`:'';
+ const meterHtml=(b.status==='win'||b.status==='loss'||b.status==='lost')&&!b.legs?.length&&Number.isFinite(b.line)&&Number.isFinite(b.actual)&&b.operator!=='4+'?(()=>{
+  const scale=Math.max(b.line*1.6,b.actual*1.1,1),diff=b.operator==='Under'?b.line-b.actual:b.actual-b.line;
+  return `<span class="day-result-line mini-meter" style="--a:${Math.min(100,b.actual/scale*100).toFixed(1)}%;--l:${(b.line/scale*100).toFixed(1)}%"><i class="mm-track" aria-hidden="true"><i class="mm-fill"></i><i class="mm-line"></i></i><small>${esc(tr('Ist'))} ${esc(actual)} · ${esc(tr('Linie'))} ${esc(line)} (${diff>0?'+':'−'}${esc(format(Math.abs(diff)))})</small></span>`;})():'';
  return `<div class="day-result-result">
    <span class="day-result-status"><span aria-hidden="true">${icon}</span> ${esc(status)}</span>
    ${b.status==='open'?'<span class="day-result-countdown"></span>':`<strong class="day-result-amount">${esc(net)}</strong>`}
-   ${lineResult?`<span class="day-result-line">${esc(lineResult)}</span>`:''}
+   ${meterHtml||(lineResult?`<span class="day-result-line">${esc(lineResult)}</span>`:'')}
   </div>`;
+}
+function vipLineChip(b){
+ const leg=b.expert?.legs?.length===1?b.expert.legs[0]:null;
+ if(b.legs?.length||!leg||!Number.isFinite(b.line)||!Number.isFinite(leg.line)||leg.line===b.line)return '';
+ const worse=b.operator==='Under'?b.line<leg.line:b.line>leg.line;
+ return `<span class="vip-line-chip ${worse?'worse':'better'}" title="${esc(tr('Original-Tipp: Linie {0}, Quote {1}',num(leg.line,1),num(b.expert.odds||0,2)))}">VIP ${esc(num(leg.line,1))}${b.expert.odds?' @ '+esc(num(b.expert.odds,2)):''}</span>`;
 }
 function ticketHtml(b,mobileList=false){const solo=b.legs?.length>1&&b.legs.every(leg=>leg.player===b.legs[0].player&&leg.matchup&&leg.matchup===b.legs[0].matchup);
  const soloMarket=solo?b.legs.map(leg=>marketText(leg)+(Number.isFinite(leg.actual)?' · '+tr('Ist')+' '+leg.actual:'')).join(' & '):'';
@@ -1690,7 +1744,7 @@ function ticketHtml(b,mobileList=false){const solo=b.legs?.length>1&&b.legs.ever
  const isVoid=b.status==='void';
  const combo=b.legs?.length&&!solo?comboRows(b):"";
  const comboGame=b.legs?.length&&b.legs[0].matchup&&b.legs.every(leg=>leg.matchup===b.legs[0].matchup)?b.legs[0]:null;
- return `<div class="ticket pick-result ${b.status}${freeBadge?' ticket-free':''}" data-ticket="${b.id}" tabindex="0" role="button" aria-label="${esc(tr("Details zu {0} öffnen", b.player))}"${mobileList?` aria-expanded="${openDetail===b.id}"`:''}><div class="ticket-main">${mobileList?`<div class="ticket-head-badges">${sportBadge(b.sport)}${bookBadge(b.book)}${freeBadge}${status}</div>`:''}${combo?`<div class="ticket-combo">${combo}<div class="ticket-sub${comboGame&&!mobileList?' ticket-match-meta':''}">${comboGame?`<span>${mobileList?esc(dateStr(b.date))+' · ':''}${matchupWithTime({...comboGame,date:b.date})}</span>`:''}${mobileList?(comboGame?'':esc(dateStr(b.date))):`<span class="ticket-book-chip">${bookBadge(b.book,true)}${esc(brandName(b.book))}</span>`}</div></div>`:`<div class="playerline">${mobileList?avatarHtml(b,'player-avatar'):ticketPlayerPhoto(b)}<div style="min-width:0"><div class="ticket-name"><div><strong class="ellipsis">${esc(b.player)}</strong>${mobileList?'':sportBadge(b.sport)+freeBadge}<span class="market-inline">${esc(solo?soloMarket:marketText(b))}</span></div></div><div class="ticket-sub${mobileList?'':' ticket-match-meta'}"><span>${mobileList?dateStr(b.date)+' · ':''}${matchupWithTime(b)}${!meter&&b.actual!==null&&b.actual!==undefined?' · '+tr('Ist')+': '+(b.actualMin?tr('mind.')+' ':'')+esc(num(b.actual,Number.isInteger(b.actual)?0:1)):''}</span>${!mobileList&&b.book?`<span class="ticket-book-chip">${bookBadge(b.book,true)}${esc(brandName(b.book))}</span>`:''}</div>${meter}</div></div>`}</div><div class="ticket-stat mono"><strong>${num(b.odds,2)}</strong><small>${tr("Quote")}</small></div><div class="ticket-stat mono"><strong>${euro(b.stake)}</strong><small>${tr("Einsatz")}</small></div><div class="ticket-stat mono"><strong class="${isOpen?'muted':isVoid?'void-amount':'good'}">${isOpen?'—':euro(gain)}</strong><small>${tr("Auszahlung")}</small></div><div class="ticket-stat mono"><strong class="${isOpen?'amber':isVoid?'void-amount':v<0?'bad':'good'}">${res}</strong><small>${tr("Profit")}</small></div>${mobileList?'':status+dayResultHtml(b,res)}</div>${openDetail===b.id?`<div class="ticket-detail"><div class="smalltext">${analysisText(b,false)}</div><div><h4>${tr("Wettdetails")}</h4><div class="smalltext">${tr("Markt")}: ${esc(marketText(b))}<br>${tr("Quote")}: ${num(b.odds,2)} · ${tr("Einsatz")}: ${euro(b.stake)}<br>${isOpen?tr('Mögliche Auszahlung')+': '+euro(round(b.stake*b.odds)):tr('Abgerechnet')+': '+statusLabel(b)}</div></div></div>`:''}`}
+ return `<div class="ticket pick-result ${b.status}${freeBadge?' ticket-free':''}" data-ticket="${b.id}" tabindex="0" role="button" aria-label="${esc(tr("Details zu {0} öffnen", b.player))}"${mobileList?` aria-expanded="${openDetail===b.id}"`:''}><div class="ticket-main">${mobileList?`<div class="ticket-head-badges">${sportBadge(b.sport)}${bookBadge(b.book)}${freeBadge}${status}</div>`:''}${combo?`<div class="ticket-combo">${combo}<div class="ticket-sub${comboGame&&!mobileList?' ticket-match-meta':''}">${comboGame?`<span>${mobileList?esc(dateStr(b.date))+' · ':''}${matchupWithTime({...comboGame,date:b.date})}</span>`:''}${mobileList?(comboGame?'':esc(dateStr(b.date))):`<span class="ticket-book-chip">${bookBadge(b.book,true)}${esc(brandName(b.book))}</span>`}</div></div>`:`<div class="playerline">${mobileList?avatarHtml(b,'player-avatar'):ticketPlayerPhoto(b)}<div style="min-width:0"><div class="ticket-name"><div><strong class="ellipsis">${esc(b.player)}</strong>${mobileList?'':sportBadge(b.sport)+freeBadge}<span class="market-inline">${esc(solo?soloMarket:marketText(b))}</span></div></div><div class="ticket-sub${mobileList?'':' ticket-match-meta'}"><span>${mobileList?dateStr(b.date)+' · ':''}${matchupWithTime(b)}${!meter&&b.actual!==null&&b.actual!==undefined?' · '+tr('Ist')+': '+(b.actualMin?tr('mind.')+' ':'')+esc(num(b.actual,Number.isInteger(b.actual)?0:1)):''}</span>${!mobileList&&b.book?`<span class="ticket-book-chip">${bookBadge(b.book,true)}${esc(brandName(b.book))}</span>`:''}${vipLineChip(b)}</div>${meter}</div></div>`}</div><div class="ticket-stat mono"><strong>${num(b.odds,2)}</strong><small>${tr("Quote")}</small></div><div class="ticket-stat mono"><strong>${euro(b.stake)}</strong><small>${tr("Einsatz")}</small></div><div class="ticket-stat mono"><strong class="${isOpen?'muted':isVoid?'void-amount':'good'}">${isOpen?'—':euro(gain)}</strong><small>${tr("Auszahlung")}</small></div><div class="ticket-stat mono"><strong class="${isOpen?'amber':isVoid?'void-amount':v<0?'bad':'good'}">${res}</strong><small>${tr("Profit")}</small></div>${mobileList?'':status+dayResultHtml(b,res)}</div>${openDetail===b.id?`<div class="ticket-detail"><div class="smalltext">${analysisText(b,false)}</div><div><h4>${tr("Wettdetails")}</h4><div class="smalltext">${tr("Markt")}: ${esc(marketText(b))}<br>${tr("Quote")}: ${num(b.odds,2)} · ${tr("Einsatz")}: ${euro(b.stake)}<br>${isOpen?tr('Mögliche Auszahlung')+': '+euro(round(b.stake*b.odds)):tr('Abgerechnet')+': '+statusLabel(b)}</div></div></div>`:''}`}
 function vipLockedPicks(count) {
  const label=count===1?tr('1 VIP-Tipp auf Telegram freischalten'):tr('{0} VIP-Tipps auf Telegram freischalten',count);
  const ghost=`<div class="vip-ghost" aria-hidden="true">
@@ -2385,8 +2439,8 @@ function pnDur(ms) {
   return d ? `${d}d ${h}h` : h ? `${h}h ${mi}m` : `${mi}m`;
 }
 function pnCountdownTick(bets) {
-  bets.filter(b => b.publicPick === 'free' && b.status === 'open' && b.tipoffCET).forEach(b => {
-    const ms = pnBerlinMs(b.tipoffCET) - Date.now();
+  bets.filter(b => b.status === 'open' && tipoffCETOf(b)).forEach(b => {
+    const ms = pnBerlinMs(tipoffCETOf(b)) - Date.now();
     const ticket = el('groupedBets').querySelector(`[data-ticket="${b.id}"]`);
     const mount = ticket?.querySelector('.day-result-countdown');
     if (mount) {
