@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-15T23:40:00.000Z",
+  "publicUpdatedAt": "2026-12-15T23:52:00.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1114,7 +1114,7 @@
       "sport": "EuroLeague",
       "operator": "Over",
       "line": 3.5,
-      "actual": null,
+      "actual": 6,
       "status": "win",
       "tipoffCET": "2026-12-15T20:45",
       "preview": "Bayern are in top 3 worst teams giving assists in Euroleague this season. Maledon is averaging 4.6 assists in the euroleague this season with 11 potential assists on average. We are getting this line this low only because he is under in two straight games so it is time to buy low. Good luck!",
@@ -1140,13 +1140,22 @@
             "sport": "EuroLeague",
             "operator": "Over",
             "line": 3.5,
-            "actual": null,
+            "actual": 6,
             "status": "win",
             "tipoffCET": "2026-12-15T20:45",
-            "preview": "Bayern are in top 3 worst teams giving assists in Euroleague this season. Maledon is averaging 4.6 assists in the euroleague this season with 11 potential assists on average. We are getting this line this low only because he is under in two straight games so it is time to buy low. Good luck!"
+            "preview": "Bayern are in top 3 worst teams giving assists in Euroleague this season. Maledon is averaging 4.6 assists in the euroleague this season with 11 potential assists on average. We are getting this line this low only because he is under in two straight games so it is time to buy low. Good luck!",
+            "pts": 29,
+            "reb": 4,
+            "ast": 6,
+            "minutes": "22:37"
           }
         ]
-      }
+      },
+      "pts": 29,
+      "reb": 4,
+      "ast": 6,
+      "minutes": "22:37",
+      "note": "Maledon spielt 22:37 Minuten und kommt auf 29 Punkte, vier Rebounds und sechs Assists. Für unser Over 3,5 reichten vier – mit sechs Assists gewinnt die Wette mit 2,5 Assists Luft, ebenso die identische VIP-Line. Dazu zog er zehn Fouls und traf 12 von 13 Freiwürfen. Der Buy-low-Read nach zwei Unders in Folge ging auf, obwohl Real Madrid die Partie mit 99:100 verlor."
     },
     {
       "player": "Jimmy Clark",
@@ -1156,7 +1165,7 @@
       "sport": "EuroLeague",
       "operator": "Under",
       "line": 4.5,
-      "actual": null,
+      "actual": 6,
       "status": "lost",
       "tipoffCET": "2026-12-15T18:00",
       "preview": "Clark is playing around 20 minutes lately so I think that this line is big for him playing against Zalgiris tonight. He is averaging 3.7 assists on the season per 22 minutes playing time on average so if we compare that to his 19 minutes playing time lately that number will go down to 3.4 assists on average while the bookies are giving us a 4.5 line. Zalgiris middle of the table in giving assists to opponents so this is not easy matchup for Clark as well. Good luck!",
@@ -1184,13 +1193,22 @@
             "sport": "EuroLeague",
             "operator": "Under",
             "line": 4.5,
-            "actual": null,
+            "actual": 6,
             "status": "lost",
             "tipoffCET": "2026-12-15T18:00",
-            "preview": "Clark is playing around 20 minutes lately so I think that this line is big for him playing against Zalgiris tonight. He is averaging 3.7 assists on the season per 22 minutes playing time on average so if we compare that to his 19 minutes playing time lately that number will go down to 3.4 assists on average while the bookies are giving us a 4.5 line. Zalgiris middle of the table in giving assists to opponents so this is not easy matchup for Clark as well. Good luck!"
+            "preview": "Clark is playing around 20 minutes lately so I think that this line is big for him playing against Zalgiris tonight. He is averaging 3.7 assists on the season per 22 minutes playing time on average so if we compare that to his 19 minutes playing time lately that number will go down to 3.4 assists on average while the bookies are giving us a 4.5 line. Zalgiris middle of the table in giving assists to opponents so this is not easy matchup for Clark as well. Good luck!",
+            "pts": 14,
+            "reb": 2,
+            "ast": 6,
+            "minutes": "20:46"
           }
         ]
-      }
+      },
+      "pts": 14,
+      "reb": 2,
+      "ast": 6,
+      "minutes": "20:46",
+      "note": "Clark kommt von der Bank auf 20:46 Minuten, 14 Punkte, zwei Rebounds und sechs Assists. Das Under 4,5 verliert damit um 1,5 Assists; die VIP-Line lag ebenfalls bei 4,5. Die erwartete Spielzeit um 20 Minuten traf zu, die Einsatzzeit war also nicht das Problem. Belegt ist, dass er in dieser Zeit deutlich häufiger auflegte, als sein Saisonschnitt pro Minute erwarten ließ. Maccabi verlor 77:93 gegen Zalgiris."
     },
     {
       "player": "Joel Bolomboy",
@@ -1200,7 +1218,7 @@
       "sport": "EuroLeague",
       "operator": "Over",
       "line": 3.5,
-      "actual": null,
+      "actual": 2,
       "status": "lost",
       "tipoffCET": "2026-12-15T20:30",
       "preview": "Bolomboy is averaging 4.1 rebounds on the season in Euroleague while we got his line set at 3.5 at some bookies so let's go and take the over here. Big reason why we going with this bet is because we already cashed many times on rebounds against Virtus this season. One of the worst teams in giving rebounds to opponents this season in the Euroleague and always in top 3 worst teams in that segment. Good luck!",
@@ -1227,13 +1245,22 @@
             "sport": "EuroLeague",
             "operator": "Over",
             "line": 3.5,
-            "actual": null,
+            "actual": 2,
             "status": "lost",
             "tipoffCET": "2026-12-15T20:30",
-            "preview": "Bolomboy is averaging 4.1 rebounds on the season in Euroleague while we got his line set at 3.5 at some bookies so let's go and take the over here. Big reason why we going with this bet is because we already cashed many times on rebounds against Virtus this season. One of the worst teams in giving rebounds to opponents this season in the Euroleague and always in top 3 worst teams in that segment. Good luck!"
+            "preview": "Bolomboy is averaging 4.1 rebounds on the season in Euroleague while we got his line set at 3.5 at some bookies so let's go and take the over here. Big reason why we going with this bet is because we already cashed many times on rebounds against Virtus this season. One of the worst teams in giving rebounds to opponents this season in the Euroleague and always in top 3 worst teams in that segment. Good luck!",
+            "pts": 4,
+            "reb": 2,
+            "ast": 0,
+            "minutes": "22:31"
           }
         ]
-      }
+      },
+      "pts": 4,
+      "reb": 2,
+      "ast": 0,
+      "minutes": "22:31",
+      "note": "Bolomboy steht in der Startformation und spielt 22:31 Minuten. Er kommt auf vier Punkte, zwei Rebounds, beide offensiv, und keinen Assist. Für das Over 3,5 fehlten zwei Rebounds; die VIP-Line lag ebenfalls bei 3,5. Belegt ist: Er holte keinen einzigen Defensiv-Rebound, und Virtus gewann das Rebound-Duell mit 39:34. Bei Virtus holte Diouf in 18 Minuten zehn Rebounds, bei ASVEL Gach ebenfalls zehn. Ob Diouf Bolomboy direkt vom Brett verdrängte, lässt sich aus dem Spielbericht allein nicht sicher ableiten."
     },
     {
       "player": "Stephon Castle",
