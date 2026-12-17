@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-17T22:10:16.000Z",
+  "publicUpdatedAt": "2026-12-17T22:18:35.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1816,6 +1816,56 @@
         "ru": "Саторански провёл 32 минуты: девять передач, восемь очков и шесть подборов. Ставка была на тотал больше 5,5 вместо VIP-линии 4,5, за более сложную линию дали 1,85 вместо 1,60. Девять передач уверенно перекрыли обе линии, на 3,5 выше твоей. Без Мицича игра, как и ожидалось, шла через него: лучший по передачам в матче и ни одной потери. «Хапоэль» всё равно уступил «Жальгирису» 109:110, Эдвардс решил исход со штрафной за четыре секунды до конца.",
         "es": "Satoransky jugó 32 minutos y repartió nueve asistencias, además de ocho puntos y seis rebotes. La apuesta fue over 5,5 en vez de la línea VIP de 4,5, a 1,85 en lugar de 1,60 por la línea más difícil. Con nueve asistencias superó ambas con holgura, 3,5 por encima de tu línea. Sin Micic, el juego pasó por él como se esperaba: máximo asistente del partido y ni una sola pérdida. Aun así, Hapoel perdió 109-110 ante Zalgiris; Edwards lo decidió desde la línea de tiros libres a cuatro segundos del final."
       }
+    },
+    {
+      "player": "Facundo Campazzo",
+      "teamCode": "RMB",
+      "matchup": "Real Madrid vs Valencia",
+      "market": "Punkte",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 9.5,
+      "status": "lost",
+      "tipoffCET": "2026-12-17T20:45",
+      "preview": "Luwawu and Abalde OUT for Real Madrid tonight. Bookies are sleeping so we are taking this gift on Campazzo. Good luck!",
+      "id": 31,
+      "date": "2026-12-17",
+      "book": "Rabona",
+      "stake": 26.24,
+      "odds": 1.86,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 7,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "20:45",
+        "status": "lost",
+        "legs": [
+          {
+            "player": "Facundo Campazzo",
+            "teamCode": "RMB",
+            "matchup": "Real Madrid vs Valencia",
+            "market": "Punkte",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 9.5,
+            "status": "lost",
+            "tipoffCET": "2026-12-17T20:45",
+            "preview": "Luwawu and Abalde OUT for Real Madrid tonight. Bookies are sleeping so we are taking this gift on Campazzo. Good luck!",
+            "actual": 5,
+            "pts": 5
+          }
+        ]
+      },
+      "actual": 5,
+      "pts": 5,
+      "note": "Campazzo bleibt bei fünf Punkten, für das Over 9,5 fehlen 4,5. Die These war, dass ohne Luwawu und Abalde mehr Würfe für ihn abfallen. Dazu kam es nicht: Real Madrid gewann ein Offensivspektakel 107:101 gegen Valencia, die Punkte verteilten sich aber auf andere. Ein klassisches „Buchmacher schlafen“-Play ohne Zahlenbasis in der Begründung, entsprechend wackelig.",
+      "noteTranslations": {
+        "en": "Campazzo finished with five points, 4.5 short of the over 9.5. The idea was that with Luwawu and Abalde out, more shots would come his way. That did not happen: Real Madrid won a shootout 107-101 against Valencia, but the scoring went elsewhere. A classic \"bookies are sleeping\" play with no numbers behind it in the write-up, and it showed.",
+        "ru": "Кампаццо набрал всего пять очков, до тотала больше 9,5 не хватило 4,5. Расчёт был на то, что без Луваву и Абальде у него будет больше бросков. Этого не случилось: «Реал» выиграл результативный матч у «Валенсии» 107:101, но очки набирали другие. Классическая ставка «букмекеры спят» без цифр в обосновании, и это сказалось.",
+        "es": "Campazzo terminó con cinco puntos, a 4,5 del over 9,5. La idea era que, sin Luwawu ni Abalde, le llegarían más tiros. No pasó: el Real Madrid ganó un partido de mucha anotación 107-101 ante Valencia, pero los puntos fueron para otros. Una jugada clásica de \"las casas están dormidas\" sin números detrás, y se notó."
+      }
     }
   ],
   "openByDate": {},
@@ -1832,7 +1882,9 @@
     "Brook Lopez": "https://cdn.nba.com/headshots/nba/latest/1040x760/201572.png",
     "RJ Barrett": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629628.png",
     "Zaccharie Risacher": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642258.png",
-    "Sylvain Francisco": "https://media-cdn.incrowdsports.com/d8ed0384-c072-4d4b-abd9-387733b0534a.png?width=320&resizeType=fill&format=webp"
+    "Sylvain Francisco": "https://media-cdn.incrowdsports.com/d8ed0384-c072-4d4b-abd9-387733b0534a.png?width=320&resizeType=fill&format=webp",
+    "Tomas Satoransky": "https://media-cdn.incrowdsports.com/0c613b34-b7dc-45e7-aa6a-0a0a006c8ee2.png?width=320&resizeType=fill&format=webp",
+    "Facundo Campazzo": "https://media-cdn.incrowdsports.com/3e8764fc-3edf-49b9-8d87-8f16757e87c8.png?width=320&resizeType=fill&format=webp"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
