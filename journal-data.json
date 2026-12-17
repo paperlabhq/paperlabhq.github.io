@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-17T03:51:32.000Z",
+  "publicUpdatedAt": "2026-12-17T22:10:16.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1717,6 +1717,104 @@
         "en": "Both legs of the combo hit: Hall made three of five threes and dished four assists in Milano's 84-77 win in Istanbul, adding 15 points and two rebounds in 32 minutes. We needed at least one three and three assists. With Guduric out he got the bigger role, and both markets cleared with room to spare. He shot 6 of 11 from the field with a plus-minus of +9.",
         "ru": "Обе части экспресса зашли: Холл забил три трёхочковых из пяти и отдал четыре передачи в победе «Милана» 84:77 в Стамбуле, добавив 15 очков и два подбора за 32 минуты. Нам нужны были минимум один трёхочковый и три передачи. Без Гудурича у него больше роли, и оба рынка прошли с запасом. С игры он попал 6 из 11, плюс-минус +9.",
         "es": "Acertamos las dos partes de la combinada: Hall metió tres de cinco triples y dio cuatro asistencias en el 84-77 de Milán en Estambul, con 15 puntos y dos rebotes en 32 minutos. Necesitábamos al menos un triple y tres asistencias. Sin Guduric tuvo más protagonismo y ambos mercados se superaron con margen. Acertó 6 de 11 tiros de campo con un +/- de +9."
+      }
+    },
+    {
+      "player": "Zaccharie Risacher",
+      "teamCode": "DAL",
+      "matchup": "DAL @ PHI",
+      "market": "Punkte + Rebounds",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 13.5,
+      "status": "open",
+      "tipoffCET": "2026-12-18T01:10",
+      "preview": "PJ Washington OUT for this game for Dallas against Nets. In two games with PJ out Risacher played 28 and 29 minutes back in November. I expect same minutes tonight and I see him at 25+ minutes playing time against 76ers. In games with 24+ minutes playing time this season he is over this line on 12 out of 14 games averaging 17.4 PR in those games. We already cashed on Risacher earlier in the season so here we go again. 76ers are perfect matchup for him as well ranked 9th worst vs position, 5th worst vs transition, 2nd worst vs restricted area, 6th worst in giving rebounds overall. Love this play. Let's roll with Risacher again tonight. Good luck!",
+      "id": 29,
+      "date": "2026-12-17",
+      "book": "Rabona",
+      "stake": 25,
+      "odds": 1.8,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "betano"
+        ],
+        "postedTipoff": "01:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Zaccharie Risacher",
+            "teamCode": "DAL",
+            "matchup": "DAL @ PHI",
+            "market": "Punkte + Rebounds",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 13.5,
+            "status": "open",
+            "tipoffCET": "2026-12-18T01:10",
+            "preview": "PJ Washington OUT for this game for Dallas against Nets. In two games with PJ out Risacher played 28 and 29 minutes back in November. I expect same minutes tonight and I see him at 25+ minutes playing time against 76ers. In games with 24+ minutes playing time this season he is over this line on 12 out of 14 games averaging 17.4 PR in those games. We already cashed on Risacher earlier in the season so here we go again. 76ers are perfect matchup for him as well ranked 9th worst vs position, 5th worst vs transition, 2nd worst vs restricted area, 6th worst in giving rebounds overall. Love this play. Let's roll with Risacher again tonight. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Tomas Satoransky",
+      "teamCode": "HTA",
+      "matchup": "Hapoel Tel Aviv vs Zalgiris",
+      "market": "Assists",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 5.5,
+      "status": "win",
+      "tipoffCET": "2026-12-17T19:00",
+      "preview": "Micic is going to be OUT for this game for Hapoel again today. In two games with Micic OUT Satoransky had 7 and 6 asssits and played 29 and 32 minutes playing time. Zalgiris are middle of the table in assists allowed so this is not strong matchup for him as well. He lead the team with potential assists as well in both those games where he had 15 potential assists in each game. In one more game with Micic OUT earlier in the season against Efes he also went over this line with 5 assists. Good luck!",
+      "id": 30,
+      "date": "2026-12-17",
+      "book": "Betsider",
+      "stake": 25,
+      "odds": 1.85,
+      "expert": {
+        "odds": 1.6,
+        "stakePct": 6,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "19:00",
+        "status": "win",
+        "legs": [
+          {
+            "player": "Tomas Satoransky",
+            "teamCode": "HTA",
+            "matchup": "Hapoel Tel Aviv vs Zalgiris",
+            "market": "Assists",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 4.5,
+            "status": "win",
+            "tipoffCET": "2026-12-17T19:00",
+            "preview": "Micic is going to be OUT for this game for Hapoel again today. In two games with Micic OUT Satoransky had 7 and 6 asssits and played 29 and 32 minutes playing time. Zalgiris are middle of the table in assists allowed so this is not strong matchup for him as well. He lead the team with potential assists as well in both those games where he had 15 potential assists in each game. In one more game with Micic OUT earlier in the season against Efes he also went over this line with 5 assists. Good luck!",
+            "actual": 9,
+            "pts": 8,
+            "reb": 6,
+            "ast": 9,
+            "minutes": "32",
+            "boxScore": "https://www.sofascore.com/news/zalgiris-hold-off-hapoel-tel-aviv-in-110-109-euroleague-win"
+          }
+        ]
+      },
+      "actual": 9,
+      "pts": 8,
+      "reb": 6,
+      "ast": 9,
+      "minutes": "32",
+      "boxScore": "https://www.sofascore.com/news/zalgiris-hold-off-hapoel-tel-aviv-in-110-109-euroleague-win",
+      "note": "Satoransky spielt 32 Minuten und verteilt neun Assists, dazu acht Punkte und sechs Rebounds. Gespielt war Over 5,5 statt der VIP-Line 4,5, für die härtere Line gab es 1,85 statt 1,60. Mit neun Assists ging beides klar durch, 3,5 über deiner Line. Ohne Micic lief das Spiel wie erwartet über ihn: Er hatte die meisten Assists des Spiels und keinen einzigen Ballverlust. Hapoel verlor trotzdem 109:110 gegen Zalgiris, Edwards entschied es vier Sekunden vor Schluss an der Freiwurflinie.",
+      "noteTranslations": {
+        "en": "Satoransky played 32 minutes and handed out nine assists, plus eight points and six rebounds. The bet was over 5.5 instead of the VIP line of 4.5, at 1.85 instead of 1.60 for the harder line. Nine assists cleared both easily, 3.5 above your line. Without Micic the offense ran through him as expected: he had the game-high in assists and not a single turnover. Hapoel still lost 109-110 to Zalgiris, with Edwards deciding it at the free-throw line four seconds from the end.",
+        "ru": "Саторански провёл 32 минуты: девять передач, восемь очков и шесть подборов. Ставка была на тотал больше 5,5 вместо VIP-линии 4,5, за более сложную линию дали 1,85 вместо 1,60. Девять передач уверенно перекрыли обе линии, на 3,5 выше твоей. Без Мицича игра, как и ожидалось, шла через него: лучший по передачам в матче и ни одной потери. «Хапоэль» всё равно уступил «Жальгирису» 109:110, Эдвардс решил исход со штрафной за четыре секунды до конца.",
+        "es": "Satoransky jugó 32 minutos y repartió nueve asistencias, además de ocho puntos y seis rebotes. La apuesta fue over 5,5 en vez de la línea VIP de 4,5, a 1,85 en lugar de 1,60 por la línea más difícil. Con nueve asistencias superó ambas con holgura, 3,5 por encima de tu línea. Sin Micic, el juego pasó por él como se esperaba: máximo asistente del partido y ni una sola pérdida. Aun así, Hapoel perdió 109-110 ante Zalgiris; Edwards lo decidió desde la línea de tiros libres a cuatro segundos del final."
       }
     }
   ],
