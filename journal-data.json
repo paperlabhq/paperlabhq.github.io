@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-18T15:40:33.000Z",
+  "publicUpdatedAt": "2026-12-18T22:52:26.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1892,7 +1892,7 @@
       "sport": "EuroLeague",
       "operator": "Over",
       "line": 3.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-18T20:30",
       "preview": "When Hifi plays he is with the ball all the time. He is in great shape and over this line on 10 out of his last 12 games included both Euroleague and domestic league. He is averaging 4.4 assists in the Euroleague this season and we got this line set at 3.5 which is a clear value. The best thing is he is playing against one of the worst defenses in the league Baskonia. Fast pace a lot of chances for assists here. Baskonia are 6th worst team in the Euroleague in giving assists this season as well. All in one great line, great matchup and clear value on the over here. Good luck!",
       "id": 32,
@@ -1909,7 +1909,7 @@
           "superbet"
         ],
         "postedTipoff": "20:30",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Nadir Hifi",
@@ -1919,11 +1919,25 @@
             "sport": "EuroLeague",
             "operator": "Over",
             "line": 3.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-18T20:30",
-            "preview": "When Hifi plays he is with the ball all the time. He is in great shape and over this line on 10 out of his last 12 games included both Euroleague and domestic league. He is averaging 4.4 assists in the Euroleague this season and we got this line set at 3.5 which is a clear value. The best thing is he is playing against one of the worst defenses in the league Baskonia. Fast pace a lot of chances for assists here. Baskonia are 6th worst team in the Euroleague in giving assists this season as well. All in one great line, great matchup and clear value on the over here. Good luck!"
+            "preview": "When Hifi plays he is with the ball all the time. He is in great shape and over this line on 10 out of his last 12 games included both Euroleague and domestic league. He is averaging 4.4 assists in the Euroleague this season and we got this line set at 3.5 which is a clear value. The best thing is he is playing against one of the worst defenses in the league Baskonia. Fast pace a lot of chances for assists here. Baskonia are 6th worst team in the Euroleague in giving assists this season as well. All in one great line, great matchup and clear value on the over here. Good luck!",
+            "actual": 5,
+            "pts": 16,
+            "ast": 5,
+            "boxScore": "https://www.eurobasket.com/Euroleague/news/1047850/Euroleague-Round-18-of-Regular-Season"
           }
         ]
+      },
+      "actual": 5,
+      "pts": 16,
+      "ast": 5,
+      "boxScore": "https://www.eurobasket.com/Euroleague/news/1047850/Euroleague-Round-18-of-Regular-Season",
+      "note": "Durch, und zwar locker! Hifi kommt auf 16 Punkte und fünf Assists – 1,5 über dem Over 3,5; die VIP-Line lag ebenfalls bei 3,5 (1,90 statt deiner 1,85), also auch dort gewonnen. Er war der beste Werfer von Paris; Spielzeit und Wurfquoten weist die genutzte Quelle nicht aus. Der Read auf viel Ballbesitz und Tempo ging bei den Assists auf, das Spiel selbst nicht: Paris verlor 83:100 in Vitoria.",
+      "noteTranslations": {
+        "en": "Through, and comfortably! Hifi finished with 16 points and five assists – 1.5 above the over 3.5; the VIP line was also 3.5 (1.90 instead of your 1.85), so that won too. He was Paris's top scorer; the source used does not list his minutes or shooting splits. The read on heavy usage and pace worked for the assists, not for the game: Paris lost 83-100 in Vitoria.",
+        "ru": "Зашло, и уверенно! Ифи набрал 16 очков и сделал пять передач – на 1,5 выше тотала больше 3,5; VIP-линия тоже была 3,5 (1,90 вместо твоих 1,85), значит, и там выигрыш. Он стал самым результативным в «Париже»; игрового времени и процента бросков в использованном источнике нет. Расчёт на то, что мяч будет у него и игра пойдёт в высоком темпе, по передачам оправдался, а вот матч – нет: «Париж» проиграл в Витории 83:100.",
+        "es": "¡Entró, y con holgura! Hifi terminó con 16 puntos y cinco asistencias – 1,5 por encima del over 3,5; la línea VIP también era 3,5 (1,90 en vez de tu 1,85), así que también ganada. Fue el máximo anotador de París; la fuente utilizada no da sus minutos ni sus porcentajes de tiro. La lectura de mucho balón y ritmo funcionó en las asistencias, no en el partido: París perdió 83-100 en Vitoria."
       }
     },
     {
@@ -2017,7 +2031,7 @@
       "sport": "EuroLeague",
       "operator": "Over",
       "line": 9.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-18T20:30",
       "preview": "Perrin is going to be OUT for this game against Paris and it is finally confirmed. When he got injured last game and played only 13 minutes Kenan was the one who benefited the most from that and played huge 27 minutes again. Paris already terrible defense so our chances are great here. Averaging 8.8 points per 22 minutes on average this season but I expect again 26 to 32 minutes playing time for him. Good luck!",
       "id": 35,
@@ -2032,7 +2046,7 @@
           "superbet"
         ],
         "postedTipoff": "20:30",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Kenan Kamenjas",
@@ -2042,11 +2056,23 @@
             "sport": "EuroLeague",
             "operator": "Over",
             "line": 8.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-18T20:30",
-            "preview": "Perrin is going to be OUT for this game against Paris and it is finally confirmed. When he got injured last game and played only 13 minutes Kenan was the one who benefited the most from that and played huge 27 minutes again. Paris already terrible defense so our chances are great here. Averaging 8.8 points per 22 minutes on average this season but I expect again 26 to 32 minutes playing time for him. Good luck!"
+            "preview": "Perrin is going to be OUT for this game against Paris and it is finally confirmed. When he got injured last game and played only 13 minutes Kenan was the one who benefited the most from that and played huge 27 minutes again. Paris already terrible defense so our chances are great here. Averaging 8.8 points per 22 minutes on average this season but I expect again 26 to 32 minutes playing time for him. Good luck!",
+            "actual": 2,
+            "pts": 2,
+            "boxScore": "https://www.infobae.com/espana/agencias/2026/12/18/100-83-el-baskonia-continua-su-escalada-europea-y-tumba-a-paris/"
           }
         ]
+      },
+      "actual": 2,
+      "pts": 2,
+      "boxScore": "https://www.infobae.com/espana/agencias/2026/12/18/100-83-el-baskonia-continua-su-escalada-europea-y-tumba-a-paris/",
+      "note": "Komplett daneben! Kamenjas steht in der Startformation, kommt aber nur auf zwei Punkte – für dein Over 9,5 fehlen 7,5, für die VIP-Line 8,5 fehlen 6,5. Belegt ist: Baskonia legte 100 Punkte und 29 Assists als Team auf, die Punkte machten andere, etwa Lawson mit 17. Ob er die erwarteten 26 bis 32 Minuten bekam, lässt sich mit der Quelle nicht prüfen; Minuten und Wurfquoten fehlen dort. Baskonia schlug Paris 100:83.",
+      "noteTranslations": {
+        "en": "Completely off! Kamenjas started but finished with only two points – 7.5 short of your over 9.5 and 6.5 short of the VIP line of 8.5. What is documented: Baskonia put up 100 points and 29 assists as a team, and the scoring went to others, such as Lawson with 17. Whether he got the expected 26 to 32 minutes cannot be checked with the source; it lists no minutes or shooting splits. Baskonia beat Paris 100-83.",
+        "ru": "Мимо полностью! Каменяш вышел в стартовой пятёрке, но набрал всего два очка – до твоего тотала больше 9,5 не хватило 7,5, до VIP-линии 8,5 – 6,5. Подтверждено: «Баскония» набрала 100 очков и сделала 29 передач, но очки набирали другие, например Лоусон – 17. Получил ли он ожидаемые 26–32 минуты, по источнику проверить нельзя: минут и процента бросков там нет. «Баскония» обыграла «Париж» 100:83.",
+        "es": "¡Fallo total! Kamenjas fue titular, pero solo anotó dos puntos – le faltaron 7,5 para tu over 9,5 y 6,5 para la línea VIP de 8,5. Lo comprobado: Baskonia firmó 100 puntos y 29 asistencias como equipo, y los puntos fueron para otros, como Lawson con 17. Si tuvo los 26 a 32 minutos esperados no se puede comprobar con la fuente; no da minutos ni porcentajes de tiro. Baskonia ganó 100-83 a París."
       }
     }
   ],
