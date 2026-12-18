@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-18T06:44:23.000Z",
+  "publicUpdatedAt": "2026-12-18T15:27:27.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1883,6 +1883,171 @@
         "ru": "Кампаццо набрал всего пять очков, до тотала больше 9,5 не хватило 4,5. Расчёт был на то, что без Луваву и Абальде у него будет больше бросков. Этого не случилось: «Реал» выиграл результативный матч у «Валенсии» 107:101, но очки набирали другие. Классическая ставка «букмекеры спят» без цифр в обосновании, и это сказалось.",
         "es": "Campazzo terminó con cinco puntos, a 4,5 del over 9,5. La idea era que, sin Luwawu ni Abalde, le llegarían más tiros. No pasó: el Real Madrid ganó un partido de mucha anotación 107-101 ante Valencia, pero los puntos fueron para otros. Una jugada clásica de \"las casas están dormidas\" sin números detrás, y se notó."
       }
+    },
+    {
+      "player": "Nadir Hifi",
+      "teamCode": "PAR",
+      "matchup": "Baskonia vs Paris",
+      "market": "Assists",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 3.5,
+      "status": "open",
+      "tipoffCET": "2026-12-18T20:30",
+      "preview": "When Hifi plays he is with the ball all the time. He is in great shape and over this line on 10 out of his last 12 games included both Euroleague and domestic league. He is averaging 4.4 assists in the Euroleague this season and we got this line set at 3.5 which is a clear value. The best thing is he is playing against one of the worst defenses in the league Baskonia. Fast pace a lot of chances for assists here. Baskonia are 6th worst team in the Euroleague in giving assists this season as well. All in one great line, great matchup and clear value on the over here. Good luck!",
+      "id": 32,
+      "date": "2026-12-18",
+      "book": "Bankonbet",
+      "stake": 25,
+      "odds": 1.85,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 5,
+        "books": [
+          "bankonbet",
+          "bwin",
+          "superbet"
+        ],
+        "postedTipoff": "20:30",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Nadir Hifi",
+            "teamCode": "PAR",
+            "matchup": "Baskonia vs Paris",
+            "market": "Assists",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 3.5,
+            "status": "open",
+            "tipoffCET": "2026-12-18T20:30",
+            "preview": "When Hifi plays he is with the ball all the time. He is in great shape and over this line on 10 out of his last 12 games included both Euroleague and domestic league. He is averaging 4.4 assists in the Euroleague this season and we got this line set at 3.5 which is a clear value. The best thing is he is playing against one of the worst defenses in the league Baskonia. Fast pace a lot of chances for assists here. Baskonia are 6th worst team in the Euroleague in giving assists this season as well. All in one great line, great matchup and clear value on the over here. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Tyrese Martin",
+      "teamCode": "BAR",
+      "matchup": "Barcelona vs Virtus Bologna",
+      "market": "Rebounds",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 4.5,
+      "status": "open",
+      "tipoffCET": "2026-12-18T20:45",
+      "preview": "You know the deal. Rebounds against Virtus. Already averaging 5 rebounds in the season in the Euroleague. 4+ rebounds on 11 out of last 12 Euroleague games and 5+ on 9 out of last 12. Good luck!",
+      "id": 33,
+      "date": "2026-12-18",
+      "book": "Rabona",
+      "stake": 25,
+      "odds": 1.96,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 5,
+        "books": [
+          "bankonbet",
+          "bwin",
+          "superbet"
+        ],
+        "postedTipoff": "20:45",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Tyrese Martin",
+            "teamCode": "BAR",
+            "matchup": "Barcelona vs Virtus Bologna",
+            "market": "Rebounds",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 4.5,
+            "status": "open",
+            "tipoffCET": "2026-12-18T20:45",
+            "preview": "You know the deal. Rebounds against Virtus. Already averaging 5 rebounds in the season in the Euroleague. 4+ rebounds on 11 out of last 12 Euroleague games and 5+ on 9 out of last 12. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Isaiah Hartenstein",
+      "teamCode": "OKC",
+      "matchup": "OKC @ CHA",
+      "market": "Punkte",
+      "sport": "NBA",
+      "operator": "Under",
+      "line": 8.5,
+      "status": "open",
+      "tipoffCET": "2026-12-19T01:10",
+      "preview": "In games with Shai, Ajay, McCain and Mara active this season Hart is under this line on 12 out of 17 games averaging only 6.5 points in those games. He has less than 10 points on 15 out of 17 of those games as well. Big reason why I love this play is because he is going against Hornets who are ranked 2nd best in giving points to centers this season. They are also ranked 1st best vs PNR ROll Man, 1st best vs putback, 8th best vs restricted area and dead last in pace. Another thing here is that Hart was injured and missed last two games while Mara played fantastic basketball in both those games where Oklahoma won twice so I think that Mara will steal minutes from Hartenstein here. I expect less than 25 minutes playing time for him today. Good luck!",
+      "id": 34,
+      "date": "2026-12-18",
+      "book": "Betlabel",
+      "stake": 25,
+      "odds": 1.81,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "bovada",
+          "bwin"
+        ],
+        "postedTipoff": "01:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Isaiah Hartenstein",
+            "teamCode": "OKC",
+            "matchup": "OKC @ CHA",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Under",
+            "line": 8.5,
+            "status": "open",
+            "tipoffCET": "2026-12-19T01:10",
+            "preview": "In games with Shai, Ajay, McCain and Mara active this season Hart is under this line on 12 out of 17 games averaging only 6.5 points in those games. He has less than 10 points on 15 out of 17 of those games as well. Big reason why I love this play is because he is going against Hornets who are ranked 2nd best in giving points to centers this season. They are also ranked 1st best vs PNR ROll Man, 1st best vs putback, 8th best vs restricted area and dead last in pace. Another thing here is that Hart was injured and missed last two games while Mara played fantastic basketball in both those games where Oklahoma won twice so I think that Mara will steal minutes from Hartenstein here. I expect less than 25 minutes playing time for him today. Good luck!"
+          }
+        ]
+      }
+    },
+    {
+      "player": "Kenan Kamenjas",
+      "teamCode": "BAS",
+      "matchup": "Baskonia vs Paris",
+      "market": "Punkte",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 9.5,
+      "status": "open",
+      "tipoffCET": "2026-12-18T20:30",
+      "preview": "Perrin is going to be OUT for this game against Paris and it is finally confirmed. When he got injured last game and played only 13 minutes Kenan was the one who benefited the most from that and played huge 27 minutes again. Paris already terrible defense so our chances are great here. Averaging 8.8 points per 22 minutes on average this season but I expect again 26 to 32 minutes playing time for him. Good luck!",
+      "id": 35,
+      "date": "2026-12-18",
+      "book": "Cryptorino",
+      "stake": 21.63,
+      "odds": 1.9,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 5,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "20:30",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Kenan Kamenjas",
+            "teamCode": "BAS",
+            "matchup": "Baskonia vs Paris",
+            "market": "Punkte",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 8.5,
+            "status": "open",
+            "tipoffCET": "2026-12-18T20:30",
+            "preview": "Perrin is going to be OUT for this game against Paris and it is finally confirmed. When he got injured last game and played only 13 minutes Kenan was the one who benefited the most from that and played huge 27 minutes again. Paris already terrible defense so our chances are great here. Averaging 8.8 points per 22 minutes on average this season but I expect again 26 to 32 minutes playing time for him. Good luck!"
+          }
+        ]
+      }
     }
   ],
   "openByDate": {},
@@ -1901,7 +2066,9 @@
     "Zaccharie Risacher": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642258.png",
     "Sylvain Francisco": "https://media-cdn.incrowdsports.com/d8ed0384-c072-4d4b-abd9-387733b0534a.png?width=320&resizeType=fill&format=webp",
     "Tomas Satoransky": "https://media-cdn.incrowdsports.com/0c613b34-b7dc-45e7-aa6a-0a0a006c8ee2.png?width=320&resizeType=fill&format=webp",
-    "Facundo Campazzo": "https://media-cdn.incrowdsports.com/3e8764fc-3edf-49b9-8d87-8f16757e87c8.png?width=320&resizeType=fill&format=webp"
+    "Facundo Campazzo": "https://media-cdn.incrowdsports.com/3e8764fc-3edf-49b9-8d87-8f16757e87c8.png?width=320&resizeType=fill&format=webp",
+    "Nadir Hifi": "https://media-cdn.incrowdsports.com/ee054a6d-7281-41e2-8715-e684ba2202db.png?width=320&resizeType=fill&format=webp",
+    "Isaiah Hartenstein": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628392.png"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
