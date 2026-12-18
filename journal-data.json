@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-18T15:27:27.000Z",
+  "publicUpdatedAt": "2026-12-18T15:40:33.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2068,7 +2068,9 @@
     "Tomas Satoransky": "https://media-cdn.incrowdsports.com/0c613b34-b7dc-45e7-aa6a-0a0a006c8ee2.png?width=320&resizeType=fill&format=webp",
     "Facundo Campazzo": "https://media-cdn.incrowdsports.com/3e8764fc-3edf-49b9-8d87-8f16757e87c8.png?width=320&resizeType=fill&format=webp",
     "Nadir Hifi": "https://media-cdn.incrowdsports.com/ee054a6d-7281-41e2-8715-e684ba2202db.png?width=320&resizeType=fill&format=webp",
-    "Isaiah Hartenstein": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628392.png"
+    "Isaiah Hartenstein": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628392.png",
+    "Tyrese Martin": "https://dynamic-crop-cdn.scoreplay.io/459/7060067/media_133177179_132796909.png?w=320&fmt=webp",
+    "Kenan Kamenjas": "https://dynamic-crop-cdn.scoreplay.io/459/7680969/media_134642317_134264316.png?w=320&fmt=webp"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
