@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-17T22:18:35.000Z",
+  "publicUpdatedAt": "2026-12-18T06:44:23.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1727,7 +1727,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 13.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-18T01:10",
       "preview": "PJ Washington OUT for this game for Dallas against Nets. In two games with PJ out Risacher played 28 and 29 minutes back in November. I expect same minutes tonight and I see him at 25+ minutes playing time against 76ers. In games with 24+ minutes playing time this season he is over this line on 12 out of 14 games averaging 17.4 PR in those games. We already cashed on Risacher earlier in the season so here we go again. 76ers are perfect matchup for him as well ranked 9th worst vs position, 5th worst vs transition, 2nd worst vs restricted area, 6th worst in giving rebounds overall. Love this play. Let's roll with Risacher again tonight. Good luck!",
       "id": 29,
@@ -1742,7 +1742,7 @@
           "betano"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Zaccharie Risacher",
@@ -1752,11 +1752,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 13.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-18T01:10",
-            "preview": "PJ Washington OUT for this game for Dallas against Nets. In two games with PJ out Risacher played 28 and 29 minutes back in November. I expect same minutes tonight and I see him at 25+ minutes playing time against 76ers. In games with 24+ minutes playing time this season he is over this line on 12 out of 14 games averaging 17.4 PR in those games. We already cashed on Risacher earlier in the season so here we go again. 76ers are perfect matchup for him as well ranked 9th worst vs position, 5th worst vs transition, 2nd worst vs restricted area, 6th worst in giving rebounds overall. Love this play. Let's roll with Risacher again tonight. Good luck!"
+            "preview": "PJ Washington OUT for this game for Dallas against Nets. In two games with PJ out Risacher played 28 and 29 minutes back in November. I expect same minutes tonight and I see him at 25+ minutes playing time against 76ers. In games with 24+ minutes playing time this season he is over this line on 12 out of 14 games averaging 17.4 PR in those games. We already cashed on Risacher earlier in the season so here we go again. 76ers are perfect matchup for him as well ranked 9th worst vs position, 5th worst vs transition, 2nd worst vs restricted area, 6th worst in giving rebounds overall. Love this play. Let's roll with Risacher again tonight. Good luck!",
+            "actual": 15,
+            "pts": 12,
+            "reb": 3,
+            "ast": 1,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910131"
           }
         ]
+      },
+      "actual": 15,
+      "pts": 12,
+      "reb": 3,
+      "ast": 1,
+      "minutes": "21:43",
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910131",
+      "note": "Durch, aber knapper als gedacht! Risacher steht 21:43 Minuten auf dem Feld und kommt auf 12 Punkte und drei Rebounds, zusammen 15 – 1,5 über dem Over 13,5. Er trifft effizient 4 von 8 aus dem Feld, 2 von 4 Dreier und 2 von 2 Freiwürfe. Die im Preview erwarteten 25+ Minuten gab es nicht, die Effizienz hat das ausgeglichen; die VIP-Line war identisch (13,5 zu 1,80), also ebenfalls gewonnen. Philadelphia gewann 111:108 gegen Dallas.",
+      "noteTranslations": {
+        "en": "Through, but tighter than expected! Risacher played 21:43 and finished with 12 points and three rebounds, 15 combined – 1.5 above the over 13.5. He was efficient: 4 of 8 from the field, 2 of 4 from three and 2 of 2 at the line. The 25+ minutes expected in the preview did not happen, the efficiency made up for it; the VIP line was identical (13.5 at 1.80), so that won too. Philadelphia beat Dallas 111-108.",
+        "ru": "Зашло, но плотнее, чем ожидалось! Ризаше провёл на площадке 21:43 и набрал 12 очков и три подбора, в сумме 15 – на 1,5 выше тотала больше 13,5. Он был эффективен: 4 из 8 с игры, 2 из 4 трёхочковых и 2 из 2 штрафных. Ожидаемых в превью 25+ минут не получилось, но эффективность это компенсировала; VIP-линия была такой же (13,5 за 1,80), значит, тоже выигрыш. «Филадельфия» обыграла «Даллас» 111:108.",
+        "es": "¡Entró, pero más justo de lo esperado! Risacher jugó 21:43 y terminó con 12 puntos y tres rebotes, 15 en total – 1,5 por encima del over 13,5. Fue eficiente: 4 de 8 en tiros de campo, 2 de 4 en triples y 2 de 2 en tiros libres. Los 25+ minutos esperados en el preview no llegaron, la eficiencia lo compensó; la línea VIP era idéntica (13,5 a 1,80), así que también ganada. Philadelphia ganó 111-108 a Dallas."
       }
     },
     {
