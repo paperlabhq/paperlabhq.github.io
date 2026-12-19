@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-19T06:51:38.000Z",
+  "publicUpdatedAt": "2026-12-19T08:06:39.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1948,7 +1948,7 @@
       "sport": "EuroLeague",
       "operator": "Over",
       "line": 4.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-18T20:45",
       "preview": "You know the deal. Rebounds against Virtus. Already averaging 5 rebounds in the season in the Euroleague. 4+ rebounds on 11 out of last 12 Euroleague games and 5+ on 9 out of last 12. Good luck!",
       "id": 33,
@@ -1965,7 +1965,7 @@
           "superbet"
         ],
         "postedTipoff": "20:45",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Tyrese Martin",
@@ -1975,11 +1975,25 @@
             "sport": "EuroLeague",
             "operator": "Over",
             "line": 4.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-18T20:45",
-            "preview": "You know the deal. Rebounds against Virtus. Already averaging 5 rebounds in the season in the Euroleague. 4+ rebounds on 11 out of last 12 Euroleague games and 5+ on 9 out of last 12. Good luck!"
+            "preview": "You know the deal. Rebounds against Virtus. Already averaging 5 rebounds in the season in the Euroleague. 4+ rebounds on 11 out of last 12 Euroleague games and 5+ on 9 out of last 12. Good luck!",
+            "actual": 0,
+            "reb": 0,
+            "pts": 11,
+            "boxScore": "https://www.infobae.com/america/agencias/2026/12/18/cronica-del-barca-virtus-bolonia-97-106/"
           }
         ]
+      },
+      "actual": 0,
+      "reb": 0,
+      "pts": 11,
+      "boxScore": "https://www.infobae.com/america/agencias/2026/12/18/cronica-del-barca-virtus-bolonia-97-106/",
+      "note": "Bitter! Martin stand in der Startformation und machte 11 Punkte, holte aber keinen einzigen Rebound – für das Over 4,5 fehlten fünf. Die These mit seinen konstanten Rebounds gegen Virtus ging komplett nicht auf. Wie viele Minuten er spielte, nennt die Quelle nicht. Barcelona verlor zu Hause 97:106 gegen Virtus Bologna, die siebte Euroleague-Niederlage in Folge.",
+      "noteTranslations": {
+        "en": "Painful! Martin started and scored 11 points but did not grab a single rebound – five short of the over 4.5. The thesis about his steady rebounding against Virtus fell flat. The source does not list his minutes. Barcelona lost 97-106 at home to Virtus Bologna, their seventh straight EuroLeague defeat.",
+        "ru": "Обидно! Мартин вышел в стартовой пятёрке и набрал 11 очков, но не сделал ни одного подбора – до тотала больше 4,5 не хватило пяти. Расчёт на его стабильные подборы против «Виртуса» не сработал. Сколько минут он сыграл, в источнике не указано. «Барселона» проиграла дома «Виртусу» 97:106 – седьмое поражение подряд в Евролиге.",
+        "es": "¡Duele! Martin fue titular y anotó 11 puntos, pero no capturó ni un solo rebote – le faltaron cinco para el over 4,5. La tesis de su regularidad en el rebote ante la Virtus no se cumplió. La fuente no indica sus minutos. El Barça perdió 97-106 en casa ante la Virtus Bolonia, su séptima derrota seguida en la Euroliga."
       }
     },
     {
