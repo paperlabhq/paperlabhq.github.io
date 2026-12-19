@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-19T08:06:39.000Z",
+  "publicUpdatedAt": "2026-12-19T17:21:53.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2105,6 +2105,114 @@
         "ru": "Мимо полностью! Каменяш вышел в стартовой пятёрке, но набрал всего два очка – до твоего тотала больше 9,5 не хватило 7,5, до VIP-линии 8,5 – 6,5. Подтверждено: «Баскония» набрала 100 очков и сделала 29 передач, но очки набирали другие, например Лоусон – 17. Получил ли он ожидаемые 26–32 минуты, по источнику проверить нельзя: минут и процента бросков там нет. «Баскония» обыграла «Париж» 100:83.",
         "es": "¡Fallo total! Kamenjas fue titular, pero solo anotó dos puntos – le faltaron 7,5 para tu over 9,5 y 6,5 para la línea VIP de 8,5. Lo comprobado: Baskonia firmó 100 puntos y 29 asistencias como equipo, y los puntos fueron para otros, como Lawson con 17. Si tuvo los 26 a 32 minutos esperados no se puede comprobar con la fuente; no da minutos ni porcentajes de tiro. Baskonia ganó 100-83 a París."
       }
+    },
+    {
+      "player": "Coby White + Dyson Daniels",
+      "market": "Kombi",
+      "operator": "",
+      "line": null,
+      "actual": null,
+      "matchup": "",
+      "tipoffCET": "2026-12-20T00:00",
+      "status": "open",
+      "legs": [
+        {
+          "player": "Coby White",
+          "teamCode": "CHA",
+          "matchup": "POR @ CHA",
+          "market": "Punkte",
+          "sport": "NBA",
+          "operator": "Over",
+          "line": 19.5,
+          "minimum": 20,
+          "status": "open",
+          "tipoffCET": "2026-12-20T00:00",
+          "preview": "Coby White took a day off yesterday and did not played against Oklahoma since it was first game of two in a row for Hornets since they play today again this time against Portland! One important thing happened yesterday and that was Miller injury where he left the game and never came back to play. I am pretty sure that there is no reason for him to play 12 hours after and I expect that he is going to be ruled out tonight. Coby minutes are stable lately and he is playing 28+ minutes playing time. In games with 28+ minutes playing time this season he is averaging 17.2 FGA and in every single game of those Brandon Miller was active and playing. Miller is a guy that is averaging 20 shots in game with 25+ minutes playing time so there are going to be 20 shots available for taking. Portland are not bad matchup for White as well because they are ranked 9th worst in giving points to guards and 8th worst vs PNR Ball Handlers this season. 36% of White shots coming with Pull Up and Portland are ranked 4th worst vs Pull Up. Good luck!",
+          "boxScore": "https://www.nba.com/game/0022600396/box-score"
+        },
+        {
+          "player": "Dyson Daniels",
+          "teamCode": "ATL",
+          "matchup": "ORL @ ATL",
+          "market": "Rebounds + Assists",
+          "sport": "NBA",
+          "operator": "Over",
+          "line": 11.5,
+          "minimum": 12,
+          "status": "open",
+          "tipoffCET": "2026-12-20T01:00",
+          "preview": "Over in every game with Johnson OUT this season averaging 20.6 RA in those games and we only need 12 to cash! Good luck!",
+          "boxScore": "https://www.nba.com/game/0022600397/box-score"
+        }
+      ],
+      "id": 36,
+      "date": "2026-12-19",
+      "sport": "NBA",
+      "book": "22bet",
+      "stake": 30,
+      "odds": 1.9883,
+      "expert": {
+        "odds": 1.7,
+        "stakePct": 6,
+        "books": [
+          "bet365"
+        ],
+        "postedTipoff": "00:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Coby White",
+            "teamCode": "CHA",
+            "matchup": "POR @ CHA",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 19.5,
+            "minimum": 20,
+            "status": "open",
+            "tipoffCET": "2026-12-20T00:00",
+            "preview": "Coby White took a day off yesterday and did not played against Oklahoma since it was first game of two in a row for Hornets since they play today again this time against Portland! One important thing happened yesterday and that was Miller injury where he left the game and never came back to play. I am pretty sure that there is no reason for him to play 12 hours after and I expect that he is going to be ruled out tonight. Coby minutes are stable lately and he is playing 28+ minutes playing time. In games with 28+ minutes playing time this season he is averaging 17.2 FGA and in every single game of those Brandon Miller was active and playing. Miller is a guy that is averaging 20 shots in game with 25+ minutes playing time so there are going to be 20 shots available for taking. Portland are not bad matchup for White as well because they are ranked 9th worst in giving points to guards and 8th worst vs PNR Ball Handlers this season. 36% of White shots coming with Pull Up and Portland are ranked 4th worst vs Pull Up. Good luck!",
+            "boxScore": "https://www.nba.com/game/0022600396/box-score"
+          },
+          {
+            "player": "Dyson Daniels",
+            "teamCode": "ATL",
+            "matchup": "ORL @ ATL",
+            "market": "Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 11.5,
+            "minimum": 12,
+            "status": "open",
+            "tipoffCET": "2026-12-20T01:00",
+            "preview": "Over in every game with Johnson OUT this season averaging 20.6 RA in those games and we only need 12 to cash! Good luck!",
+            "boxScore": "https://www.nba.com/game/0022600397/box-score"
+          }
+        ]
+      }
+    },
+    {
+      "player": "PAOK",
+      "teamCode": "",
+      "matchup": "Marousi vs PAOK",
+      "market": "Punkte",
+      "sport": "GBL",
+      "operator": "Handicap",
+      "line": 3.5,
+      "actual": null,
+      "status": "loss",
+      "tipoffCET": "2026-12-19T17:00",
+      "id": 37,
+      "date": "2026-12-19",
+      "book": "",
+      "stake": 20,
+      "odds": 1.8,
+      "note": "Eigener Live-Schein im dritten Viertel, kein Expert-Tipp: PAOK +3,5 Punkte Handicap inklusive Verlängerung. Verloren.",
+      "noteTranslations": {
+        "en": "Own live ticket placed in the third quarter, not an Expert pick: PAOK +3.5 points handicap including overtime. Lost.",
+        "ru": "Собственная live-ставка в третьей четверти, не прогноз Expert: ПАОК фора +3,5 очка с учётом овертайма. Проиграна.",
+        "es": "Apuesta propia en directo en el tercer cuarto, no es un pick de Expert: PAOK hándicap +3,5 puntos con prórroga incluida. Perdida."
+      }
     }
   ],
   "openByDate": {},
@@ -2127,7 +2235,8 @@
     "Nadir Hifi": "https://media-cdn.incrowdsports.com/ee054a6d-7281-41e2-8715-e684ba2202db.png?width=320&resizeType=fill&format=webp",
     "Isaiah Hartenstein": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628392.png",
     "Tyrese Martin": "https://dynamic-crop-cdn.scoreplay.io/459/7060067/media_133177179_132796909.png?w=320&fmt=webp",
-    "Kenan Kamenjas": "https://dynamic-crop-cdn.scoreplay.io/459/7680969/media_134642317_134264316.png?w=320&fmt=webp"
+    "Kenan Kamenjas": "https://dynamic-crop-cdn.scoreplay.io/459/7680969/media_134642317_134264316.png?w=320&fmt=webp",
+    "Coby White": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629632.png"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
