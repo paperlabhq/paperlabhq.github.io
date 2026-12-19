@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-18T22:52:26.000Z",
+  "publicUpdatedAt": "2026-12-19T06:51:38.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -1990,7 +1990,7 @@
       "sport": "NBA",
       "operator": "Under",
       "line": 8.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-19T01:10",
       "preview": "In games with Shai, Ajay, McCain and Mara active this season Hart is under this line on 12 out of 17 games averaging only 6.5 points in those games. He has less than 10 points on 15 out of 17 of those games as well. Big reason why I love this play is because he is going against Hornets who are ranked 2nd best in giving points to centers this season. They are also ranked 1st best vs PNR ROll Man, 1st best vs putback, 8th best vs restricted area and dead last in pace. Another thing here is that Hart was injured and missed last two games while Mara played fantastic basketball in both those games where Oklahoma won twice so I think that Mara will steal minutes from Hartenstein here. I expect less than 25 minutes playing time for him today. Good luck!",
       "id": 34,
@@ -2006,7 +2006,7 @@
           "bwin"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Isaiah Hartenstein",
@@ -2016,11 +2016,28 @@
             "sport": "NBA",
             "operator": "Under",
             "line": 8.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-19T01:10",
-            "preview": "In games with Shai, Ajay, McCain and Mara active this season Hart is under this line on 12 out of 17 games averaging only 6.5 points in those games. He has less than 10 points on 15 out of 17 of those games as well. Big reason why I love this play is because he is going against Hornets who are ranked 2nd best in giving points to centers this season. They are also ranked 1st best vs PNR ROll Man, 1st best vs putback, 8th best vs restricted area and dead last in pace. Another thing here is that Hart was injured and missed last two games while Mara played fantastic basketball in both those games where Oklahoma won twice so I think that Mara will steal minutes from Hartenstein here. I expect less than 25 minutes playing time for him today. Good luck!"
+            "preview": "In games with Shai, Ajay, McCain and Mara active this season Hart is under this line on 12 out of 17 games averaging only 6.5 points in those games. He has less than 10 points on 15 out of 17 of those games as well. Big reason why I love this play is because he is going against Hornets who are ranked 2nd best in giving points to centers this season. They are also ranked 1st best vs PNR ROll Man, 1st best vs putback, 8th best vs restricted area and dead last in pace. Another thing here is that Hart was injured and missed last two games while Mara played fantastic basketball in both those games where Oklahoma won twice so I think that Mara will steal minutes from Hartenstein here. I expect less than 25 minutes playing time for him today. Good luck!",
+            "actual": 11,
+            "pts": 11,
+            "reb": 5,
+            "ast": 4,
+            "boxScore": "https://digestsports.com/nba/games/thunder-vs-hornets-2026-12-18/"
           }
         ]
+      },
+      "actual": 11,
+      "pts": 11,
+      "reb": 5,
+      "ast": 4,
+      "minutes": "29:44",
+      "boxScore": "https://digestsports.com/nba/games/thunder-vs-hornets-2026-12-18/",
+      "note": "Da hat er uns die Linie zerschossen! Hartenstein startet, spielt 29:44 Minuten und trifft 5 von 6 aus dem Feld, laut AP-Bericht inklusive seines ersten Dreiers seit vier Jahren – 11 Punkte, 2,5 über deinem Under 8,5 (die VIP-Line lag ebenfalls bei 8,5), erlaubt waren höchstens 8. Belegt ist: Die erwartete Minutenbremse durch Mara griff nicht, Mara kam auf 26:11 Minuten und 6 Punkte, Holmgren fehlte verletzt. Dass dessen Ausfall Hartenstein die Extra-Minuten brachte, liegt nahe, ist aber nicht belegt. OKC verlor 109:121 in Charlotte.",
+      "noteTranslations": {
+        "en": "He blew up the line! Hartenstein started, played 29:44 and shot 5 of 6 from the field, including, per the AP recap, his first three-pointer in four years – 11 points, 2.5 above your under 8.5 (the VIP line was also 8.5); 8 was the most allowed. What is documented: the expected minutes squeeze from Mara did not happen, Mara played 26:11 for 6 points, and Holmgren was out injured. That his absence gave Hartenstein the extra minutes is plausible but not documented. OKC lost 109-121 in Charlotte.",
+        "ru": "Линию он нам разнёс! Хартенштайн вышел в старте, провёл на площадке 29:44 и реализовал 5 из 6 с игры, включая, по данным AP, свой первый трёхочковый за четыре года – 11 очков, на 2,5 выше твоего тотала меньше 8,5 (VIP-линия тоже была 8,5), допустимо было максимум 8. Подтверждено: ожидаемого урезания минут из-за Мары не случилось, Мара сыграл 26:11 и набрал 6 очков, Холмгрен пропустил матч из-за травмы. То, что его отсутствие дало Хартенштайну лишние минуты, вероятно, но не подтверждено. «Оклахома» проиграла в Шарлотте 109:121.",
+        "es": "¡Nos reventó la línea! Hartenstein fue titular, jugó 29:44 y tiró 5 de 6 de campo, incluido, según la crónica de AP, su primer triple en cuatro años – 11 puntos, 2,5 por encima de tu under 8,5 (la línea VIP también era 8,5); el máximo permitido era 8. Lo comprobado: el recorte de minutos esperado por Mara no llegó, Mara jugó 26:11 con 6 puntos y Holmgren estuvo de baja por lesión. Que su ausencia le diera a Hartenstein los minutos extra es probable, pero no está comprobado. OKC perdió 109-121 en Charlotte."
       }
     },
     {
