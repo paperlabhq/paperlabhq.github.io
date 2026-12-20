@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-19T17:21:53.000Z",
+  "publicUpdatedAt": "2026-12-20T06:48:34.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2114,7 +2114,7 @@
       "actual": null,
       "matchup": "",
       "tipoffCET": "2026-12-20T00:00",
-      "status": "open",
+      "status": "win",
       "legs": [
         {
           "player": "Coby White",
@@ -2125,10 +2125,15 @@
           "operator": "Over",
           "line": 19.5,
           "minimum": 20,
-          "status": "open",
+          "status": "win",
           "tipoffCET": "2026-12-20T00:00",
           "preview": "Coby White took a day off yesterday and did not played against Oklahoma since it was first game of two in a row for Hornets since they play today again this time against Portland! One important thing happened yesterday and that was Miller injury where he left the game and never came back to play. I am pretty sure that there is no reason for him to play 12 hours after and I expect that he is going to be ruled out tonight. Coby minutes are stable lately and he is playing 28+ minutes playing time. In games with 28+ minutes playing time this season he is averaging 17.2 FGA and in every single game of those Brandon Miller was active and playing. Miller is a guy that is averaging 20 shots in game with 25+ minutes playing time so there are going to be 20 shots available for taking. Portland are not bad matchup for White as well because they are ranked 9th worst in giving points to guards and 8th worst vs PNR Ball Handlers this season. 36% of White shots coming with Pull Up and Portland are ranked 4th worst vs Pull Up. Good luck!",
-          "boxScore": "https://www.nba.com/game/0022600396/box-score"
+          "boxScore": "https://digestsports.com/nba/games/trail-blazers-vs-hornets-2026-12-19/",
+          "actual": 30,
+          "pts": 30,
+          "reb": 1,
+          "ast": 4,
+          "minutes": "35:58"
         },
         {
           "player": "Dyson Daniels",
@@ -2139,10 +2144,14 @@
           "operator": "Over",
           "line": 11.5,
           "minimum": 12,
-          "status": "open",
+          "status": "win",
           "tipoffCET": "2026-12-20T01:00",
           "preview": "Over in every game with Johnson OUT this season averaging 20.6 RA in those games and we only need 12 to cash! Good luck!",
-          "boxScore": "https://www.nba.com/game/0022600397/box-score"
+          "boxScore": "https://www.basketball.com.au/news/aussies-in-nba-results-december-20-2026-dyson-daniels",
+          "actual": 16,
+          "pts": 8,
+          "reb": 9,
+          "ast": 7
         }
       ],
       "id": 36,
@@ -2158,7 +2167,7 @@
           "bet365"
         ],
         "postedTipoff": "00:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Coby White",
@@ -2169,10 +2178,15 @@
             "operator": "Over",
             "line": 19.5,
             "minimum": 20,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-20T00:00",
             "preview": "Coby White took a day off yesterday and did not played against Oklahoma since it was first game of two in a row for Hornets since they play today again this time against Portland! One important thing happened yesterday and that was Miller injury where he left the game and never came back to play. I am pretty sure that there is no reason for him to play 12 hours after and I expect that he is going to be ruled out tonight. Coby minutes are stable lately and he is playing 28+ minutes playing time. In games with 28+ minutes playing time this season he is averaging 17.2 FGA and in every single game of those Brandon Miller was active and playing. Miller is a guy that is averaging 20 shots in game with 25+ minutes playing time so there are going to be 20 shots available for taking. Portland are not bad matchup for White as well because they are ranked 9th worst in giving points to guards and 8th worst vs PNR Ball Handlers this season. 36% of White shots coming with Pull Up and Portland are ranked 4th worst vs Pull Up. Good luck!",
-            "boxScore": "https://www.nba.com/game/0022600396/box-score"
+            "boxScore": "https://digestsports.com/nba/games/trail-blazers-vs-hornets-2026-12-19/",
+            "actual": 30,
+            "pts": 30,
+            "reb": 1,
+            "ast": 4,
+            "minutes": "35:58"
           },
           {
             "player": "Dyson Daniels",
@@ -2183,12 +2197,22 @@
             "operator": "Over",
             "line": 11.5,
             "minimum": 12,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-20T01:00",
             "preview": "Over in every game with Johnson OUT this season averaging 20.6 RA in those games and we only need 12 to cash! Good luck!",
-            "boxScore": "https://www.nba.com/game/0022600397/box-score"
+            "boxScore": "https://www.basketball.com.au/news/aussies-in-nba-results-december-20-2026-dyson-daniels",
+            "actual": 16,
+            "pts": 8,
+            "reb": 9,
+            "ast": 7
           }
         ]
+      },
+      "note": "Beide Teile sitzen, und zwar mit Ansage! Coby White legt bei der 108:119-Niederlage nach Verlängerung gegen Portland 30 Punkte in 35:58 Minuten auf – 8 von 18 aus dem Feld, 6 von 9 Dreiern, 8 von 8 Freiwürfen – und liegt damit 10,5 über der 19,5. Der Read mit dem Miller-Ausfall ging allerdings nicht auf: Miller spielte 38:22 Minuten (18 Punkte), White traf trotzdem. Dyson Daniels sammelt beim 99:91-Sieg der Hawks gegen Orlando 9 Rebounds und 7 Assists in 33 Minuten, also 16 Rebounds + Assists und 4,5 über der 11,5 – dazu 4 Steals.",
+      "noteTranslations": {
+        "en": "Both legs hit, and comfortably! Coby White dropped 30 points in 35:58 in the 119-108 overtime loss to Portland – 8 of 18 from the field, 6 of 9 from three, 8 of 8 at the line – clearing the 19.5 line by 10.5. The Miller-out read did not play out, though: Miller logged 38:22 (18 points) and White still delivered. Dyson Daniels grabbed 9 rebounds and dished 7 assists in 33 minutes in the Hawks' 99-91 win over Orlando, 16 rebounds + assists and 4.5 over the 11.5 line – plus 4 steals.",
+        "ru": "Обе части зашли, причём уверенно! Коби Уайт набрал 30 очков за 35:58 в поражении 108:119 в овертайме от «Портленда» – 8 из 18 с игры, 6 из 9 трёхочковых, 8 из 8 штрафных – и перекрыл линию 19,5 на 10,5. Расчёт на отсутствие Миллера, правда, не оправдался: Миллер провёл на площадке 38:22 (18 очков), но Уайт всё равно забил. Дайсон Дэниелс в победе «Хокс» над «Орландо» 99:91 сделал 9 подборов и 7 передач за 33 минуты – 16 подборов + передач, на 4,5 больше линии 11,5, плюс 4 перехвата.",
+        "es": "¡Las dos partes entran, y con holgura! Coby White anotó 30 puntos en 35:58 en la derrota 108-119 en la prórroga ante Portland – 8 de 18 en tiros de campo, 6 de 9 en triples, 8 de 8 en libres – y superó la línea de 19,5 por 10,5. La lectura de la baja de Miller no se cumplió: Miller jugó 38:22 (18 puntos) y White rindió igualmente. Dyson Daniels capturó 9 rebotes y repartió 7 asistencias en 33 minutos en el 99-91 de los Hawks ante Orlando, 16 rebotes + asistencias y 4,5 por encima de la línea de 11,5, además de 4 robos."
       }
     },
     {
