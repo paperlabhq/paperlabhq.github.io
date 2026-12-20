@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-20T16:08:04.000Z",
+  "publicUpdatedAt": "2026-12-20T17:08:12.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2351,6 +2351,83 @@
             "status": "open",
             "tipoffCET": "2026-12-21T04:00",
             "preview": "Haliburton is OUT again for the Pacers again tonight which is why I love this play here. Andrew is over this line on 14 out of 16 games with Haliburton OUOT this season with 19+ on 15/16 and 18+ on 16/16 games. He is averaging 25.4 PRA in those games so I think that we are easily going to cash here as well. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Davion Mitchell + Dyson Daniels",
+      "market": "Kombi",
+      "operator": "",
+      "line": null,
+      "matchup": "",
+      "tipoffCET": "2026-12-21T00:00",
+      "status": "open",
+      "legs": [
+        {
+          "player": "Davion Mitchell",
+          "teamCode": "",
+          "matchup": "SAC @ MIA",
+          "market": "Assists",
+          "sport": "NBA",
+          "operator": "Over",
+          "line": 6.5,
+          "status": "open",
+          "tipoffCET": "2026-12-21T00:00",
+          "preview": "Over on 20/24 games with Giannis active this season! 11 assists in one h2h game against Kings this season! Good luck!"
+        },
+        {
+          "player": "Dyson Daniels",
+          "teamCode": "",
+          "matchup": "OKC @ ATL",
+          "market": "Rebounds + Assists",
+          "sport": "NBA",
+          "operator": "Over",
+          "line": 13.5,
+          "status": "open",
+          "tipoffCET": "2026-12-21T01:00",
+          "preview": "Averaging 20.3 RA in 3 games with Johnson and McCollum OUT this season!!! Oklahoma ranked 5th worst in giving RA to his position. Good luck!"
+        }
+      ],
+      "sport": "NBA",
+      "id": 40,
+      "date": "2026-12-20",
+      "book": "Thunderpick",
+      "stake": 25.0,
+      "odds": 1.95,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 5,
+        "books": [
+          "bet365"
+        ],
+        "postedTipoff": "00:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Davion Mitchell",
+            "teamCode": "",
+            "matchup": "SAC @ MIA",
+            "market": "Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 6.5,
+            "status": "open",
+            "tipoffCET": "2026-12-21T00:00",
+            "preview": "Over on 20/24 games with Giannis active this season! 11 assists in one h2h game against Kings this season! Good luck!"
+          },
+          {
+            "player": "Dyson Daniels",
+            "teamCode": "",
+            "matchup": "OKC @ ATL",
+            "market": "Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 13.5,
+            "status": "open",
+            "tipoffCET": "2026-12-21T01:00",
+            "preview": "Averaging 20.3 RA in 3 games with Johnson and McCollum OUT this season!!! Oklahoma ranked 5th worst in giving RA to his position. Good luck!"
           }
         ]
       },
