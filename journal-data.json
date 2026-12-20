@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-20T16:05:38.000Z",
+  "publicUpdatedAt": "2026-12-20T16:08:04.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2290,7 +2290,7 @@
       "legs": [
         {
           "player": "Trey Murphy III",
-          "teamCode": "",
+          "teamCode": "BKN",
           "matchup": "WAS @ BKN",
           "market": "Dreier",
           "sport": "NBA",
@@ -2302,7 +2302,7 @@
         },
         {
           "player": "Andrew Nembhard",
-          "teamCode": "",
+          "teamCode": "IND",
           "matchup": "IND @ LAC",
           "market": "Punkte + Rebounds + Assists",
           "sport": "NBA",
@@ -2330,7 +2330,7 @@
         "legs": [
           {
             "player": "Trey Murphy III",
-            "teamCode": "",
+            "teamCode": "BKN",
             "matchup": "WAS @ BKN",
             "market": "Dreier",
             "sport": "NBA",
@@ -2342,7 +2342,7 @@
           },
           {
             "player": "Andrew Nembhard",
-            "teamCode": "",
+            "teamCode": "IND",
             "matchup": "IND @ LAC",
             "market": "Punkte + Rebounds + Assists",
             "sport": "NBA",
@@ -2379,7 +2379,9 @@
     "Tyrese Martin": "https://dynamic-crop-cdn.scoreplay.io/459/7060067/media_133177179_132796909.png?w=320&fmt=webp",
     "Kenan Kamenjas": "https://dynamic-crop-cdn.scoreplay.io/459/7680969/media_134642317_134264316.png?w=320&fmt=webp",
     "Coby White": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629632.png",
-    "PAOK": "https://upload.wikimedia.org/wikipedia/en/8/86/P.A.O.K._B.C._logo.png"
+    "PAOK": "https://upload.wikimedia.org/wikipedia/en/8/86/P.A.O.K._B.C._logo.png",
+    "Trey Murphy III": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630530.png",
+    "Andrew Nembhard": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629614.png"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
