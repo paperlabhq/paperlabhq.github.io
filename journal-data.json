@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-20T06:48:34.000Z",
+  "publicUpdatedAt": "2026-12-20T10:06:21.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2237,6 +2237,47 @@
         "ru": "Собственная live-ставка в третьей четверти, не прогноз Expert: ПАОК фора +3,5 очка с учётом овертайма. Проиграна.",
         "es": "Apuesta propia en directo en el tercer cuarto, no es un pick de Expert: PAOK hándicap +3,5 puntos con prórroga incluida. Perdida."
       }
+    },
+    {
+      "player": "Isaiah Hartenstein",
+      "teamCode": "OKC",
+      "matchup": "OKC @ ATL",
+      "market": "Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 3.5,
+      "status": "open",
+      "tipoffCET": "2026-12-21T01:00",
+      "preview": "Ajay Mitchell also got injured last game for the OKC so they are very shorthanded now. Since Hartenstein played 30 minutes last game I expect something around 30 minutes again tonight. With Ajay out I expect they ball to be more in Hartenstein hands tonight. In two games wit Ajay out he had 6 assists in both games with 10 and 11 assists in each one. With only 7 to 8 potential assists tonight we should easily cash on this line here. The best thing is that Hawks are ranked DEAD LAST in giving assists to centers this season so this is the best matchup ever possible for Hartenstein. Good luck!",
+      "id": 38,
+      "date": "2026-12-20",
+      "book": "Bankonbet",
+      "stake": 35,
+      "odds": 1.95,
+      "expert": {
+        "odds": 1.85,
+        "stakePct": 7,
+        "books": [
+          "betano"
+        ],
+        "postedTipoff": "01:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Isaiah Hartenstein",
+            "teamCode": "OKC",
+            "matchup": "OKC @ ATL",
+            "market": "Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 3.5,
+            "status": "open",
+            "tipoffCET": "2026-12-21T01:00",
+            "preview": "Ajay Mitchell also got injured last game for the OKC so they are very shorthanded now. Since Hartenstein played 30 minutes last game I expect something around 30 minutes again tonight. With Ajay out I expect they ball to be more in Hartenstein hands tonight. In two games wit Ajay out he had 6 assists in both games with 10 and 11 assists in each one. With only 7 to 8 potential assists tonight we should easily cash on this line here. The best thing is that Hawks are ranked DEAD LAST in giving assists to centers this season so this is the best matchup ever possible for Hartenstein. Good luck!"
+          }
+        ]
+      },
+      "actual": null
     }
   ],
   "openByDate": {},
