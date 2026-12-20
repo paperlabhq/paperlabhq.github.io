@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-20T18:12:57.000Z",
+  "publicUpdatedAt": "2026-12-20T19:33:47.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2547,6 +2547,47 @@
             "status": "open",
             "tipoffCET": "2026-12-21T00:00",
             "preview": "We all know that Giannis cannot hit a free throw and what to say when it is about scoring a three pointer. He already played against Sacramento earlier in the season and scored zero. Under on 14 out of 21 games this season when not playing against top four teams in threes allowed to position. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Immanuel Quickley",
+      "teamCode": "",
+      "matchup": "HOU @ TOR",
+      "market": "Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Under",
+      "line": 11.5,
+      "status": "open",
+      "tipoffCET": "2026-12-20T21:30",
+      "preview": "Under in 4 out of 4 games with Barnes OUT and Shead IN this season. Averaging 8.3 RA in those games while we got 11.5 line now. Houston are terribel matchup for him as well here. Good luck!",
+      "id": 43,
+      "date": "2026-12-20",
+      "book": "22bet",
+      "stake": 25.0,
+      "odds": 1.8,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 6.5,
+        "books": [
+          "betano"
+        ],
+        "postedTipoff": "21:40",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Immanuel Quickley",
+            "teamCode": "",
+            "matchup": "HOU @ TOR",
+            "market": "Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Under",
+            "line": 11.5,
+            "status": "open",
+            "tipoffCET": "2026-12-20T21:30",
+            "preview": "Under in 4 out of 4 games with Barnes OUT and Shead IN this season. Averaging 8.3 RA in those games while we got 11.5 line now. Houston are terribel matchup for him as well here. Good luck!"
           }
         ]
       },
