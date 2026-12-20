@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-20T17:42:10.000Z",
+  "publicUpdatedAt": "2026-12-20T18:12:57.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2505,6 +2505,48 @@
             "status": "open",
             "tipoffCET": "2026-12-20T21:30",
             "preview": "Averaging 13 RA without Barnes this season. We only need 8 to cash here. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Giannis Antetokounmpo",
+      "teamCode": "",
+      "matchup": "SAC @ MIA",
+      "market": "Dreier",
+      "sport": "NBA",
+      "operator": "Under",
+      "line": 0.5,
+      "status": "open",
+      "tipoffCET": "2026-12-21T00:00",
+      "preview": "We all know that Giannis cannot hit a free throw and what to say when it is about scoring a three pointer. He already played against Sacramento earlier in the season and scored zero. Under on 14 out of 21 games this season when not playing against top four teams in threes allowed to position. Good luck!",
+      "id": 42,
+      "date": "2026-12-20",
+      "book": "Thunderpick",
+      "stake": 25.0,
+      "odds": 1.8,
+      "expert": {
+        "odds": 1.7,
+        "stakePct": 5,
+        "books": [
+          "thescore",
+          "superbet"
+        ],
+        "postedTipoff": "00:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Giannis Antetokounmpo",
+            "teamCode": "",
+            "matchup": "SAC @ MIA",
+            "market": "Dreier",
+            "sport": "NBA",
+            "operator": "Under",
+            "line": 0.5,
+            "status": "open",
+            "tipoffCET": "2026-12-21T00:00",
+            "preview": "We all know that Giannis cannot hit a free throw and what to say when it is about scoring a three pointer. He already played against Sacramento earlier in the season and scored zero. Under on 14 out of 21 games this season when not playing against top four teams in threes allowed to position. Good luck!"
           }
         ]
       },
