@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-21T02:34:20.000Z",
+  "publicUpdatedAt": "2026-12-21T06:48:23.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2246,7 +2246,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 3.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-21T01:00",
       "preview": "Ajay Mitchell also got injured last game for the OKC so they are very shorthanded now. Since Hartenstein played 30 minutes last game I expect something around 30 minutes again tonight. With Ajay out I expect they ball to be more in Hartenstein hands tonight. In two games wit Ajay out he had 6 assists in both games with 10 and 11 assists in each one. With only 7 to 8 potential assists tonight we should easily cash on this line here. The best thing is that Hawks are ranked DEAD LAST in giving assists to centers this season so this is the best matchup ever possible for Hartenstein. Good luck!",
       "id": 38,
@@ -2261,7 +2261,7 @@
           "betano"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Isaiah Hartenstein",
@@ -2271,13 +2271,29 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 3.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-21T01:00",
-            "preview": "Ajay Mitchell also got injured last game for the OKC so they are very shorthanded now. Since Hartenstein played 30 minutes last game I expect something around 30 minutes again tonight. With Ajay out I expect they ball to be more in Hartenstein hands tonight. In two games wit Ajay out he had 6 assists in both games with 10 and 11 assists in each one. With only 7 to 8 potential assists tonight we should easily cash on this line here. The best thing is that Hawks are ranked DEAD LAST in giving assists to centers this season so this is the best matchup ever possible for Hartenstein. Good luck!"
+            "preview": "Ajay Mitchell also got injured last game for the OKC so they are very shorthanded now. Since Hartenstein played 30 minutes last game I expect something around 30 minutes again tonight. With Ajay out I expect they ball to be more in Hartenstein hands tonight. In two games wit Ajay out he had 6 assists in both games with 10 and 11 assists in each one. With only 7 to 8 potential assists tonight we should easily cash on this line here. The best thing is that Hawks are ranked DEAD LAST in giving assists to centers this season so this is the best matchup ever possible for Hartenstein. Good luck!",
+            "actual": 3,
+            "pts": 10,
+            "reb": 16,
+            "ast": 3,
+            "boxScore": "https://digestsports.com/nba/games/thunder-vs-hawks-2026-12-20/"
           }
         ]
       },
-      "actual": null
+      "actual": 3,
+      "pts": 10,
+      "reb": 16,
+      "ast": 3,
+      "minutes": "29:49",
+      "boxScore": "https://digestsports.com/nba/games/thunder-vs-hawks-2026-12-20/",
+      "note": "Ein Assist zu wenig! Hartenstein bekommt mit 29:49 Minuten genau die erwartete Spielzeit und dominiert die Bretter mit 16 Rebounds, verteilt aber nur 3 Assists – für das Over 3,5 (auch die VIP-Line lag bei 3,5) fehlte genau einer. Dazu 10 Punkte bei 5 von 7 aus dem Feld. Belegt ist nur, dass die Minuten passten; ob die erhofften 7 bis 8 potenziellen Assists zustande kamen, gibt der Box Score nicht her. OKC gewann 120:110 in Atlanta.",
+      "noteTranslations": {
+        "en": "One assist short! Hartenstein got exactly the expected workload at 29:49 and dominated the glass with 16 rebounds, but dished only 3 assists – exactly one short of the over 3.5 (the VIP line was also 3.5). He added 10 points on 5 of 7 shooting. What is documented is only that the minutes were there; whether the hoped-for 7 to 8 potential assists materialised cannot be read from the box score. OKC won 120-110 in Atlanta.",
+        "ru": "Одной передачи не хватило! Хартенштайн получил ровно ожидаемое игровое время – 29:49 – и доминировал под щитами с 16 подборами, но отдал лишь 3 передачи – до тотала больше 3,5 (VIP-линия тоже 3,5) не хватило ровно одной. Плюс 10 очков при 5 из 7 с игры. Подтверждено лишь, что минуты были; были ли ожидаемые 7–8 потенциальных передач, по протоколу не видно. «Оклахома» выиграла в Атланте 120:110.",
+        "es": "¡Faltó una asistencia! Hartenstein tuvo justo los minutos esperados, 29:49, y dominó el rebote con 16, pero solo repartió 3 asistencias – le faltó exactamente una para el over 3,5 (la línea VIP también era 3,5). Sumó 10 puntos con 5 de 7 en tiros de campo. Lo comprobado es solo que los minutos llegaron; si hubo las 7 u 8 asistencias potenciales esperadas no se ve en el box score. OKC ganó 120-110 en Atlanta."
+      }
     },
     {
       "player": "Trey Murphy III + Andrew Nembhard",
@@ -2286,7 +2302,7 @@
       "line": null,
       "matchup": "",
       "tipoffCET": "2026-12-20T21:00",
-      "status": "open",
+      "status": "win",
       "legs": [
         {
           "player": "Trey Murphy III",
@@ -2296,9 +2312,15 @@
           "sport": "NBA",
           "operator": "Over",
           "line": 1.5,
-          "status": "open",
+          "status": "win",
           "tipoffCET": "2026-12-20T21:00",
-          "preview": "Over in 3 out of 3 games with BKN Nets this season averaging 3 threes per game and we only need 2 to cash here. Great matchup against Wizards ranked 5th worst vs his position this season. He is averaging NINE 3PT Attempts this season so 2 threes is very realistic here in a great matchup! Good luck!"
+          "preview": "Over in 3 out of 3 games with BKN Nets this season averaging 3 threes per game and we only need 2 to cash here. Great matchup against Wizards ranked 5th worst vs his position this season. He is averaging NINE 3PT Attempts this season so 2 threes is very realistic here in a great matchup! Good luck!",
+          "actual": 5,
+          "pts": 22,
+          "reb": 0,
+          "ast": 2,
+          "minutes": "33:18",
+          "boxScore": "https://digestsports.com/nba/games/wizards-vs-nets-2026-12-20/"
         },
         {
           "player": "Andrew Nembhard",
@@ -2308,9 +2330,14 @@
           "sport": "NBA",
           "operator": "Over",
           "line": 22.5,
-          "status": "open",
+          "status": "win",
           "tipoffCET": "2026-12-21T04:00",
-          "preview": "Haliburton is OUT again for the Pacers again tonight which is why I love this play here. Andrew is over this line on 14 out of 16 games with Haliburton OUOT this season with 19+ on 15/16 and 18+ on 16/16 games. He is averaging 25.4 PRA in those games so I think that we are easily going to cash here as well. Good luck!"
+          "preview": "Haliburton is OUT again for the Pacers again tonight which is why I love this play here. Andrew is over this line on 14 out of 16 games with Haliburton OUOT this season with 19+ on 15/16 and 18+ on 16/16 games. He is averaging 25.4 PRA in those games so I think that we are easily going to cash here as well. Good luck!",
+          "actual": 36,
+          "pts": 21,
+          "reb": 5,
+          "ast": 10,
+          "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910158"
         }
       ],
       "sport": "NBA",
@@ -2326,7 +2353,7 @@
           "unibet"
         ],
         "postedTipoff": "21:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Trey Murphy III",
@@ -2336,9 +2363,15 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 1.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-20T21:00",
-            "preview": "Over in 3 out of 3 games with BKN Nets this season averaging 3 threes per game and we only need 2 to cash here. Great matchup against Wizards ranked 5th worst vs his position this season. He is averaging NINE 3PT Attempts this season so 2 threes is very realistic here in a great matchup! Good luck!"
+            "preview": "Over in 3 out of 3 games with BKN Nets this season averaging 3 threes per game and we only need 2 to cash here. Great matchup against Wizards ranked 5th worst vs his position this season. He is averaging NINE 3PT Attempts this season so 2 threes is very realistic here in a great matchup! Good luck!",
+            "actual": 5,
+            "pts": 22,
+            "reb": 0,
+            "ast": 2,
+            "minutes": "33:18",
+            "boxScore": "https://digestsports.com/nba/games/wizards-vs-nets-2026-12-20/"
           },
           {
             "player": "Andrew Nembhard",
@@ -2348,13 +2381,24 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 19.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-21T04:00",
-            "preview": "Haliburton is OUT again for the Pacers again tonight which is why I love this play here. Andrew is over this line on 14 out of 16 games with Haliburton OUOT this season with 19+ on 15/16 and 18+ on 16/16 games. He is averaging 25.4 PRA in those games so I think that we are easily going to cash here as well. Good luck!"
+            "preview": "Haliburton is OUT again for the Pacers again tonight which is why I love this play here. Andrew is over this line on 14 out of 16 games with Haliburton OUOT this season with 19+ on 15/16 and 18+ on 16/16 games. He is averaging 25.4 PRA in those games so I think that we are easily going to cash here as well. Good luck!",
+            "actual": 36,
+            "pts": 21,
+            "reb": 5,
+            "ast": 10,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910158"
           }
         ]
       },
-      "actual": null
+      "actual": null,
+      "note": "Beide Teile sitzen locker! Trey Murphy III trifft beim 105:102-Sieg der Nets gegen Washington 5 von 8 Dreiern in 33:18 Minuten – gebraucht waren nur 2 – und kommt auf 22 Punkte bei 6 von 9 aus dem Feld. Andrew Nembhard legt beim 128:119-Sieg der Pacers bei den Clippers 21 Punkte, 5 Rebounds und 10 Assists in 32 Minuten auf, 36 PRA bei 8 von 17 aus dem Feld. Das sind 13,5 über deiner 22,5 und 16,5 über der VIP-Line 19,5 – der Read mit Nembhard als Hauptoption ging voll auf.",
+      "noteTranslations": {
+        "en": "Both legs cashed with room to spare! Trey Murphy III hit 5 of 8 threes in 33:18 in the Nets' 105-102 win over Washington – only 2 were needed – and finished with 22 points on 6 of 9 shooting. Andrew Nembhard put up 21 points, 5 rebounds and 10 assists in 32 minutes in the Pacers' 128-119 win at the Clippers, 36 PRA on 8 of 17 from the field. That is 13.5 over your 22.5 and 16.5 over the VIP line of 19.5 – the read on Nembhard as the lead option fully paid off.",
+        "ru": "Обе части зашли с запасом! Трей Мёрфи III в победе «Нетс» над «Вашингтоном» 105:102 реализовал 5 из 8 трёхочковых за 33:18 – нужно было всего 2 – и набрал 22 очка при 6 из 9 с игры. Эндрю Нембхард в победе «Пэйсерс» над «Клипперс» 128:119 набрал 21 очко, 5 подборов и 10 передач за 32 минуты – 36 PRA при 8 из 17 с игры. Это на 13,5 больше твоей линии 22,5 и на 16,5 больше VIP-линии 19,5 – расчёт на Нембхарда как главную опцию полностью оправдался.",
+        "es": "¡Las dos partes entran con margen! Trey Murphy III metió 5 de 8 triples en 33:18 en la victoria 105-102 de los Nets ante Washington – solo hacían falta 2 – y terminó con 22 puntos y 6 de 9 en tiros de campo. Andrew Nembhard firmó 21 puntos, 5 rebotes y 10 asistencias en 32 minutos en el 128-119 de los Pacers en casa de los Clippers, 36 PRA con 8 de 17 de campo. Son 13,5 por encima de tu 22,5 y 16,5 sobre la línea VIP de 19,5 – la lectura de Nembhard como opción principal salió de lleno."
+      }
     },
     {
       "player": "Davion Mitchell + Dyson Daniels",
@@ -2363,7 +2407,7 @@
       "line": null,
       "matchup": "",
       "tipoffCET": "2026-12-21T00:00",
-      "status": "open",
+      "status": "loss",
       "legs": [
         {
           "player": "Davion Mitchell",
@@ -2373,9 +2417,15 @@
           "sport": "NBA",
           "operator": "Over",
           "line": 6.5,
-          "status": "open",
+          "status": "win",
           "tipoffCET": "2026-12-21T00:00",
-          "preview": "Over on 20/24 games with Giannis active this season! 11 assists in one h2h game against Kings this season! Good luck!"
+          "preview": "Over on 20/24 games with Giannis active this season! 11 assists in one h2h game against Kings this season! Good luck!",
+          "actual": 9,
+          "pts": 9,
+          "reb": 4,
+          "ast": 9,
+          "minutes": "31:47",
+          "boxScore": "https://digestsports.com/nba/games/kings-vs-heat-2026-12-20/"
         },
         {
           "player": "Dyson Daniels",
@@ -2385,9 +2435,15 @@
           "sport": "NBA",
           "operator": "Over",
           "line": 13.5,
-          "status": "open",
+          "status": "loss",
           "tipoffCET": "2026-12-21T01:00",
-          "preview": "Averaging 20.3 RA in 3 games with Johnson and McCollum OUT this season!!! Oklahoma ranked 5th worst in giving RA to his position. Good luck!"
+          "preview": "Averaging 20.3 RA in 3 games with Johnson and McCollum OUT this season!!! Oklahoma ranked 5th worst in giving RA to his position. Good luck!",
+          "actual": 13,
+          "pts": 6,
+          "reb": 6,
+          "ast": 7,
+          "minutes": "33:31",
+          "boxScore": "https://digestsports.com/nba/games/thunder-vs-hawks-2026-12-20/"
         }
       ],
       "sport": "NBA",
@@ -2403,7 +2459,7 @@
           "bet365"
         ],
         "postedTipoff": "00:10",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Davion Mitchell",
@@ -2413,9 +2469,15 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 6.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-21T00:00",
-            "preview": "Over on 20/24 games with Giannis active this season! 11 assists in one h2h game against Kings this season! Good luck!"
+            "preview": "Over on 20/24 games with Giannis active this season! 11 assists in one h2h game against Kings this season! Good luck!",
+            "actual": 9,
+            "pts": 9,
+            "reb": 4,
+            "ast": 9,
+            "minutes": "31:47",
+            "boxScore": "https://digestsports.com/nba/games/kings-vs-heat-2026-12-20/"
           },
           {
             "player": "Dyson Daniels",
@@ -2425,13 +2487,25 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 13.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-21T01:00",
-            "preview": "Averaging 20.3 RA in 3 games with Johnson and McCollum OUT this season!!! Oklahoma ranked 5th worst in giving RA to his position. Good luck!"
+            "preview": "Averaging 20.3 RA in 3 games with Johnson and McCollum OUT this season!!! Oklahoma ranked 5th worst in giving RA to his position. Good luck!",
+            "actual": 13,
+            "pts": 6,
+            "reb": 6,
+            "ast": 7,
+            "minutes": "33:31",
+            "boxScore": "https://digestsports.com/nba/games/thunder-vs-hawks-2026-12-20/"
           }
         ]
       },
-      "actual": null
+      "actual": null,
+      "note": "Da war noch ein Rebound Luft! Davion Mitchell erfüllt seinen Teil beim 119:107-Sieg der Heat gegen Sacramento mit 9 Assists in 31:47 Minuten, 2,5 über der 6,5 – dazu 9 Punkte bei 4 von 11 aus dem Feld. Dyson Daniels kommt beim 110:120 der Hawks gegen OKC in 33:31 Minuten auf 6 Rebounds und 7 Assists, also 13 Rebounds + Assists – für das Over 13,5 fehlte genau einer. Die erwarteten 20 RA ohne Johnson und McCollum blieben deutlich aus; warum, lässt sich aus dem Box Score nicht belegen.",
+      "noteTranslations": {
+        "en": "One rebound short! Davion Mitchell did his part in the Heat's 119-107 win over Sacramento with 9 assists in 31:47, 2.5 over the 6.5 – plus 9 points on 4 of 11 shooting. Dyson Daniels finished with 6 rebounds and 7 assists in 33:31 in the Hawks' 110-120 loss to OKC, 13 rebounds + assists – exactly one short of the over 13.5. The expected 20 RA without Johnson and McCollum clearly did not show up; why cannot be documented from the box score.",
+        "ru": "Не хватило одного подбора! Дэвион Митчелл выполнил свою часть в победе «Хит» над «Сакраменто» 119:107 – 9 передач за 31:47, на 2,5 больше 6,5, плюс 9 очков при 4 из 11 с игры. Дайсон Дэниелс в поражении «Хокс» от «Оклахомы» 110:120 сделал за 33:31 6 подборов и 7 передач, то есть 13 подборов + передач – до тотала больше 13,5 не хватило ровно одного. Ожидаемых 20 RA без Джонсона и Макколлума не получилось; почему – по протоколу не установить.",
+        "es": "¡Faltó un rebote! Davion Mitchell cumplió su parte en el 119-107 de los Heat ante Sacramento con 9 asistencias en 31:47, 2,5 por encima del 6,5 – además de 9 puntos con 4 de 11 de campo. Dyson Daniels sumó 6 rebotes y 7 asistencias en 33:31 en la derrota 110-120 de los Hawks ante OKC, 13 rebotes + asistencias – le faltó exactamente uno para el over 13,5. Los 20 RA esperados sin Johnson y McCollum no llegaron; el porqué no se puede comprobar con el box score."
+      }
     },
     {
       "player": "Zion Williamson + RJ Barrett",
@@ -2440,7 +2514,7 @@
       "line": null,
       "matchup": "",
       "tipoffCET": "2026-12-20T21:30",
-      "status": "open",
+      "status": "loss",
       "legs": [
         {
           "player": "Zion Williamson",
@@ -2450,9 +2524,15 @@
           "sport": "NBA",
           "operator": "Over",
           "line": 24.5,
-          "status": "open",
+          "status": "loss",
           "tipoffCET": "2026-12-21T01:00",
-          "preview": "Over on 24 out of 26 games this season. Averaging 32 PRA in those games. We only need 25 to cash here! Good luck!"
+          "preview": "Over on 24 out of 26 games this season. Averaging 32 PRA in those games. We only need 25 to cash here! Good luck!",
+          "actual": 24,
+          "pts": 17,
+          "reb": 4,
+          "ast": 3,
+          "minutes": "39:40",
+          "boxScore": "https://digestsports.com/nba/games/spurs-vs-pelicans-2026-12-20/"
         },
         {
           "player": "RJ Barrett",
@@ -2462,9 +2542,14 @@
           "sport": "NBA",
           "operator": "Over",
           "line": 7.5,
-          "status": "open",
+          "status": "win",
           "tipoffCET": "2026-12-20T21:30",
-          "preview": "Averaging 13 RA without Barnes this season. We only need 8 to cash here. Good luck!"
+          "preview": "Averaging 13 RA without Barnes this season. We only need 8 to cash here. Good luck!",
+          "actual": 13,
+          "pts": 16,
+          "reb": 9,
+          "ast": 4,
+          "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910150"
         }
       ],
       "sport": "NBA",
@@ -2480,7 +2565,7 @@
           "bet365"
         ],
         "postedTipoff": "21:40",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Zion Williamson",
@@ -2490,9 +2575,15 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 24.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-21T01:00",
-            "preview": "Over on 24 out of 26 games this season. Averaging 32 PRA in those games. We only need 25 to cash here! Good luck!"
+            "preview": "Over on 24 out of 26 games this season. Averaging 32 PRA in those games. We only need 25 to cash here! Good luck!",
+            "actual": 24,
+            "pts": 17,
+            "reb": 4,
+            "ast": 3,
+            "minutes": "39:40",
+            "boxScore": "https://digestsports.com/nba/games/spurs-vs-pelicans-2026-12-20/"
           },
           {
             "player": "RJ Barrett",
@@ -2502,13 +2593,24 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 7.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-20T21:30",
-            "preview": "Averaging 13 RA without Barnes this season. We only need 8 to cash here. Good luck!"
+            "preview": "Averaging 13 RA without Barnes this season. We only need 8 to cash here. Good luck!",
+            "actual": 13,
+            "pts": 16,
+            "reb": 9,
+            "ast": 4,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910150"
           }
         ]
       },
-      "actual": null
+      "actual": null,
+      "note": "Ein Punkt hat gefehlt! Zion Williamson spielt beim 96:109 der Pelicans gegen San Antonio 39:40 Minuten und kommt auf 17 Punkte, 4 Rebounds und 3 Assists – 24 PRA, gebraucht waren 25. Dabei traf er nur 7 von 16 aus dem Feld und 2 von 4 Freiwürfen; trotz der vielen Minuten blieb er klar unter seinem genannten Schnitt von 32. RJ Barrett hielt seinen Teil beim 108:106 der Raptors gegen Houston mit 9 Rebounds und 4 Assists in 36 Minuten, 13 RA und 5,5 über der 7,5.",
+      "noteTranslations": {
+        "en": "One point short! Zion Williamson played 39:40 in the Pelicans' 96-109 loss to San Antonio and finished with 17 points, 4 rebounds and 3 assists – 24 PRA when 25 were needed. He shot only 7 of 16 from the field and 2 of 4 at the line; despite the heavy minutes he stayed well below the quoted average of 32. RJ Barrett held up his end in the Raptors' 108-106 win over Houston with 9 rebounds and 4 assists in 36 minutes, 13 RA and 5.5 over the 7.5.",
+        "ru": "Не хватило одного очка! Зайон Уильямсон провёл 39:40 в поражении «Пеликанс» от «Сан-Антонио» 96:109 и набрал 17 очков, 4 подбора и 3 передачи – 24 PRA при нужных 25. Он реализовал лишь 7 из 16 с игры и 2 из 4 штрафных; несмотря на большие минуты, он остался заметно ниже названного среднего в 32. Эр Джей Барретт свою часть сделал в победе «Рэпторс» над «Хьюстоном» 108:106 – 9 подборов и 4 передачи за 36 минут, 13 RA, на 5,5 больше 7,5.",
+        "es": "¡Faltó un punto! Zion Williamson jugó 39:40 en la derrota 96-109 de los Pelicans ante San Antonio y terminó con 17 puntos, 4 rebotes y 3 asistencias – 24 PRA cuando hacían falta 25. Tiró solo 7 de 16 de campo y 2 de 4 en libres; pese a los muchos minutos se quedó muy por debajo del promedio citado de 32. RJ Barrett cumplió su parte en el 108-106 de los Raptors ante Houston con 9 rebotes y 4 asistencias en 36 minutos, 13 RA y 5,5 por encima del 7,5."
+      }
     },
     {
       "player": "Giannis Antetokounmpo",
@@ -2518,7 +2620,7 @@
       "sport": "NBA",
       "operator": "Under",
       "line": 0.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-21T00:00",
       "preview": "We all know that Giannis cannot hit a free throw and what to say when it is about scoring a three pointer. He already played against Sacramento earlier in the season and scored zero. Under on 14 out of 21 games this season when not playing against top four teams in threes allowed to position. Good luck!",
       "id": 42,
@@ -2534,7 +2636,7 @@
           "superbet"
         ],
         "postedTipoff": "00:10",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Giannis Antetokounmpo",
@@ -2544,13 +2646,29 @@
             "sport": "NBA",
             "operator": "Under",
             "line": 0.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-21T00:00",
-            "preview": "We all know that Giannis cannot hit a free throw and what to say when it is about scoring a three pointer. He already played against Sacramento earlier in the season and scored zero. Under on 14 out of 21 games this season when not playing against top four teams in threes allowed to position. Good luck!"
+            "preview": "We all know that Giannis cannot hit a free throw and what to say when it is about scoring a three pointer. He already played against Sacramento earlier in the season and scored zero. Under on 14 out of 21 games this season when not playing against top four teams in threes allowed to position. Good luck!",
+            "actual": 1,
+            "pts": 33,
+            "reb": 10,
+            "ast": 6,
+            "boxScore": "https://digestsports.com/nba/games/kings-vs-heat-2026-12-20/"
           }
         ]
       },
-      "actual": null
+      "actual": 1,
+      "pts": 33,
+      "reb": 10,
+      "ast": 6,
+      "minutes": "32:45",
+      "boxScore": "https://digestsports.com/nba/games/kings-vs-heat-2026-12-20/",
+      "note": "Ausgerechnet heute! Giannis nimmt 4 Dreier und trifft einen – damit ist das Under 0,5 (auch VIP-Line 0,5) dahin. Sonst lieferte er beim 119:107-Sieg der Heat gegen Sacramento ein Monsterspiel: 33 Punkte, 10 Rebounds, 6 Assists und 6 Blocks in 32:45 Minuten, 10 von 18 aus dem Feld. Ironie am Rande: Auch die Freiwürfe saßen, 12 von 14. Ein einziger Treffer bei vier Versuchen hat den Schein gekostet.",
+      "noteTranslations": {
+        "en": "Of all nights! Giannis took 4 threes and made one – and that killed the under 0.5 (VIP line also 0.5). Otherwise he delivered a monster game in the Heat's 119-107 win over Sacramento: 33 points, 10 rebounds, 6 assists and 6 blocks in 32:45, 10 of 18 from the field. The irony: the free throws fell too, 12 of 14. A single make on four attempts cost the ticket.",
+        "ru": "Именно сегодня! Яннис бросил 4 трёхочковых и один забил – тотал меньше 0,5 (VIP-линия тоже 0,5) сгорел. В остальном он провёл монстр-матч в победе «Хит» над «Сакраменто» 119:107: 33 очка, 10 подборов, 6 передач и 6 блок-шотов за 32:45, 10 из 18 с игры. Ирония: и штрафные легли – 12 из 14. Одно попадание из четырёх попыток стоило ставки.",
+        "es": "¡Justo hoy! Giannis lanzó 4 triples y metió uno – adiós al under 0,5 (línea VIP también 0,5). Por lo demás firmó un partidazo en el 119-107 de los Heat ante Sacramento: 33 puntos, 10 rebotes, 6 asistencias y 6 tapones en 32:45, 10 de 18 de campo. La ironía: también entraron los libres, 12 de 14. Un solo acierto en cuatro intentos costó el boleto."
+      }
     },
     {
       "player": "Immanuel Quickley",
@@ -2560,7 +2678,7 @@
       "sport": "NBA",
       "operator": "Under",
       "line": 11.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-20T21:30",
       "preview": "Under in 4 out of 4 games with Barnes OUT and Shead IN this season. Averaging 8.3 RA in those games while we got 11.5 line now. Houston are terribel matchup for him as well here. Good luck!",
       "id": 43,
@@ -2575,7 +2693,7 @@
           "betano"
         ],
         "postedTipoff": "21:40",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Immanuel Quickley",
@@ -2585,23 +2703,38 @@
             "sport": "NBA",
             "operator": "Under",
             "line": 11.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-20T21:30",
-            "preview": "Under in 4 out of 4 games with Barnes OUT and Shead IN this season. Averaging 8.3 RA in those games while we got 11.5 line now. Houston are terribel matchup for him as well here. Good luck!"
+            "preview": "Under in 4 out of 4 games with Barnes OUT and Shead IN this season. Averaging 8.3 RA in those games while we got 11.5 line now. Houston are terribel matchup for him as well here. Good luck!",
+            "actual": 8,
+            "pts": 18,
+            "reb": 1,
+            "ast": 7,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910150"
           }
         ]
       },
-      "actual": null
+      "actual": 8,
+      "pts": 18,
+      "reb": 1,
+      "ast": 7,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910150",
+      "note": "Punktlandung auf den Schnitt! Quickley kommt beim 108:106-Sieg der Raptors gegen Houston in 29 Minuten auf 1 Rebound und 7 Assists – 8 Rebounds + Assists, 3,5 unter der 11,5 (auch VIP-Line 11,5). Genau der genannte Schnitt von 8,3 RA ohne Barnes. Dafür punktete er: 18 bei 5 von 10 aus dem Feld und 4 von 8 Dreiern. Der Read ging sauber auf.",
+      "noteTranslations": {
+        "en": "Right on the average! Quickley finished with 1 rebound and 7 assists in 29 minutes in the Raptors' 108-106 win over Houston – 8 rebounds + assists, 3.5 under the 11.5 (VIP line also 11.5). That is exactly the quoted 8.3 RA average without Barnes. Instead he scored: 18 points on 5 of 10 shooting and 4 of 8 from three. The read played out cleanly.",
+        "ru": "Точно в среднее! Квикли в победе «Рэпторс» над «Хьюстоном» 108:106 сделал за 29 минут 1 подбор и 7 передач – 8 подборов + передач, на 3,5 меньше 11,5 (VIP-линия тоже 11,5). Ровно названное среднее 8,3 RA без Барнса. Зато он набирал очки: 18 при 5 из 10 с игры и 4 из 8 трёхочковых. Расчёт сработал чисто.",
+        "es": "¡Clavado al promedio! Quickley sumó 1 rebote y 7 asistencias en 29 minutos en el 108-106 de los Raptors ante Houston – 8 rebotes + asistencias, 3,5 por debajo del 11,5 (línea VIP también 11,5). Justo el promedio citado de 8,3 RA sin Barnes. En cambio, anotó: 18 puntos con 5 de 10 de campo y 4 de 8 en triples. La lectura salió limpia."
+      }
     },
     {
       "player": "Ryan Rollins",
-      "teamCode": "",
+      "teamCode": "MIL",
       "matchup": "GSW @ MIL",
       "market": "Punkte",
       "sport": "NBA",
       "operator": "Over",
       "line": 15.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-21T02:00",
       "preview": "",
       "id": 44,
@@ -2616,23 +2749,38 @@
           "1xbet"
         ],
         "postedTipoff": "02:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Ryan Rollins",
-            "teamCode": "",
+            "teamCode": "MIL",
             "matchup": "GSW @ MIL",
             "market": "Punkte",
             "sport": "NBA",
             "operator": "Over",
             "line": 14.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-21T02:00",
-            "preview": ""
+            "preview": "",
+            "actual": 24,
+            "pts": 24,
+            "reb": 7,
+            "ast": 5,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910157"
           }
         ]
       },
-      "actual": null
+      "actual": 24,
+      "pts": 24,
+      "reb": 7,
+      "ast": 5,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910157",
+      "note": "Klare Sache! Rollins legt in 29 Minuten 24 Punkte auf, bei 9 von 14 aus dem Feld, 4 von 4 Dreiern und 2 von 2 Freiwürfen. Das sind 8,5 über deiner 15,5 und 9,5 über der VIP-Line 14,5; dazu 7 Rebounds und 5 Assists. Die Bucks verloren trotzdem 101:116 gegen Golden State.",
+      "noteTranslations": {
+        "en": "No doubt about it! Rollins scored 24 points in 29 minutes on 9 of 14 shooting, 4 of 4 from three and 2 of 2 at the line. That is 8.5 over your 15.5 and 9.5 over the VIP line of 14.5; he added 7 rebounds and 5 assists. The Bucks still lost 101-116 to Golden State.",
+        "ru": "Без вопросов! Роллинс набрал за 29 минут 24 очка при 9 из 14 с игры, 4 из 4 трёхочковых и 2 из 2 штрафных. Это на 8,5 больше твоей линии 15,5 и на 9,5 больше VIP-линии 14,5; плюс 7 подборов и 5 передач. «Бакс» всё равно проиграли «Голден Стэйт» 101:116.",
+        "es": "¡Sin discusión! Rollins anotó 24 puntos en 29 minutos con 9 de 14 de campo, 4 de 4 en triples y 2 de 2 en libres. Son 8,5 por encima de tu 15,5 y 9,5 sobre la línea VIP de 14,5; sumó además 7 rebotes y 5 asistencias. Los Bucks perdieron igualmente 101-116 ante Golden State."
+      }
     }
   ],
   "openByDate": {},
