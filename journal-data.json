@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-21T11:24:04.000Z",
+  "publicUpdatedAt": "2026-12-21T11:25:00.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2818,6 +2818,47 @@
             "status": "open",
             "tipoffCET": "2026-12-22T01:00",
             "preview": "No Brunson, Shamet and McBride for Knicks tonight. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "VJ Edgecombe",
+      "teamCode": "",
+      "matchup": "PHI @ CHA",
+      "market": "Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 9.5,
+      "status": "open",
+      "tipoffCET": "2026-12-22T01:00",
+      "preview": "VJ is averaging 10.3 RA this season. Embiid is going to be OUT tonight and with him OUT VJ is over this line on 6 out of 6 games averaging 10.7 RA. He already played once against Hornets with Embiid OUT but in that game Lebron was OUT as well and he had 11 RA. Hornets are No1 best defense in giving rebounds to centers this season so guards and forwards will need to crash the glass more tonight. They are also middle of the table in giving assists to guards this season so this play is not bad at all. I expect this to jump 9.5 later so at 8.5 we got big value here! Good luck!",
+      "id": 46,
+      "date": "2026-12-21",
+      "book": "Betlabel",
+      "stake": 25.0,
+      "odds": 1.9,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "bettson"
+        ],
+        "postedTipoff": "01:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "VJ Edgecombe",
+            "teamCode": "",
+            "matchup": "PHI @ CHA",
+            "market": "Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 8.5,
+            "status": "open",
+            "tipoffCET": "2026-12-22T01:00",
+            "preview": "VJ is averaging 10.3 RA this season. Embiid is going to be OUT tonight and with him OUT VJ is over this line on 6 out of 6 games averaging 10.7 RA. He already played once against Hornets with Embiid OUT but in that game Lebron was OUT as well and he had 11 RA. Hornets are No1 best defense in giving rebounds to centers this season so guards and forwards will need to crash the glass more tonight. They are also middle of the table in giving assists to guards this season so this play is not bad at all. I expect this to jump 9.5 later so at 8.5 we got big value here! Good luck!"
           }
         ]
       },
