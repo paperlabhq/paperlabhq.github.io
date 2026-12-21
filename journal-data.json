@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-21T11:26:21.000Z",
+  "publicUpdatedAt": "2026-12-21T11:37:20.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2784,7 +2784,7 @@
     },
     {
       "player": "Josh Hart",
-      "teamCode": "",
+      "teamCode": "NYK",
       "matchup": "NYK @ CLE",
       "market": "Rebounds + Assists",
       "sport": "NBA",
@@ -2809,7 +2809,7 @@
         "legs": [
           {
             "player": "Josh Hart",
-            "teamCode": "",
+            "teamCode": "NYK",
             "matchup": "NYK @ CLE",
             "market": "Rebounds + Assists",
             "sport": "NBA",
@@ -2825,7 +2825,7 @@
     },
     {
       "player": "VJ Edgecombe",
-      "teamCode": "",
+      "teamCode": "PHI",
       "matchup": "PHI @ CHA",
       "market": "Rebounds + Assists",
       "sport": "NBA",
@@ -2850,7 +2850,7 @@
         "legs": [
           {
             "player": "VJ Edgecombe",
-            "teamCode": "",
+            "teamCode": "PHI",
             "matchup": "PHI @ CHA",
             "market": "Rebounds + Assists",
             "sport": "NBA",
@@ -2866,7 +2866,7 @@
     },
     {
       "player": "Evan Mobley",
-      "teamCode": "",
+      "teamCode": "CLE",
       "matchup": "NYK @ CLE",
       "market": "Assists",
       "sport": "NBA",
@@ -2891,7 +2891,7 @@
         "legs": [
           {
             "player": "Evan Mobley",
-            "teamCode": "",
+            "teamCode": "CLE",
             "matchup": "NYK @ CLE",
             "market": "Assists",
             "sport": "NBA",
@@ -2973,7 +2973,10 @@
     "PAOK": "https://upload.wikimedia.org/wikipedia/en/8/86/P.A.O.K._B.C._logo.png",
     "Trey Murphy III": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630530.png",
     "Andrew Nembhard": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629614.png",
-    "Immanuel Quickley": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630193.png"
+    "Immanuel Quickley": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630193.png",
+    "Josh Hart": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628404.png",
+    "VJ Edgecombe": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642845.png",
+    "Evan Mobley": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630596.png"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
