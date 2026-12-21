@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-21T11:37:20.000Z",
+  "publicUpdatedAt": "2026-12-21T18:10:33.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2942,6 +2942,47 @@
             "status": "open",
             "tipoffCET": "2026-12-22T04:00",
             "preview": "He destroyed his PRA line yesterday and I love to go with this guy again. Haliburton out again so that is the main reason I love it! Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Stephon Castle",
+      "teamCode": "",
+      "matchup": "MIL @ SAS",
+      "market": "Punkte",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 19.5,
+      "status": "open",
+      "tipoffCET": "2026-12-22T02:00",
+      "preview": "Wemby and Vassell OUT for Spurs. Wihtout Wemby last game against the Bucks, Castle scored 27 points. Good luck!",
+      "id": 49,
+      "date": "2026-12-21",
+      "book": "Betlabel",
+      "stake": 25.0,
+      "odds": 1.87,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 6,
+        "books": [
+          "betano"
+        ],
+        "postedTipoff": "02:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Stephon Castle",
+            "teamCode": "",
+            "matchup": "MIL @ SAS",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 19.5,
+            "status": "open",
+            "tipoffCET": "2026-12-22T02:00",
+            "preview": "Wemby and Vassell OUT for Spurs. Wihtout Wemby last game against the Bucks, Castle scored 27 points. Good luck!"
           }
         ]
       },
