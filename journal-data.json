@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-21T01:29:07.000Z",
+  "publicUpdatedAt": "2026-12-21T01:29:27.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2605,7 +2605,7 @@
       "tipoffCET": "2026-12-21T02:00",
       "preview": "",
       "id": 44,
-      "date": "2026-12-21",
+      "date": "2026-12-20",
       "book": "22bet",
       "stake": 25.0,
       "odds": 2.0,
