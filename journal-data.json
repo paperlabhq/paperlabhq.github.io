@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-21T11:25:44.000Z",
+  "publicUpdatedAt": "2026-12-21T11:26:21.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2900,6 +2900,48 @@
             "status": "open",
             "tipoffCET": "2026-12-22T01:00",
             "preview": "Over on 13 out of 18 games this season averaging 3.3 assists in those games on 6.5 potential. He played once against Knicks this season and had 5 assists on 9 potentials. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Andrew Nembhard",
+      "teamCode": "",
+      "matchup": "IND @ LAL",
+      "market": "Punkte + Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 25.5,
+      "status": "open",
+      "tipoffCET": "2026-12-22T04:00",
+      "preview": "He destroyed his PRA line yesterday and I love to go with this guy again. Haliburton out again so that is the main reason I love it! Good luck!",
+      "id": 48,
+      "date": "2026-12-21",
+      "book": "Betlabel",
+      "stake": 25.0,
+      "odds": 1.8,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "bet365",
+          "superbet"
+        ],
+        "postedTipoff": "04:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Andrew Nembhard",
+            "teamCode": "",
+            "matchup": "IND @ LAL",
+            "market": "Punkte + Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 24.5,
+            "status": "open",
+            "tipoffCET": "2026-12-22T04:00",
+            "preview": "He destroyed his PRA line yesterday and I love to go with this guy again. Haliburton out again so that is the main reason I love it! Good luck!"
           }
         ]
       },
