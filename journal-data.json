@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-22T15:45:05.000Z",
+  "publicUpdatedAt": "2026-12-22T16:56:00.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -3281,6 +3281,47 @@
             "status": "open",
             "tipoffCET": "2026-12-22T20:00",
             "preview": ""
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "David DeJulius",
+      "teamCode": "",
+      "matchup": "Besiktas vs Fenerbahce",
+      "market": "Punkte + Assists",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 12.5,
+      "status": "open",
+      "tipoffCET": "2026-12-22T18:00",
+      "preview": "David is on fire and over this line in 3 straight games for Besiktas so I expect around 20 minutes again tongiht. Good luck! Einsatz 0,86302 SOL (Kurs 53,67 €/SOL, 22.12. 17:56).",
+      "id": 55,
+      "date": "2026-12-22",
+      "book": "Bets.io",
+      "stake": 46.32,
+      "odds": 2.01,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 5,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "18:00",
+        "status": "open",
+        "legs": [
+          {
+            "player": "David DeJulius",
+            "teamCode": "",
+            "matchup": "Besiktas vs Fenerbahce",
+            "market": "Punkte + Assists",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 11.5,
+            "status": "open",
+            "tipoffCET": "2026-12-22T18:00",
+            "preview": "David is on fire and over this line in 3 straight games for Besiktas so I expect around 20 minutes again tongiht. Good luck!"
           }
         ]
       },
