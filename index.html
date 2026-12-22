@@ -1398,6 +1398,15 @@ const TEAM_ALIASES={
 };
 function teamCodeLabel(raw){let t=String(raw||'').trim();return TEAM_ALIASES[t]||t}
 function teamLogoFor(label){return TEAM_LOGOS[label]||TEAM_LOGOS[TEAM_ALIASES[label]]||''}
+// EuroLeague-Logos von scoreplay haben teils Sponsor-Schriftzug unter dem Wappen: auf das Wappen zuschneiden (viewBox)
+const LOGO_CROP={BJK:'0 0 340 438',FEN:'0 0 321 413',BAR:'50 0 282 286',BAY:'0 0 388 388',ASV:'0 0 233 386',MTA:'0 0 530 434',PAO:'98 0 418 405'};
+const LOGO_CROP_SRC=Object.fromEntries(Object.entries(LOGO_CROP).filter(([c])=>TEAM_LOGOS[c]).map(([c,vb])=>[TEAM_LOGOS[c],vb]));
+const logoCropCache={};
+function cropLogo(img){const vb=LOGO_CROP_SRC[img.getAttribute('src')];if(!vb)return;
+ (logoCropCache[img.getAttribute('src')]??=fetch(img.getAttribute('src')).then(r=>r.ok?r.text():Promise.reject()).then(t=>'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(t.replace(/viewBox="[^"]*"/,`viewBox="${vb}"`))))
+ .then(url=>{img.src=url}).catch(()=>{})}
+new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)if(n.nodeType===1)(n.tagName==='IMG'?[n]:n.querySelectorAll('img')).forEach(cropLogo)}).observe(document.documentElement,{childList:true,subtree:true});
+addEventListener('DOMContentLoaded',()=>document.querySelectorAll('img').forEach(cropLogo));
 function teamChip(label){const code=teamCodeLabel(label);const src=teamLogoFor(code)||teamLogoFor(label);const safe=esc(code);return `<span class="teamchip">${src?`<img src="${src}" alt="${safe}" loading="lazy" onerror="this.style.display='none'">`:''}<span class="abbr">${safe}</span></span>`}
 function matchupWithTime(b){let m=String(b.matchup||'').trim(),t=tipoffCETOf(b),timeHtml=t?`<span class="match-time" title="${esc(dateStr(t.slice(0,10))+' · '+t.slice(11,16)+' CET')}"> · ${esc(dayShort(t.slice(0,10)))} · ${esc(t.slice(11,16))} CET</span>`:'';let sideSep=' @ ';if(m.includes(' vs '))sideSep=' vs ';let parts=m.split(sideSep);if(parts.length===2){let left=parts[0].trim(), right=parts[1].trim();return `<span class="teamline">${teamChip(left)}<span class="team-sep">${esc(sideSep.trim())}</span>${teamChip(right)}${timeHtml}</span>`}return esc(m)+timeHtml}
 
