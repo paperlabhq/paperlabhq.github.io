@@ -1400,9 +1400,8 @@ function teamCodeLabel(raw){let t=String(raw||'').trim();return TEAM_ALIASES[t]|
 function teamLogoFor(label){return TEAM_LOGOS[label]||TEAM_LOGOS[TEAM_ALIASES[label]]||''}
 // EuroLeague-Logos von scoreplay haben teils Sponsor-Schriftzug unter dem Wappen: auf das Wappen zuschneiden (viewBox)
 const LOGO_CROP={BJK:'0 0 340 438',FEN:'0 0 321 413',BAR:'50 0 282 286',BAY:'0 0 388 388',ASV:'0 0 233 386',MTA:'0 0 530 434',PAO:'98 0 418 405'};
-const LOGO_CROP_SRC=Object.fromEntries(Object.entries(LOGO_CROP).filter(([c])=>TEAM_LOGOS[c]).map(([c,vb])=>[TEAM_LOGOS[c],vb]));
 const logoCropCache={};
-function cropLogo(img){const vb=LOGO_CROP_SRC[img.getAttribute('src')];if(!vb)return;
+function cropLogo(img){const src=img.getAttribute('src'),code=Object.keys(LOGO_CROP).find(c=>TEAM_LOGOS[c]===src),vb=LOGO_CROP[code];if(!vb)return;  // spät nachschlagen: TEAM_LOGOS wird weiter unten noch ergänzt
  (logoCropCache[img.getAttribute('src')]??=fetch(img.getAttribute('src')).then(r=>r.ok?r.text():Promise.reject()).then(t=>'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(t.replace(/viewBox="[^"]*"/,`viewBox="${vb}"`))))
  .then(url=>{img.src=url}).catch(()=>{})}
 new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)if(n.nodeType===1)(n.tagName==='IMG'?[n]:n.querySelectorAll('img')).forEach(cropLogo)}).observe(document.documentElement,{childList:true,subtree:true});
