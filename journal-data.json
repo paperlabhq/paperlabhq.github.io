@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-22T09:14:56.000Z",
+  "publicUpdatedAt": "2026-12-22T09:15:24.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -3155,6 +3155,50 @@
             "status": "open",
             "tipoffCET": "2026-12-23T01:00",
             "preview": ""
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Trae Young",
+      "teamCode": "",
+      "matchup": "TOR @ WAS",
+      "market": "Rebounds",
+      "sport": "NBA",
+      "operator": "Under",
+      "line": 2.5,
+      "status": "open",
+      "tipoffCET": "2026-12-23T01:00",
+      "preview": "Trae is under on this line on 12 out of 17 games  when playing against top 10 best teams in rebounds allowed to position this season. He played twice against Toronto so far in the new season and went under in both games with only 2 rebounds total in both games. Good luck!",
+      "id": 52,
+      "date": "2026-12-22",
+      "book": "Cryptorino",
+      "stake": 24.23,
+      "odds": 1.79,
+      "expert": {
+        "odds": 1.85,
+        "stakePct": 5,
+        "books": [
+          "bovada",
+          "superbet",
+          "unibet",
+          "betano"
+        ],
+        "postedTipoff": "01:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Trae Young",
+            "teamCode": "",
+            "matchup": "TOR @ WAS",
+            "market": "Rebounds",
+            "sport": "NBA",
+            "operator": "Under",
+            "line": 2.5,
+            "status": "open",
+            "tipoffCET": "2026-12-23T01:00",
+            "preview": "Trae is under on this line on 12 out of 17 games  when playing against top 10 best teams in rebounds allowed to position this season. He played twice against Toronto so far in the new season and went under in both games with only 2 rebounds total in both games. Good luck!"
           }
         ]
       },
