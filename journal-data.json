@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-22T02:49:14.000Z",
+  "publicUpdatedAt": "2026-12-22T06:47:40.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -2790,7 +2790,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 13.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-22T01:00",
       "preview": "No Brunson, Shamet and McBride for Knicks tonight. Good luck!",
       "id": 45,
@@ -2805,7 +2805,7 @@
           "bettson"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Josh Hart",
@@ -2815,13 +2815,29 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 11.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-22T01:00",
-            "preview": "No Brunson, Shamet and McBride for Knicks tonight. Good luck!"
+            "preview": "No Brunson, Shamet and McBride for Knicks tonight. Good luck!",
+            "actual": 12,
+            "pts": 9,
+            "reb": 8,
+            "ast": 4,
+            "boxScore": "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/"
           }
         ]
       },
-      "actual": null
+      "actual": 12,
+      "pts": 9,
+      "reb": 8,
+      "ast": 4,
+      "minutes": "34:44",
+      "boxScore": "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/",
+      "note": "Ärgerlich – die VIP-Line hätte gereicht! Hart kommt in 34:44 Minuten auf 8 Rebounds und 4 Assists, zusammen 12 – das sind 1,5 unter deiner 13,5, aber 0,5 über der VIP-Line 11,5. Im Abschluss lief wenig: 9 Punkte bei 2 von 11 aus dem Feld und 2 von 9 Dreiern. Die Knicks verloren in Cleveland 100:107.",
+      "noteTranslations": {
+        "en": "Annoying – the VIP line would have cashed! Hart finished with 8 rebounds and 4 assists in 34:44, 12 combined – 1.5 short of your 13.5 but 0.5 over the VIP line of 11.5. His shooting was off: 9 points on 2 of 11 from the field and 2 of 9 from three. The Knicks lost 100-107 in Cleveland.",
+        "ru": "Обидно – VIP-линия бы зашла! Харт за 34:44 набрал 8 подборов и 4 передачи, в сумме 12 – это на 1,5 меньше твоей линии 13,5, но на 0,5 больше VIP-линии 11,5. С бросками не задалось: 9 очков при 2 из 11 с игры и 2 из 9 трёхочковых. «Никс» проиграли в Кливленде 100:107.",
+        "es": "¡Qué rabia, la línea VIP habría entrado! Hart sumó 8 rebotes y 4 asistencias en 34:44, 12 en total: 1,5 por debajo de tu 13,5, pero 0,5 por encima de la línea VIP de 11,5. En el tiro no estuvo fino: 9 puntos con 2 de 11 de campo y 2 de 9 en triples. Los Knicks perdieron 100-107 en Cleveland."
+      }
     },
     {
       "player": "VJ Edgecombe",
@@ -2831,7 +2847,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 9.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-22T01:00",
       "preview": "VJ is averaging 10.3 RA this season. Embiid is going to be OUT tonight and with him OUT VJ is over this line on 6 out of 6 games averaging 10.7 RA. He already played once against Hornets with Embiid OUT but in that game Lebron was OUT as well and he had 11 RA. Hornets are No1 best defense in giving rebounds to centers this season so guards and forwards will need to crash the glass more tonight. They are also middle of the table in giving assists to guards this season so this play is not bad at all. I expect this to jump 9.5 later so at 8.5 we got big value here! Good luck!",
       "id": 46,
@@ -2846,7 +2862,7 @@
           "bettson"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "VJ Edgecombe",
@@ -2856,13 +2872,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 8.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-22T01:00",
-            "preview": "VJ is averaging 10.3 RA this season. Embiid is going to be OUT tonight and with him OUT VJ is over this line on 6 out of 6 games averaging 10.7 RA. He already played once against Hornets with Embiid OUT but in that game Lebron was OUT as well and he had 11 RA. Hornets are No1 best defense in giving rebounds to centers this season so guards and forwards will need to crash the glass more tonight. They are also middle of the table in giving assists to guards this season so this play is not bad at all. I expect this to jump 9.5 later so at 8.5 we got big value here! Good luck!"
+            "preview": "VJ is averaging 10.3 RA this season. Embiid is going to be OUT tonight and with him OUT VJ is over this line on 6 out of 6 games averaging 10.7 RA. He already played once against Hornets with Embiid OUT but in that game Lebron was OUT as well and he had 11 RA. Hornets are No1 best defense in giving rebounds to centers this season so guards and forwards will need to crash the glass more tonight. They are also middle of the table in giving assists to guards this season so this play is not bad at all. I expect this to jump 9.5 later so at 8.5 we got big value here! Good luck!",
+            "actual": 12,
+            "pts": 9,
+            "reb": 7,
+            "ast": 5,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910159"
           }
         ]
       },
-      "actual": null
+      "actual": 12,
+      "pts": 9,
+      "reb": 7,
+      "ast": 5,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910159",
+      "note": "Sauber durch! Edgecombe sammelt in 37 Minuten 7 Rebounds und 5 Assists, zusammen 12 – 2,5 über deiner 9,5 und 3,5 über der VIP-Line 8,5. Dazu 9 Punkte bei 4 von 8 aus dem Feld und 2 Steals. Die 76ers verloren trotzdem 96:107 in Charlotte.",
+      "noteTranslations": {
+        "en": "Clean cash! Edgecombe collected 7 rebounds and 5 assists in 37 minutes, 12 combined – 2.5 over your 9.5 and 3.5 over the VIP line of 8.5. He added 9 points on 4 of 8 shooting and 2 steals. The 76ers still lost 96-107 in Charlotte.",
+        "ru": "Чисто зашло! Эджкомб за 37 минут собрал 7 подборов и 5 передач, в сумме 12 – на 2,5 больше твоей линии 9,5 и на 3,5 больше VIP-линии 8,5. Плюс 9 очков при 4 из 8 с игры и 2 перехвата. «Сиксерс» всё равно проиграли в Шарлотт 96:107.",
+        "es": "¡Limpia! Edgecombe sumó 7 rebotes y 5 asistencias en 37 minutos, 12 en total: 2,5 por encima de tu 9,5 y 3,5 sobre la línea VIP de 8,5. Añadió 9 puntos con 4 de 8 de campo y 2 robos. Los 76ers perdieron igualmente 96-107 en Charlotte."
+      }
     },
     {
       "player": "Evan Mobley",
@@ -2872,7 +2903,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 2.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-22T01:00",
       "preview": "Over on 13 out of 18 games this season averaging 3.3 assists in those games on 6.5 potential. He played once against Knicks this season and had 5 assists on 9 potentials. Good luck!",
       "id": 47,
@@ -2887,7 +2918,7 @@
           "unibet"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Evan Mobley",
@@ -2897,13 +2928,29 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 2.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-22T01:00",
-            "preview": "Over on 13 out of 18 games this season averaging 3.3 assists in those games on 6.5 potential. He played once against Knicks this season and had 5 assists on 9 potentials. Good luck!"
+            "preview": "Over on 13 out of 18 games this season averaging 3.3 assists in those games on 6.5 potential. He played once against Knicks this season and had 5 assists on 9 potentials. Good luck!",
+            "actual": 3,
+            "pts": 22,
+            "reb": 12,
+            "ast": 3,
+            "boxScore": "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/"
           }
         ]
       },
-      "actual": null
+      "actual": 3,
+      "pts": 22,
+      "reb": 12,
+      "ast": 3,
+      "minutes": "35:43",
+      "boxScore": "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/",
+      "note": "Knapp, aber drin! Mobley verteilt in 35:43 Minuten 3 Assists – 0,5 über der 2,5, die bei dir und bei der VIP-Line gleich war. Daneben ein starkes Gesamtpaket: 22 Punkte bei 9 von 12 aus dem Feld und 4 von 4 Dreiern, dazu 12 Rebounds. Cleveland gewann 107:100 gegen die Knicks.",
+      "noteTranslations": {
+        "en": "Tight, but in! Mobley dished 3 assists in 35:43 – 0.5 over the 2.5, which was the same for you and the VIP line. Around that a strong all-round game: 22 points on 9 of 12 shooting and 4 of 4 from three, plus 12 rebounds. Cleveland beat the Knicks 107-100.",
+        "ru": "Впритык, но зашло! Мобли за 35:43 отдал 3 передачи – на 0,5 больше линии 2,5, одинаковой у тебя и в VIP. В остальном мощный матч: 22 очка при 9 из 12 с игры и 4 из 4 трёхочковых, плюс 12 подборов. «Кливленд» обыграл «Никс» 107:100.",
+        "es": "¡Justo, pero dentro! Mobley repartió 3 asistencias en 35:43, 0,5 por encima del 2,5, igual para ti y para la línea VIP. Además, un partido completo: 22 puntos con 9 de 12 de campo y 4 de 4 en triples, más 12 rebotes. Cleveland ganó 107-100 a los Knicks."
+      }
     },
     {
       "player": "Andrew Nembhard",
@@ -2913,7 +2960,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 25.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-22T04:00",
       "preview": "He destroyed his PRA line yesterday and I love to go with this guy again. Haliburton out again so that is the main reason I love it! Good luck!",
       "id": 48,
@@ -2929,7 +2976,7 @@
           "superbet"
         ],
         "postedTipoff": "04:10",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Andrew Nembhard",
@@ -2939,13 +2986,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 24.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-22T04:00",
-            "preview": "He destroyed his PRA line yesterday and I love to go with this guy again. Haliburton out again so that is the main reason I love it! Good luck!"
+            "preview": "He destroyed his PRA line yesterday and I love to go with this guy again. Haliburton out again so that is the main reason I love it! Good luck!",
+            "actual": 23,
+            "pts": 12,
+            "reb": 2,
+            "ast": 9,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910167"
           }
         ]
       },
-      "actual": null
+      "actual": 23,
+      "pts": 12,
+      "reb": 2,
+      "ast": 9,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910167",
+      "note": "Da fehlte ein Korb! Nembhard kommt in 37 Minuten auf 12 Punkte, 2 Rebounds und 9 Assists, zusammen 23 – 2,5 unter deiner 25,5 und 1,5 unter der VIP-Line 24,5. Die Assists passten, belegt ist aber die schwache Quote: 4 von 14 aus dem Feld, 2 von 7 Dreier, dazu nur 2 Rebounds. Die Pacers verloren knapp 108:109 bei den Lakers.",
+      "noteTranslations": {
+        "en": "One bucket short! Nembhard put up 12 points, 2 rebounds and 9 assists in 37 minutes, 23 combined – 2.5 under your 25.5 and 1.5 under the VIP line of 24.5. The assists were there; what the box score shows is the poor shooting: 4 of 14 from the field, 2 of 7 from three, and just 2 rebounds. The Pacers lost 108-109 to the Lakers.",
+        "ru": "Не хватило одного броска! Нембхард за 37 минут набрал 12 очков, 2 подбора и 9 передач, в сумме 23 – на 2,5 меньше твоей линии 25,5 и на 1,5 меньше VIP-линии 24,5. Передачи были, но по протоколу подвёл бросок: 4 из 14 с игры, 2 из 7 трёхочковых, плюс всего 2 подбора. «Пэйсерс» уступили «Лейкерс» 108:109.",
+        "es": "¡Faltó una canasta! Nembhard firmó 12 puntos, 2 rebotes y 9 asistencias en 37 minutos, 23 en total: 2,5 por debajo de tu 25,5 y 1,5 por debajo de la línea VIP de 24,5. Las asistencias llegaron; lo que muestra el box score es el mal tiro: 4 de 14 de campo, 2 de 7 en triples y solo 2 rebotes. Los Pacers perdieron 108-109 ante los Lakers."
+      }
     },
     {
       "player": "Stephon Castle",
@@ -2955,7 +3017,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 19.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-22T02:00",
       "preview": "Wemby and Vassell OUT for Spurs. Wihtout Wemby last game against the Bucks, Castle scored 27 points. Good luck!",
       "id": 49,
@@ -2970,7 +3032,7 @@
           "betano"
         ],
         "postedTipoff": "02:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Stephon Castle",
@@ -2980,23 +3042,38 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 19.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-22T02:00",
-            "preview": "Wemby and Vassell OUT for Spurs. Wihtout Wemby last game against the Bucks, Castle scored 27 points. Good luck!"
+            "preview": "Wemby and Vassell OUT for Spurs. Wihtout Wemby last game against the Bucks, Castle scored 27 points. Good luck!",
+            "actual": 25,
+            "pts": 25,
+            "reb": 3,
+            "ast": 6,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910166"
           }
         ]
       },
-      "actual": null
+      "actual": 25,
+      "pts": 25,
+      "reb": 3,
+      "ast": 6,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910166",
+      "note": "Klare Sache! Castle legt in 31 Minuten 25 Punkte auf, bei 9 von 22 aus dem Feld, 4 von 12 Dreiern und 3 von 5 Freiwürfen – 5,5 über der 19,5, die bei dir und bei der VIP-Line gleich war. Ohne Wembanyama nahm er 22 Würfe aus dem Feld und verteilte dazu 6 Assists. Die Spurs gewannen 118:103 gegen Milwaukee.",
+      "noteTranslations": {
+        "en": "No doubt about it! Castle scored 25 points in 31 minutes on 9 of 22 shooting, 4 of 12 from three and 3 of 5 at the line – 5.5 over the 19.5, the same for you and the VIP line. With Wembanyama out he took 22 field-goal attempts and added 6 assists. The Spurs beat Milwaukee 118-103.",
+        "ru": "Без вопросов! Касл за 31 минуту набрал 25 очков при 9 из 22 с игры, 4 из 12 трёхочковых и 3 из 5 штрафных – на 5,5 больше линии 19,5, одинаковой у тебя и в VIP. Без Вембаньямы он взял 22 броска с игры и добавил 6 передач. «Сперс» обыграли «Милуоки» 118:103.",
+        "es": "¡Sin discusión! Castle anotó 25 puntos en 31 minutos con 9 de 22 de campo, 4 de 12 en triples y 3 de 5 en libres: 5,5 por encima del 19,5, igual para ti y para la línea VIP. Sin Wembanyama lanzó 22 tiros de campo y sumó 6 asistencias. Los Spurs ganaron 118-103 a Milwaukee."
+      }
     },
     {
       "player": "Ryan Rollins",
-      "teamCode": "",
+      "teamCode": "MIL",
       "matchup": "MIL @ SAS",
       "market": "Punkte",
       "sport": "NBA",
       "operator": "Over",
       "line": 15.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-22T02:00",
       "preview": "Herro, Jaquez, Kuzma all out again for Bucks. Good luck!",
       "id": 50,
@@ -3011,23 +3088,38 @@
           "1xbet"
         ],
         "postedTipoff": "02:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Ryan Rollins",
-            "teamCode": "",
+            "teamCode": "MIL",
             "matchup": "MIL @ SAS",
             "market": "Punkte",
             "sport": "NBA",
             "operator": "Over",
             "line": 14.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-22T02:00",
-            "preview": "Herro, Jaquez, Kuzma all out again for Bucks. Good luck!"
+            "preview": "Herro, Jaquez, Kuzma all out again for Bucks. Good luck!",
+            "actual": 20,
+            "pts": 20,
+            "reb": 3,
+            "ast": 6,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910166"
           }
         ]
       },
-      "actual": null
+      "actual": 20,
+      "pts": 20,
+      "reb": 3,
+      "ast": 6,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910166",
+      "note": "Read aufgegangen! Rollins erzielt in 33 Minuten 20 Punkte, bei 8 von 17 aus dem Feld, 2 von 7 Dreiern und 2 von 2 Freiwürfen – 4,5 über deiner 15,5 und 5,5 über der VIP-Line 14,5. Dazu 3 Rebounds und 6 Assists. Die Bucks verloren trotzdem 103:118 in San Antonio.",
+      "noteTranslations": {
+        "en": "The read paid off! Rollins scored 20 points in 33 minutes on 8 of 17 shooting, 2 of 7 from three and 2 of 2 at the line – 4.5 over your 15.5 and 5.5 over the VIP line of 14.5. He added 3 rebounds and 6 assists. The Bucks still lost 103-118 in San Antonio.",
+        "ru": "Расчёт оправдался! Роллинс за 33 минуты набрал 20 очков при 8 из 17 с игры, 2 из 7 трёхочковых и 2 из 2 штрафных – на 4,5 больше твоей линии 15,5 и на 5,5 больше VIP-линии 14,5. Плюс 3 подбора и 6 передач. «Бакс» всё равно проиграли в Сан-Антонио 103:118.",
+        "es": "¡La lectura salió bien! Rollins anotó 20 puntos en 33 minutos con 8 de 17 de campo, 2 de 7 en triples y 2 de 2 en libres: 4,5 por encima de tu 15,5 y 5,5 sobre la línea VIP de 14,5. Sumó además 3 rebotes y 6 asistencias. Los Bucks perdieron igualmente 103-118 en San Antonio."
+      }
     }
   ],
   "openByDate": {},
@@ -3058,7 +3150,8 @@
     "Immanuel Quickley": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630193.png",
     "Josh Hart": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628404.png",
     "VJ Edgecombe": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642845.png",
-    "Evan Mobley": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630596.png"
+    "Evan Mobley": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630596.png",
+    "Ryan Rollins": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631157.png"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
