@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-22T10:26:00.000Z",
+  "publicUpdatedAt": "2026-12-22T10:37:32.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -3123,7 +3123,7 @@
     },
     {
       "player": "Collin Murray-Boyles",
-      "teamCode": "",
+      "teamCode": "TOR",
       "matchup": "TOR @ WAS",
       "market": "Assists",
       "sport": "NBA",
@@ -3146,12 +3146,12 @@
         "legs": [
           {
             "player": "Collin Murray-Boyles",
-            "teamCode": "",
+            "teamCode": "TOR",
             "matchup": "TOR @ WAS",
             "market": "Assists",
             "sport": "NBA",
             "operator": "Over",
-            "line": 4.5,
+            "line": 2.5,
             "status": "open",
             "tipoffCET": "2026-12-23T01:00",
             "preview": ""
@@ -3162,7 +3162,7 @@
     },
     {
       "player": "Trae Young",
-      "teamCode": "",
+      "teamCode": "WAS",
       "matchup": "TOR @ WAS",
       "market": "Rebounds",
       "sport": "NBA",
@@ -3190,7 +3190,7 @@
         "legs": [
           {
             "player": "Trae Young",
-            "teamCode": "",
+            "teamCode": "WAS",
             "matchup": "TOR @ WAS",
             "market": "Rebounds",
             "sport": "NBA",
@@ -3206,7 +3206,7 @@
     },
     {
       "player": "Cory Joseph",
-      "teamCode": "",
+      "teamCode": "OLY",
       "matchup": "Bayern Munich vs Olympiacos",
       "market": "Assists",
       "sport": "EuroLeague",
@@ -3231,7 +3231,7 @@
         "legs": [
           {
             "player": "Cory Joseph",
-            "teamCode": "",
+            "teamCode": "OLY",
             "matchup": "Bayern Munich vs Olympiacos",
             "market": "Assists",
             "sport": "EuroLeague",
@@ -3275,7 +3275,10 @@
     "Josh Hart": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628404.png",
     "VJ Edgecombe": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642845.png",
     "Evan Mobley": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630596.png",
-    "Ryan Rollins": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631157.png"
+    "Ryan Rollins": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631157.png",
+    "Collin Murray-Boyles": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642867.png",
+    "Trae Young": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629027.png",
+    "Cory Joseph": "https://cdn.nba.com/headshots/nba/latest/1040x760/202709.png"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
