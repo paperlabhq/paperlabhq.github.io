@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-23T09:58:38.000Z",
+  "publicUpdatedAt": "2026-12-23T10:56:47.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -3442,6 +3442,47 @@
             "status": "open",
             "tipoffCET": "2026-12-23T20:30",
             "preview": "Paris are giving the most rebounds in the league and they are even worse than Virtus at the moment. Moses is playing huge minutes lately and he logged 33 and 32 minutes last two Euroleague games. He was playing close to 30 minutes in the games before and he is on fire at the moment. Averaging 6 rebounds per 24 minutes in the Euroleague this season but per 30 minutes that is 7.5 on average and now playing against the worst defense in giving rebounds to opponents! Sign me uP! Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Nigel Williams-Goss",
+      "teamCode": "",
+      "matchup": "Zalgiris vs Valencia",
+      "market": "Assists",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 3.5,
+      "status": "open",
+      "tipoffCET": "2026-12-23T17:00",
+      "preview": "Goss is averaging 4.4 assists in the Euroleague this season per 17.6 minutes on average. After he came back from injury we can see that his minutes going up form game to game and we saw him playing 20 minutes last game against Hapoel. After he DNP in domestic league he is fresh and ready to go tonight. I see him between 20 and 22 minutes playing time now. Valencia also in TOP 6 teams in giving assists this season. Good luck!",
+      "id": 57,
+      "date": "2026-12-23",
+      "book": "Thunderpick",
+      "stake": 25.0,
+      "odds": 1.81,
+      "expert": {
+        "odds": 2.0,
+        "stakePct": 5,
+        "books": [
+          "local"
+        ],
+        "postedTipoff": "17:00",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Nigel Williams-Goss",
+            "teamCode": "",
+            "matchup": "Zalgiris vs Valencia",
+            "market": "Assists",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 3.5,
+            "status": "open",
+            "tipoffCET": "2026-12-23T17:00",
+            "preview": "Goss is averaging 4.4 assists in the Euroleague this season per 17.6 minutes on average. After he came back from injury we can see that his minutes going up form game to game and we saw him playing 20 minutes last game against Hapoel. After he DNP in domestic league he is fresh and ready to go tonight. I see him between 20 and 22 minutes playing time now. Valencia also in TOP 6 teams in giving assists this season. Good luck!"
           }
         ]
       },
