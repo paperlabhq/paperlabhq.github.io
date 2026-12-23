@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-23T10:57:13.000Z",
+  "publicUpdatedAt": "2026-12-23T19:18:59.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -3528,6 +3528,295 @@
         ]
       },
       "actual": null
+    },
+    {
+      "player": "Marcelo Huertas",
+      "teamCode": "DUB",
+      "matchup": "Dubai vs Panathinaikos",
+      "market": "Assists",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 4.5,
+      "status": "open",
+      "tipoffCET": "2026-12-23T17:00",
+      "preview": "With McKinley Wright OUT I think this is great chance for Huertas to play another 20 minutes game. Bacon is also questionable so if he is OUT then this should be easy win. Huertas is averaging 4.7 assists per 12 minutes on the court in the Euroleague this season and with 20 min as I expect him to play that number looks way better. Good luck!",
+      "id": 59,
+      "date": "2026-12-23",
+      "book": "22bet",
+      "stake": 25.0,
+      "odds": 1.95,
+      "expert": {
+        "odds": 1.95,
+        "stakePct": 5,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "17:00",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Marcelo Huertas",
+            "teamCode": "DUB",
+            "matchup": "Dubai vs Panathinaikos",
+            "market": "Assists",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 4.5,
+            "status": "open",
+            "tipoffCET": "2026-12-23T17:00",
+            "preview": "With McKinley Wright OUT I think this is great chance for Huertas to play another 20 minutes game. Bacon is also questionable so if he is OUT then this should be easy win. Huertas is averaging 4.7 assists per 12 minutes on the court in the Euroleague this season and with 20 min as I expect him to play that number looks way better. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Kyshawn George",
+      "teamCode": "WAS",
+      "matchup": "CLE @ WAS",
+      "market": "Punkte + Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 24.5,
+      "status": "open",
+      "tipoffCET": "2026-12-24T01:00",
+      "preview": "Davis was downgraded to questionable now and since this is a b2b game for the Wizards I expect he will sit tonight.Over in 3 out of 4 games with Davis OUT this season averaging 31 PRA in those games. Good luck!",
+      "id": 60,
+      "date": "2026-12-23",
+      "book": "22bet",
+      "stake": 25.0,
+      "odds": 1.9,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 5,
+        "books": [
+          "betano",
+          "unibet"
+        ],
+        "postedTipoff": "01:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Kyshawn George",
+            "teamCode": "WAS",
+            "matchup": "CLE @ WAS",
+            "market": "Punkte + Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 24.5,
+            "status": "open",
+            "tipoffCET": "2026-12-24T01:00",
+            "preview": "Davis was downgraded to questionable now and since this is a b2b game for the Wizards I expect he will sit tonight.Over in 3 out of 4 games with Davis OUT this season averaging 31 PRA in those games. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Michael Porter Jr",
+      "teamCode": "NOP",
+      "matchup": "OKC @ NOP",
+      "market": "Dreier",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 2.5,
+      "status": "open",
+      "tipoffCET": "2026-12-24T02:00",
+      "preview": "We already cashed twice on this prop this season. Same player against, same opponent. Porter against Oklahoma. Oklahoma ranked dead last in three attmp allowed this season and dead last vs C&S. He scored 6 threes in each game against Oklahoma this season total of 12 threes in two games. He took 12 and 14 threes attempts in those games. Good luck!",
+      "id": 61,
+      "date": "2026-12-23",
+      "book": "22bet",
+      "stake": 25.0,
+      "odds": 1.7,
+      "expert": {
+        "odds": 1.7,
+        "stakePct": 7,
+        "books": [
+          "unibet"
+        ],
+        "postedTipoff": "02:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Michael Porter Jr",
+            "teamCode": "NOP",
+            "matchup": "OKC @ NOP",
+            "market": "Dreier",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 2.5,
+            "status": "open",
+            "tipoffCET": "2026-12-24T02:00",
+            "preview": "We already cashed twice on this prop this season. Same player against, same opponent. Porter against Oklahoma. Oklahoma ranked dead last in three attmp allowed this season and dead last vs C&S. He scored 6 threes in each game against Oklahoma this season total of 12 threes in two games. He took 12 and 14 threes attempts in those games. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Nikola Jokic",
+      "teamCode": "DEN",
+      "matchup": "DEN @ LAL",
+      "market": "Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 18.5,
+      "status": "open",
+      "tipoffCET": "2026-12-24T04:00",
+      "preview": "The lowest RA line for Jokic you will ever see and I must go and take the over here. Averaging 19 RA on the season so only with an average performance he can go over this line. He just played Lakers few days ago and he had only 11 RA in that game. That is why this line is only 18.5 but I think things will change tonight. In that game he had 4 rebounds but 17 rebounds chances. Lakers use to double star players so they can do that with Jokic as well here. Good luck!",
+      "id": 62,
+      "date": "2026-12-23",
+      "book": "22bet",
+      "stake": 25.0,
+      "odds": 1.8,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 5,
+        "books": [
+          "bwin",
+          "superbet"
+        ],
+        "postedTipoff": "04:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Nikola Jokic",
+            "teamCode": "DEN",
+            "matchup": "DEN @ LAL",
+            "market": "Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 18.5,
+            "status": "open",
+            "tipoffCET": "2026-12-24T04:00",
+            "preview": "The lowest RA line for Jokic you will ever see and I must go and take the over here. Averaging 19 RA on the season so only with an average performance he can go over this line. He just played Lakers few days ago and he had only 11 RA in that game. That is why this line is only 18.5 but I think things will change tonight. In that game he had 4 rebounds but 17 rebounds chances. Lakers use to double star players so they can do that with Jokic as well here. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Isaiah Hartenstein",
+      "teamCode": "OKC",
+      "matchup": "OKC @ NOP",
+      "market": "Punkte + Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 23.5,
+      "status": "open",
+      "tipoffCET": "2026-12-24T02:00",
+      "preview": "Over on 4 out of 4 games with Ajay OUT this season. Averaging 35.5 PRA in those games. Playing agianst the easiest mathcup ever possible. Pelicans ranked 28th worst PRA vs centers. Good luck!",
+      "id": 63,
+      "date": "2026-12-23",
+      "book": "22bet",
+      "stake": 25.0,
+      "odds": 1.9,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 5,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "02:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Isaiah Hartenstein",
+            "teamCode": "OKC",
+            "matchup": "OKC @ NOP",
+            "market": "Punkte + Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 23.5,
+            "status": "open",
+            "tipoffCET": "2026-12-24T02:00",
+            "preview": "Over on 4 out of 4 games with Ajay OUT this season. Averaging 35.5 PRA in those games. Playing agianst the easiest mathcup ever possible. Pelicans ranked 28th worst PRA vs centers. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Marcelo Huertas",
+      "teamCode": "DUB",
+      "matchup": "Dubai vs Panathinaikos",
+      "market": "Assists",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 3.5,
+      "status": "open",
+      "tipoffCET": "2026-12-23T17:00",
+      "preview": "With McKinley Wright OUT I think this is great chance for Huertas to play another 20 minutes game. Bacon is also questionable so if he is OUT then this should be easy win. Huertas is averaging 4.7 assists per 12 minutes on the court in the Euroleague this season and with 20 min as I expect him to play that number looks way better. Good luck!",
+      "id": 64,
+      "date": "2026-12-23",
+      "book": "22bet",
+      "stake": 25.0,
+      "odds": 1.8,
+      "expert": {
+        "odds": 1.8,
+        "stakePct": 7.5,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "17:00",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Marcelo Huertas",
+            "teamCode": "DUB",
+            "matchup": "Dubai vs Panathinaikos",
+            "market": "Assists",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 3.5,
+            "status": "open",
+            "tipoffCET": "2026-12-23T17:00",
+            "preview": "With McKinley Wright OUT I think this is great chance for Huertas to play another 20 minutes game. Bacon is also questionable so if he is OUT then this should be easy win. Huertas is averaging 4.7 assists per 12 minutes on the court in the Euroleague this season and with 20 min as I expect him to play that number looks way better. Good luck!"
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Michael Porter Jr",
+      "teamCode": "NOP",
+      "matchup": "OKC @ NOP",
+      "market": "3-Punkte-Wurfversuche",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 8.5,
+      "status": "open",
+      "tipoffCET": "2026-12-24T02:00",
+      "preview": "We already cashed twice on this prop this season. Same player against, same opponent. Porter against Oklahoma. Oklahoma ranked dead last in three attmp allowed this season and dead last vs C&S. He scored 6 threes in each game against Oklahoma this season total of 12 threes in two games. He took 12 and 14 threes attempts in those games. Good luck!",
+      "id": 65,
+      "date": "2026-12-23",
+      "book": "22bet",
+      "stake": 25.0,
+      "odds": 1.9,
+      "expert": {
+        "odds": 1.9,
+        "stakePct": 3,
+        "books": [
+          "unibet"
+        ],
+        "postedTipoff": "02:10",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Michael Porter Jr",
+            "teamCode": "NOP",
+            "matchup": "OKC @ NOP",
+            "market": "3-Punkte-Wurfversuche",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 8.5,
+            "status": "open",
+            "tipoffCET": "2026-12-24T02:00",
+            "preview": "We already cashed twice on this prop this season. Same player against, same opponent. Porter against Oklahoma. Oklahoma ranked dead last in three attmp allowed this season and dead last vs C&S. He scored 6 threes in each game against Oklahoma this season total of 12 threes in two games. He took 12 and 14 threes attempts in those games. Good luck!"
+          }
+        ]
+      },
+      "actual": null
     }
   ],
   "openByDate": {},
@@ -3563,7 +3852,9 @@
     "Collin Murray-Boyles": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642867.png",
     "Trae Young": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629027.png",
     "Cory Joseph": "https://cdn.nba.com/headshots/nba/latest/1040x760/202709.png",
-    "Killian Hayes": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630165.png"
+    "Killian Hayes": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630165.png",
+    "Kyshawn George": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642273.png",
+    "Marcelo Huertas": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626273.png"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
