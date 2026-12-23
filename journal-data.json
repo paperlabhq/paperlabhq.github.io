@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-22T22:53:17.000Z",
+  "publicUpdatedAt": "2026-12-23T06:44:57.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -3129,7 +3129,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 2.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-23T01:00",
       "preview": "",
       "id": 51,
@@ -3142,7 +3142,7 @@
         "stakePct": 3,
         "books": [],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Collin Murray-Boyles",
@@ -3152,13 +3152,30 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 2.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-23T01:00",
-            "preview": ""
+            "preview": "",
+            "actual": 4,
+            "pts": 22,
+            "reb": 11,
+            "ast": 4,
+            "minutes": "35:29",
+            "boxScore": "https://digestsports.com/nba/games/raptors-vs-wizards-2026-12-22/"
           }
         ]
       },
-      "actual": null
+      "actual": 4,
+      "pts": 22,
+      "reb": 11,
+      "ast": 4,
+      "minutes": "35:29",
+      "boxScore": "https://digestsports.com/nba/games/raptors-vs-wizards-2026-12-22/",
+      "note": "Durch mit Puffer! Collin Murray-Boyles verteilt in 35:29 Minuten vier Assists – 1,5 über deinem Over 2,5, das auch die VIP-Line war. Dazu ein starkes Double-Double mit 22 Punkten (10 von 19 aus dem Feld) und 11 Rebounds, er hatte den Ball in der dezimierten Raptors-Rotation also reichlich in der Hand. Der Read ging auf, das Spiel nicht: Toronto verlor 102:109 in Washington.",
+      "noteTranslations": {
+        "en": "Through with room to spare! Collin Murray-Boyles dished out four assists in 35:29 minutes – 1.5 above your over 2.5, which was also the VIP line. He added a strong double-double with 22 points (10 of 19 from the field) and 11 rebounds, so he had plenty of the ball in Toronto's depleted rotation. The read worked, the game did not: Toronto lost 102-109 in Washington.",
+        "ru": "Зашло с запасом! Коллин Мюррей-Бойлс за 35:29 минуты отдал четыре передачи – на 1,5 выше твоего тотала больше 2,5, который был и VIP-линией. Плюс мощный дабл-дабл: 22 очка (10 из 19 с игры) и 11 подборов, так что мяч в поредевшей ротации «Торонто» был у него часто. Расчёт оправдался, матч – нет: «Торонто» проиграл в Вашингтоне 102:109.",
+        "es": "¡Entró con margen! Collin Murray-Boyles repartió cuatro asistencias en 35:29 minutos: 1,5 por encima de tu over 2,5, que también era la línea VIP. Además firmó un sólido doble-doble con 22 puntos (10 de 19 de campo) y 11 rebotes, así que tuvo mucho balón en la mermada rotación de Toronto. La lectura funcionó, el partido no: Toronto perdió 102-109 en Washington."
+      }
     },
     {
       "player": "Trae Young",
@@ -3168,7 +3185,7 @@
       "sport": "NBA",
       "operator": "Under",
       "line": 2.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-23T01:00",
       "preview": "Trae is under on this line on 12 out of 17 games  when playing against top 10 best teams in rebounds allowed to position this season. He played twice against Toronto so far in the new season and went under in both games with only 2 rebounds total in both games. Good luck!",
       "id": 52,
@@ -3186,7 +3203,7 @@
           "betano"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Trae Young",
@@ -3196,13 +3213,30 @@
             "sport": "NBA",
             "operator": "Under",
             "line": 2.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-23T01:00",
-            "preview": "Trae is under on this line on 12 out of 17 games  when playing against top 10 best teams in rebounds allowed to position this season. He played twice against Toronto so far in the new season and went under in both games with only 2 rebounds total in both games. Good luck!"
+            "preview": "Trae is under on this line on 12 out of 17 games  when playing against top 10 best teams in rebounds allowed to position this season. He played twice against Toronto so far in the new season and went under in both games with only 2 rebounds total in both games. Good luck!",
+            "actual": 4,
+            "pts": 12,
+            "reb": 4,
+            "ast": 11,
+            "minutes": "33:37",
+            "boxScore": "https://digestsports.com/nba/games/raptors-vs-wizards-2026-12-22/"
           }
         ]
       },
-      "actual": null
+      "actual": 4,
+      "pts": 12,
+      "reb": 4,
+      "ast": 11,
+      "minutes": "33:37",
+      "boxScore": "https://digestsports.com/nba/games/raptors-vs-wizards-2026-12-22/",
+      "note": "Knapp daneben! Trae Young holt in 33:37 Minuten vier Rebounds – für das Under 2,5 durften es höchstens zwei sein, also zwei zu viel; die VIP-Line lag ebenfalls bei 2,5. Ansonsten lieferte er mit 12 Punkten (4 von 9 aus dem Feld) und 11 Assists beim 109:102-Sieg der Wizards gegen Toronto. Belegt ist nur die Rebound-Zahl; warum er diesmal mehr abräumte als in den beiden Duellen zuvor, gibt die Quelle nicht her.",
+      "noteTranslations": {
+        "en": "Just missed! Trae Young grabbed four rebounds in 33:37 minutes – the under 2.5 allowed two at most, so two too many; the VIP line was also 2.5. Otherwise he delivered 12 points (4 of 9 from the field) and 11 assists in the Wizards' 109-102 win over Toronto. Only the rebound count is documented; the source does not say why he collected more than in the two previous meetings.",
+        "ru": "Мимо, но рядом! Трэй Янг за 33:37 минуты собрал четыре подбора – для тотала меньше 2,5 можно было максимум два, то есть на два больше; VIP-линия тоже была 2,5. В остальном он выдал 12 очков (4 из 9 с игры) и 11 передач в победе «Вашингтона» над «Торонто» 109:102. Задокументировано лишь число подборов; почему их было больше, чем в двух прошлых встречах, источник не сообщает.",
+        "es": "¡Por poco! Trae Young capturó cuatro rebotes en 33:37 minutos: el under 2,5 permitía dos como máximo, así que dos de más; la línea VIP también era 2,5. Por lo demás aportó 12 puntos (4 de 9 de campo) y 11 asistencias en la victoria de los Wizards por 109-102 ante Toronto. Solo está documentada la cifra de rebotes; la fuente no explica por qué sumó más que en los dos duelos anteriores."
+      }
     },
     {
       "player": "Cory Joseph",
