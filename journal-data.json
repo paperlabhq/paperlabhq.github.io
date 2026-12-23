@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-23T06:44:57.000Z",
+  "publicUpdatedAt": "2026-12-23T09:58:38.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -3405,6 +3405,47 @@
         "ru": "Зашло, и с запасом! Дэвид ДеДжулиус набрал 11 очков при 5 из 7 бросков и отдал шесть передач, в сумме 17 – на 4,5 выше твоего тотала больше 12,5 и на 5,5 выше VIP-линии 11,5. Игрового времени и подборов в использованном источнике нет. Расчёт на его форму оправдался, дерби – нет: «Бешикташ» проиграл дома «Фенербахче» 71:90.",
         "es": "¡Entró, y con claridad! David DeJulius terminó con 11 puntos con 5 de 7 en tiros y seis asistencias, 17 en total: 4,5 por encima de tu over 12,5 y 5,5 por encima de la línea VIP de 11,5. La fuente utilizada no recoge sus minutos ni sus rebotes. La lectura sobre su forma funcionó, el derbi no: el Beşiktaş perdió 71-90 en casa ante el Fenerbahçe."
       }
+    },
+    {
+      "player": "Moses Wright",
+      "teamCode": "",
+      "matchup": "Milano vs Paris",
+      "market": "Rebounds",
+      "sport": "EuroLeague",
+      "operator": "Over",
+      "line": 6.5,
+      "status": "open",
+      "tipoffCET": "2026-12-23T20:30",
+      "preview": "Paris are giving the most rebounds in the league and they are even worse than Virtus at the moment. Moses is playing huge minutes lately and he logged 33 and 32 minutes last two Euroleague games. He was playing close to 30 minutes in the games before and he is on fire at the moment. Averaging 6 rebounds per 24 minutes in the Euroleague this season but per 30 minutes that is 7.5 on average and now playing against the worst defense in giving rebounds to opponents! Sign me uP! Good luck!",
+      "id": 56,
+      "date": "2026-12-23",
+      "book": "Rabona",
+      "stake": 28.0,
+      "odds": 1.74,
+      "expert": {
+        "odds": 1.85,
+        "stakePct": 5,
+        "books": [
+          "superbet"
+        ],
+        "postedTipoff": "20:30",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Moses Wright",
+            "teamCode": "",
+            "matchup": "Milano vs Paris",
+            "market": "Rebounds",
+            "sport": "EuroLeague",
+            "operator": "Over",
+            "line": 6.5,
+            "status": "open",
+            "tipoffCET": "2026-12-23T20:30",
+            "preview": "Paris are giving the most rebounds in the league and they are even worse than Virtus at the moment. Moses is playing huge minutes lately and he logged 33 and 32 minutes last two Euroleague games. He was playing close to 30 minutes in the games before and he is on fire at the moment. Averaging 6 rebounds per 24 minutes in the Euroleague this season but per 30 minutes that is 7.5 on average and now playing against the worst defense in giving rebounds to opponents! Sign me uP! Good luck!"
+          }
+        ]
+      },
+      "actual": null
     }
   ],
   "openByDate": {},
