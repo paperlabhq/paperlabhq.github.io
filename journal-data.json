@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-12",
-  "publicUpdatedAt": "2026-12-23T22:56:05.000Z",
+  "publicUpdatedAt": "2026-12-24T06:52:23.000Z",
   "bets": [
     {
       "player": "Anthony Black",
@@ -3640,7 +3640,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 24.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-24T01:00",
       "preview": "Davis was downgraded to questionable now and since this is a b2b game for the Wizards I expect he will sit tonight.Over in 3 out of 4 games with Davis OUT this season averaging 31 PRA in those games. Good luck!",
       "id": 60,
@@ -3656,7 +3656,7 @@
           "unibet"
         ],
         "postedTipoff": "01:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Kyshawn George",
@@ -3666,13 +3666,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 24.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-24T01:00",
-            "preview": "Davis was downgraded to questionable now and since this is a b2b game for the Wizards I expect he will sit tonight.Over in 3 out of 4 games with Davis OUT this season averaging 31 PRA in those games. Good luck!"
+            "preview": "Davis was downgraded to questionable now and since this is a b2b game for the Wizards I expect he will sit tonight.Over in 3 out of 4 games with Davis OUT this season averaging 31 PRA in those games. Good luck!",
+            "actual": 33,
+            "pts": 26,
+            "reb": 2,
+            "ast": 5,
+            "boxScore": "https://www.cbssports.com/fantasy/basketball/news/wizards-kyshawn-george-drops-team-high-26-points-in-loss/"
           }
         ]
       },
-      "actual": null
+      "actual": 33,
+      "pts": 26,
+      "reb": 2,
+      "ast": 5,
+      "boxScore": "https://www.cbssports.com/fantasy/basketball/news/wizards-kyshawn-george-drops-team-high-26-points-in-loss/",
+      "note": "Klar drüber! Kyshawn George legte beim 112:125 der Wizards gegen Cleveland 26 Punkte, 2 Rebounds und 5 Assists auf – 33 PRA, 8,5 über dem Over 24,5, die VIP-Line lag ebenfalls bei 24,5. Effizient war es obendrein: 11 von 18 aus dem Feld, 3 von 6 Dreier, 1 von 4 Freiwürfe, laut Spielbericht in 35 Minuten. Der Read ging deutlich auf, getragen fast allein von den Punkten.",
+      "noteTranslations": {
+        "en": "Comfortably over! Kyshawn George put up 26 points, 2 rebounds and 5 assists in the Wizards' 112-125 loss to Cleveland – 33 PRA, 8.5 above the over 24.5, and the VIP line was also 24.5. It was efficient too: 11 of 18 from the field, 3 of 6 from three, 1 of 4 at the line, in 35 minutes per the game report. The read clearly worked, carried almost entirely by his scoring.",
+        "ru": "Уверенно выше! Кайшон Джордж набрал 26 очков, 2 подбора и 5 передач в проигранном «Вашингтоном» матче с «Кливлендом» 112:125 – 33 PRA, на 8,5 выше линии 24,5, VIP-линия тоже была 24,5. Ещё и эффективно: 11 из 18 с игры, 3 из 6 трёхочковых, 1 из 4 штрафных, по отчёту – за 35 минут. Расчёт уверенно оправдался, почти целиком за счёт очков.",
+        "es": "¡Holgadamente por encima! Kyshawn George firmó 26 puntos, 2 rebotes y 5 asistencias en la derrota de los Wizards 112-125 ante Cleveland: 33 PRA, 8,5 por encima del over 24,5, y la línea VIP también era 24,5. Además fue eficiente: 11 de 18 de campo, 3 de 6 en triples y 1 de 4 en libres, en 35 minutos según la crónica. La lectura funcionó con claridad, sostenida casi solo por sus puntos."
+      }
     },
     {
       "player": "Michael Porter Jr",
@@ -3682,7 +3697,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 2.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-24T02:00",
       "preview": "We already cashed twice on this prop this season. Same player against, same opponent. Porter against Oklahoma. Oklahoma ranked dead last in three attmp allowed this season and dead last vs C&S. He scored 6 threes in each game against Oklahoma this season total of 12 threes in two games. He took 12 and 14 threes attempts in those games. Good luck!",
       "id": 61,
@@ -3697,7 +3712,7 @@
           "unibet"
         ],
         "postedTipoff": "02:10",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Michael Porter Jr",
@@ -3707,13 +3722,30 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 2.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-24T02:00",
-            "preview": "We already cashed twice on this prop this season. Same player against, same opponent. Porter against Oklahoma. Oklahoma ranked dead last in three attmp allowed this season and dead last vs C&S. He scored 6 threes in each game against Oklahoma this season total of 12 threes in two games. He took 12 and 14 threes attempts in those games. Good luck!"
+            "preview": "We already cashed twice on this prop this season. Same player against, same opponent. Porter against Oklahoma. Oklahoma ranked dead last in three attmp allowed this season and dead last vs C&S. He scored 6 threes in each game against Oklahoma this season total of 12 threes in two games. He took 12 and 14 threes attempts in those games. Good luck!",
+            "actual": 1,
+            "pts": 11,
+            "reb": 9,
+            "ast": 1,
+            "minutes": "28:03",
+            "boxScore": "https://www.covers.com/sport/basketball/nba/matchup/388917"
           }
         ]
       },
-      "actual": null
+      "actual": 1,
+      "pts": 11,
+      "reb": 9,
+      "ast": 1,
+      "minutes": "28:03",
+      "boxScore": "https://www.covers.com/sport/basketball/nba/matchup/388917",
+      "note": "Da war nichts zu holen! Michael Porter Jr. traf beim 98:108 der Pelicans gegen Oklahoma City in 28:03 Minuten nur 1 von 5 Dreiern – für das Over 2,5 fehlten zwei Treffer, die VIP-Line lag ebenfalls bei 2,5. Insgesamt kam er auf 11 Punkte bei 5 von 14 aus dem Feld, 9 Rebounds und 1 Assist. Der Read mit dem Dreier-Matchup gegen OKC ging nicht auf: Schon das Volumen blieb mit 5 Versuchen weit unter den 12 und 14 aus den beiden vorherigen Duellen.",
+      "noteTranslations": {
+        "en": "Nothing doing! Michael Porter Jr. hit just 1 of 5 threes in 28:03 minutes in the Pelicans' 98-108 loss to Oklahoma City – two makes short of the over 2.5, and the VIP line was also 2.5. Overall he had 11 points on 5 of 14 shooting, 9 rebounds and 1 assist. The three-point matchup read against OKC did not work: even the volume, at 5 attempts, stayed far below the 12 and 14 from the two previous meetings.",
+        "ru": "Ничего не вышло! Майкл Портер-младший в проигранном «Пеликанс» матче с «Оклахомой» 98:108 за 28:03 реализовал лишь 1 трёхочковый из 5 – до линии 2,5 не хватило двух попаданий, VIP-линия тоже была 2,5. Всего у него 11 очков при 5 из 14 с игры, 9 подборов и 1 передача. Расчёт на трёхочковый матчап против OKC не оправдался: даже объём – 5 попыток – остался далеко ниже 12 и 14 из двух прошлых встреч.",
+        "es": "¡No hubo nada que hacer! Michael Porter Jr. anotó solo 1 de 5 triples en 28:03 minutos en la derrota de los Pelicans 98-108 ante Oklahoma City: le faltaron dos aciertos para el over 2,5, y la línea VIP también era 2,5. En total sumó 11 puntos con 5 de 14 de campo, 9 rebotes y 1 asistencia. La lectura del emparejamiento exterior ante OKC no funcionó: ya el volumen, con 5 intentos, quedó muy por debajo de los 12 y 14 de los dos duelos anteriores."
+      }
     },
     {
       "player": "Nikola Jokic",
@@ -3723,7 +3755,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 18.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-24T04:00",
       "preview": "The lowest RA line for Jokic you will ever see and I must go and take the over here. Averaging 19 RA on the season so only with an average performance he can go over this line. He just played Lakers few days ago and he had only 11 RA in that game. That is why this line is only 18.5 but I think things will change tonight. In that game he had 4 rebounds but 17 rebounds chances. Lakers use to double star players so they can do that with Jokic as well here. Good luck!",
       "id": 62,
@@ -3739,7 +3771,7 @@
           "superbet"
         ],
         "postedTipoff": "04:10",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Nikola Jokic",
@@ -3749,13 +3781,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 18.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-24T04:00",
-            "preview": "The lowest RA line for Jokic you will ever see and I must go and take the over here. Averaging 19 RA on the season so only with an average performance he can go over this line. He just played Lakers few days ago and he had only 11 RA in that game. That is why this line is only 18.5 but I think things will change tonight. In that game he had 4 rebounds but 17 rebounds chances. Lakers use to double star players so they can do that with Jokic as well here. Good luck!"
+            "preview": "The lowest RA line for Jokic you will ever see and I must go and take the over here. Averaging 19 RA on the season so only with an average performance he can go over this line. He just played Lakers few days ago and he had only 11 RA in that game. That is why this line is only 18.5 but I think things will change tonight. In that game he had 4 rebounds but 17 rebounds chances. Lakers use to double star players so they can do that with Jokic as well here. Good luck!",
+            "actual": 16,
+            "pts": 14,
+            "reb": 6,
+            "ast": 10,
+            "boxScore": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/nikola-jokic-posts-14-6-10-1-1-line-vs-lakers"
           }
         ]
       },
-      "actual": null
+      "actual": 16,
+      "pts": 14,
+      "reb": 6,
+      "ast": 10,
+      "boxScore": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/nikola-jokic-posts-14-6-10-1-1-line-vs-lakers",
+      "note": "Knapp vorbei! Nikola Jokic kam beim 132:110-Sieg der Nuggets bei den Lakers auf 10 Assists und 6 Rebounds – 16 RA, 2,5 unter dem Over 18,5, die VIP-Line lag ebenfalls bei 18,5. Dazu 14 Punkte bei 5 von 10 aus dem Feld und 2 von 2 Freiwürfen in 30 Minuten. Belegt ist: Es haperte an den Rebounds, für das Over hätten es bei 10 Assists 9 statt 6 sein müssen; dass der klare Spielverlauf nach Luka Doncics verletzungsbedingtem Ausscheiden seine Minuten drückte, liegt nahe, ist aber nicht belegt.",
+      "noteTranslations": {
+        "en": "Just missed! Nikola Jokic had 10 assists and 6 rebounds in the Nuggets' 132-110 win at the Lakers – 16 RA, 2.5 below the over 18.5, and the VIP line was also 18.5. He added 14 points on 5 of 10 shooting and 2 of 2 free throws in 30 minutes. What is documented: the rebounds fell short, with 10 assists he needed 9 boards instead of 6; that the lopsided game after Luka Doncic left injured cut his minutes is plausible but not confirmed.",
+        "ru": "Чуть-чуть не хватило! Никола Йокич в победном для «Денвера» матче у «Лейкерс» 132:110 набрал 10 передач и 6 подборов – 16 RA, на 2,5 ниже линии 18,5, VIP-линия тоже была 18,5. Плюс 14 очков при 5 из 10 с игры и 2 из 2 штрафных за 30 минут. Факт: подвели подборы – при 10 передачах нужно было 9, а не 6; то, что разгромный ход игры после ухода травмированного Луки Дончича урезал его минуты, вероятно, но не подтверждено.",
+        "es": "¡Por poco! Nikola Jokic sumó 10 asistencias y 6 rebotes en la victoria de los Nuggets 132-110 en casa de los Lakers: 16 RA, 2,5 por debajo del over 18,5, y la línea VIP también era 18,5. Añadió 14 puntos con 5 de 10 de campo y 2 de 2 en libres en 30 minutos. Lo comprobado: fallaron los rebotes, con 10 asistencias necesitaba 9 en lugar de 6; que el partido roto tras la salida por lesión de Luka Doncic le restara minutos es probable, pero no está confirmado."
+      }
     },
     {
       "player": "Isaiah Hartenstein",
@@ -3765,7 +3812,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 23.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-24T02:00",
       "preview": "Over on 4 out of 4 games with Ajay OUT this season. Averaging 35.5 PRA in those games. Playing agianst the easiest mathcup ever possible. Pelicans ranked 28th worst PRA vs centers. Good luck!",
       "id": 63,
@@ -3780,7 +3827,7 @@
           "superbet"
         ],
         "postedTipoff": "02:10",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Isaiah Hartenstein",
@@ -3790,13 +3837,30 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 23.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-24T02:00",
-            "preview": "Over on 4 out of 4 games with Ajay OUT this season. Averaging 35.5 PRA in those games. Playing agianst the easiest mathcup ever possible. Pelicans ranked 28th worst PRA vs centers. Good luck!"
+            "preview": "Over on 4 out of 4 games with Ajay OUT this season. Averaging 35.5 PRA in those games. Playing agianst the easiest mathcup ever possible. Pelicans ranked 28th worst PRA vs centers. Good luck!",
+            "actual": 30,
+            "pts": 13,
+            "reb": 11,
+            "ast": 6,
+            "minutes": "32:13",
+            "boxScore": "https://www.covers.com/sport/basketball/nba/matchup/388917"
           }
         ]
       },
-      "actual": null
+      "actual": 30,
+      "pts": 13,
+      "reb": 11,
+      "ast": 6,
+      "minutes": "32:13",
+      "boxScore": "https://www.covers.com/sport/basketball/nba/matchup/388917",
+      "note": "Souverän drüber! Isaiah Hartenstein kam beim 108:98-Sieg der Thunder in New Orleans in 32:13 Minuten auf 13 Punkte, 11 Rebounds und 6 Assists – 30 PRA, 6,5 über dem Over 23,5, die VIP-Line lag ebenfalls bei 23,5. Dabei traf er 6 von 9 aus dem Feld, darunter 1 von 2 Dreiern. Der Read aufs schwache Pelicans-Matchup gegen Center ging mit einem Double-double klar auf.",
+      "noteTranslations": {
+        "en": "Comfortably over! Isaiah Hartenstein posted 13 points, 11 rebounds and 6 assists in 32:13 minutes in the Thunder's 108-98 win in New Orleans – 30 PRA, 6.5 above the over 23.5, and the VIP line was also 23.5. He shot 6 of 9 from the field, including 1 of 2 from three. The read on the soft Pelicans matchup against centers clearly worked, with a double-double.",
+        "ru": "Уверенно выше! Исайя Хартенштайн в победном для «Тандер» матче в Новом Орлеане 108:98 за 32:13 набрал 13 очков, 11 подборов и 6 передач – 30 PRA, на 6,5 выше линии 23,5, VIP-линия тоже была 23,5. Он реализовал 6 из 9 с игры, в том числе 1 из 2 трёхочковых. Расчёт на слабую защиту «Пеликанс» против центровых с дабл-даблом уверенно оправдался.",
+        "es": "¡Holgadamente por encima! Isaiah Hartenstein firmó 13 puntos, 11 rebotes y 6 asistencias en 32:13 minutos en la victoria de los Thunder 108-98 en Nueva Orleans: 30 PRA, 6,5 por encima del over 23,5, y la línea VIP también era 23,5. Anotó 6 de 9 de campo, con 1 de 2 en triples. La lectura del débil emparejamiento de los Pelicans ante pívots funcionó con claridad, con un doble-doble."
+      }
     },
     {
       "player": "Michael Porter Jr",
@@ -3806,7 +3870,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 8.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-24T02:00",
       "preview": "We already cashed twice on this prop this season. Same player against, same opponent. Porter against Oklahoma. Oklahoma ranked dead last in three attmp allowed this season and dead last vs C&S. He scored 6 threes in each game against Oklahoma this season total of 12 threes in two games. He took 12 and 14 threes attempts in those games. Good luck!",
       "id": 65,
@@ -3821,7 +3885,7 @@
           "unibet"
         ],
         "postedTipoff": "02:10",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Michael Porter Jr",
@@ -3831,13 +3895,30 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 8.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-24T02:00",
-            "preview": "We already cashed twice on this prop this season. Same player against, same opponent. Porter against Oklahoma. Oklahoma ranked dead last in three attmp allowed this season and dead last vs C&S. He scored 6 threes in each game against Oklahoma this season total of 12 threes in two games. He took 12 and 14 threes attempts in those games. Good luck!"
+            "preview": "We already cashed twice on this prop this season. Same player against, same opponent. Porter against Oklahoma. Oklahoma ranked dead last in three attmp allowed this season and dead last vs C&S. He scored 6 threes in each game against Oklahoma this season total of 12 threes in two games. He took 12 and 14 threes attempts in those games. Good luck!",
+            "actual": 5,
+            "pts": 11,
+            "reb": 9,
+            "ast": 1,
+            "minutes": "28:03",
+            "boxScore": "https://www.covers.com/sport/basketball/nba/matchup/388917"
           }
         ]
       },
-      "actual": null
+      "actual": 5,
+      "pts": 11,
+      "reb": 9,
+      "ast": 1,
+      "minutes": "28:03",
+      "boxScore": "https://www.covers.com/sport/basketball/nba/matchup/388917",
+      "note": "Zu wenig Volumen! Michael Porter Jr. nahm beim 98:108 der Pelicans gegen Oklahoma City in 28:03 Minuten nur 5 Dreier – für das Over 8,5 fehlten vier Versuche, die VIP-Line lag ebenfalls bei 8,5. Getroffen hat er davon einen, insgesamt standen 11 Punkte bei 5 von 14 aus dem Feld und 9 Rebounds. Der Read auf 12 bis 14 Versuche wie in den beiden vorherigen Duellen ging klar nicht auf; einen Grund für das geringe Volumen nennt die Quelle nicht.",
+      "noteTranslations": {
+        "en": "Not enough volume! Michael Porter Jr. took only 5 threes in 28:03 minutes in the Pelicans' 98-108 loss to Oklahoma City – four attempts short of the over 8.5, and the VIP line was also 8.5. He made one of them and finished with 11 points on 5 of 14 shooting and 9 rebounds. The read on 12 to 14 attempts like in the two previous meetings clearly missed; the source gives no reason for the low volume.",
+        "ru": "Слишком мало бросков! Майкл Портер-младший в проигранном «Пеликанс» матче с «Оклахомой» 98:108 за 28:03 бросил из-за дуги лишь 5 раз – до линии 8,5 не хватило четырёх попыток, VIP-линия тоже была 8,5. Попал один, всего 11 очков при 5 из 14 с игры и 9 подборов. Расчёт на 12–14 попыток, как в двух прошлых встречах, явно не оправдался; причину малого объёма источник не называет.",
+        "es": "¡Poco volumen! Michael Porter Jr. lanzó solo 5 triples en 28:03 minutos en la derrota de los Pelicans 98-108 ante Oklahoma City: le faltaron cuatro intentos para el over 8,5, y la línea VIP también era 8,5. Acertó uno y terminó con 11 puntos con 5 de 14 de campo y 9 rebotes. La lectura de 12 a 14 intentos como en los dos duelos anteriores falló con claridad; la fuente no explica el bajo volumen."
+      }
     }
   ],
   "openByDate": {},
@@ -3877,7 +3958,8 @@
     "Kyshawn George": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642273.png",
     "Marcelo Huertas": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626273.png",
     "Moses Wright": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630589.png",
-    "Nigel Williams-Goss": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628430.png"
+    "Nigel Williams-Goss": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628430.png",
+    "Michael Porter Jr": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629008.png"
   },
   "gameHistories": {
     "Anthony Black|Rebounds + Assists": [
